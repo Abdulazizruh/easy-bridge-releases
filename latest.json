@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.13",
-  "body": "- Updates now come from the public Easy Bridge releases page.",
+  "tag_name": "v0.1.15",
+  "body": "- Sensibo fan speeds show their names (Quiet, Low, High, Auto) on Windows too; the device ids are now made without the engine library, which cannot load in the app's window process.\n- Sensibo Elements shows its air quality word and all its readings (air quality index, CO2, PM2.5, VOC, ethanol) with Sensibo's own limits, and when they were last read.",
   "assets": [
     {
-      "name": "core-0.1.13.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.13.zip"
+      "name": "core-0.1.15.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.15.zip"
     },
     {
-      "name": "core-0.1.13.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.13.zip.sha256"
+      "name": "core-0.1.15.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.15.zip.sha256"
     }
   ]
 }

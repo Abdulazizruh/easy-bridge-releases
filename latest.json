@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.17",
-  "body": "- Control page ready for every feature of each device, also those not shown in Apple Home: they appear with a dashed edge and a «Not in Home» mark, and a switch hides them. They show once each plugin offers its features to the app (coming in the plugins' next versions).\n- The pairing page is named «Pair with HomeKit and Matter».",
+  "tag_name": "v0.1.18",
+  "body": "- HomeKit and Matter together: a third pairing method shows both codes side by side, each with its own state, and every plugin device is shown in both.\n- Matter's code and its paired state are read from the engine's own pairing file; once a controller has paired, the code is hidden.",
   "assets": [
     {
-      "name": "core-0.1.17.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.17.zip"
+      "name": "core-0.1.18.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.18.zip"
     },
     {
-      "name": "core-0.1.17.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.17.zip.sha256"
+      "name": "core-0.1.18.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.18.zip.sha256"
     }
   ]
 }

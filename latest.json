@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.18",
-  "body": "- HomeKit and Matter together: a third pairing method shows both codes side by side, each with its own state, and every plugin device is shown in both.\n- Matter's code and its paired state are read from the engine's own pairing file; once a controller has paired, the code is hidden.",
+  "tag_name": "v0.1.19",
+  "body": "- A paired Matter code has an eye button beside it to show or hide it.",
   "assets": [
     {
-      "name": "core-0.1.18.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.18.zip"
+      "name": "core-0.1.19.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.19.zip"
     },
     {
-      "name": "core-0.1.18.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.18.zip.sha256"
+      "name": "core-0.1.19.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.19.zip.sha256"
     }
   ]
 }

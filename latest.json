@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.19",
-  "body": "- A paired Matter code has an eye button beside it to show or hide it.",
+  "tag_name": "v0.1.20",
+  "body": "- «Unpair Matter» on the pairing page ends every Matter pairing after a second press: Matter's storage is cleared and a new code appears; HomeKit and the plugins are untouched. The page explains that Matter still shows paired while any other system holds a pairing.",
   "assets": [
     {
-      "name": "core-0.1.19.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.19.zip"
+      "name": "core-0.1.20.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.20.zip"
     },
     {
-      "name": "core-0.1.19.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.19.zip.sha256"
+      "name": "core-0.1.20.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.20.zip.sha256"
     }
   ]
 }

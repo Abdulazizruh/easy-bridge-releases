@@ -1,0 +1,14 @@
+{
+  "tag_name": "v0.1.13",
+  "body": "- Updates now come from the public Easy Bridge releases page.",
+  "assets": [
+    {
+      "name": "core-0.1.13.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.13.zip"
+    },
+    {
+      "name": "core-0.1.13.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.13.zip.sha256"
+    }
+  ]
+}

@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.16",
-  "body": "- A newly installed version is on trial until its bridge runs. If the bridge does not run within three minutes, or the app falls over before it does, the version before it is put back and the app restarts; the failed version is not offered again.\n- Updates are read from the public releases channel only.",
+  "tag_name": "v0.1.17",
+  "body": "- Control page ready for every feature of each device, also those not shown in Apple Home: they appear with a dashed edge and a «Not in Home» mark, and a switch hides them. They show once each plugin offers its features to the app (coming in the plugins' next versions).\n- The pairing page is named «Pair with HomeKit and Matter».",
   "assets": [
     {
-      "name": "core-0.1.16.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.16.zip"
+      "name": "core-0.1.17.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.17.zip"
     },
     {
-      "name": "core-0.1.16.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.16.zip.sha256"
+      "name": "core-0.1.17.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.17.zip.sha256"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.20",
-  "body": "- «Unpair Matter» on the pairing page ends every Matter pairing after a second press: Matter's storage is cleared and a new code appears; HomeKit and the plugins are untouched. The page explains that Matter still shows paired while any other system holds a pairing.",
+  "tag_name": "v0.1.21",
+  "body": "- Plugin updates on Windows no longer fail with «EBUSY: resource busy or locked»: the bridge and every plugin page are stopped before npm moves the plugin folder, a folder still held is tried again, and the bridge starts again after.",
   "assets": [
     {
-      "name": "core-0.1.20.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.20.zip"
+      "name": "core-0.1.21.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.21.zip"
     },
     {
-      "name": "core-0.1.20.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.20.zip.sha256"
+      "name": "core-0.1.21.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.21.zip.sha256"
     }
   ]
 }

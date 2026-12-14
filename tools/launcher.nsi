@@ -1,6 +1,7 @@
-; Easy Bridge as one program file. The first start unpacks the app once into the user's local app folder; later
-; starts open it at once. Settings, pairings, plugins, backups and updates live in «EasyBridge-data» beside this file,
-; so moving the file together with that folder moves everything.
+; Easy Bridge as one program file. Everything it unpacks and keeps stays in one folder beside it, «EasyBridge-data»:
+; the unpacked app (app\), the settings and pairings (data\), the backups (backups\) and the updates (core\).
+; The first start unpacks the app once; later starts open it at once. Moving the file together with that folder
+; moves everything; nothing is written anywhere else on the computer.
 Unicode true
 !include "FileFunc.nsh"
 !define /ifndef VERSION "0.0.0"
@@ -21,7 +22,19 @@ VIAddVersionKey "FileVersion" "${VERSION}"
 VIAddVersionKey "ProductVersion" "${VERSION}"
 
 Section
-  StrCpy $0 "$LOCALAPPDATA\EasyBridge\${SHELL}"
+  ; Inside its own folder; only where that folder cannot be written to (for example under Program Files) the
+  ; user's local app folder is used instead.
+  StrCpy $4 "$EXEDIR\EasyBridge-data"
+  ClearErrors
+  CreateDirectory "$4\app"
+  IfErrors 0 +4
+    StrCpy $4 "$LOCALAPPDATA\EasyBridge"
+    ClearErrors
+    CreateDirectory "$4\app"
+  StrCpy $0 "$4\app\${SHELL}"
+  ; The one-file program of 0.1.29 unpacked into the user's local app folder: that copy is removed.
+  StrCmp $4 "$LOCALAPPDATA\EasyBridge" +2 0
+    RMDir /r "$LOCALAPPDATA\EasyBridge"
   ; The program itself (Electron and Node), once per version of them.
   IfFileExists "$0\EasyBridge.exe" core 0
     Banner::show "Easy Bridge - first start / التشغيل الأول"
@@ -51,7 +64,7 @@ Section
     FileClose $1
     RMDir /r "$0\resources\core.old"
   run:
-  System::Call 'Kernel32::SetEnvironmentVariable(t "EB_DATA", t "$EXEDIR\EasyBridge-data")i'
+  System::Call 'Kernel32::SetEnvironmentVariable(t "EB_DATA", t "$4")i'
   System::Call 'Kernel32::SetEnvironmentVariable(t "EB_LAUNCHER", t "$EXEPATH")i'
   ${GetParameters} $3
   Exec '"$0\EasyBridge.exe" $3'

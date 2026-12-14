@@ -46,3 +46,44 @@ jobs:
             gh release create "v$VERSION" --title "Easy Bridge $VERSION" --notes-file notes.md --latest \
               dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256
           fi
+
+  image:
+    # The same core as a container image for Linux, Raspberry Pi and CasaOS (amd64 and arm64).
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Version
+        run: |
+          V=$(node -p "require('./latest.json').tag_name.replace(/^v/,'')")
+          echo "VERSION=$V" >> $GITHUB_ENV
+          sha256sum -c core-$V.zip.sha256
+      - uses: docker/setup-qemu-action@v3
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ github.token }}
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: docker/Dockerfile
+          platforms: linux/amd64,linux/arm64
+          build-args: VERSION=${{ env.VERSION }}
+          push: true
+          tags: |
+            ghcr.io/abdulazizruh/easy-bridge:${{ env.VERSION }}
+            ghcr.io/abdulazizruh/easy-bridge:latest
+      - name: CasaOS install file and app store source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p out/easy-bridge-casaos-store/Apps/EasyBridge
+          sed "s/__VERSION__/$VERSION/" casaos/docker-compose.template.yml > out/docker-compose.yml
+          cp out/docker-compose.yml casaos/icon.png out/easy-bridge-casaos-store/Apps/EasyBridge/
+          (cd out && zip -qr easy-bridge-casaos-store.zip easy-bridge-casaos-store)
+          gh release view casaos >/dev/null 2>&1 || gh release create casaos --title "CasaOS" --notes "Install file and app store source for CasaOS. Updated with every version." --latest=false
+          gh release upload casaos out/docker-compose.yml out/easy-bridge-casaos-store.zip --clobber

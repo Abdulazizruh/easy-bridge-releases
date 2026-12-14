@@ -1,0 +1,63 @@
+name: easy-bridge
+services:
+  easy-bridge:
+    image: ghcr.io/abdulazizruh/easy-bridge:__VERSION__
+    container_name: easy-bridge
+    # Apple Home and Matter find the bridge on the home network, so it shares the host's network.
+    network_mode: host
+    restart: unless-stopped
+    environment:
+      EB_PORT: "8585"
+      TZ: $TZ
+    volumes:
+      - type: bind
+        source: /DATA/AppData/$AppID/data
+        target: /data
+    x-casaos:
+      envs:
+        - container: EB_PORT
+          description:
+            en_us: Port of the web page
+            ar_sa: منفذ صفحة التطبيق
+        - container: TZ
+          description:
+            en_us: Time zone
+            ar_sa: المنطقة الزمنية
+      volumes:
+        - container: /data
+          description:
+            en_us: Settings, pairings, plugins and backups
+            ar_sa: الإعدادات والربط والإضافات والنسخ الاحتياطية
+x-casaos:
+  architectures:
+    - amd64
+    - arm64
+  main: easy-bridge
+  author: Abdulazizruh
+  developer: Abdulazizruh
+  category: Home Automation
+  icon: https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/casaos/icon.png
+  thumbnail: https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/casaos/icon.png
+  screenshot_link: []
+  index: /
+  port_map: "8585"
+  scheme: http
+  title:
+    en_us: Easy Bridge
+    ar_sa: Easy Bridge
+  tagline:
+    en_us: Smart home bridge for Apple Home and Matter, with its plugins built in
+    ar_sa: جسر البيت الذكي لتطبيق Home و Matter، والإضافات مضمّنة فيه
+  description:
+    en_us: |
+      Easy Bridge brings Samsung air conditioners and TVs, Sensibo and Tuya devices to Apple Home (HomeKit) and to Matter (Alexa, Google Home, SmartThings), with nothing else to install.
+      Open the page on port 8585, choose a password the first time, then scan the pairing code with the iPhone.
+      It runs beside Homebridge on the same device without conflict, and updates itself from inside the app.
+    ar_sa: |
+      يربط Easy Bridge مكيفات وتلفزيونات سامسونج وأجهزة Sensibo و Tuya بتطبيق Home (HomeKit) و Matter (Alexa و Google Home و SmartThings)، بدون أي تثبيت آخر.
+      افتح الصفحة على المنفذ 8585، واختر كلمة مرور في أول مرة، ثم امسح رمز الربط بالآيفون.
+      يعمل بجانب Homebridge على نفس الجهاز بدون تعارض، ويتحدّث من داخل التطبيق.
+  tips:
+    before_install:
+      en_us: The first time you open the page, you choose the sign-in password.
+      ar_sa: أول مرة تفتح الصفحة، تختار كلمة مرور الدخول.

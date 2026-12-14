@@ -35,6 +35,10 @@ jobs:
           npm install --no-audit --no-fund --loglevel=error
           node tools/assemble.js core-$VERSION.zip dl/electron-v$ELECTRON_VERSION-win32-x64.zip dl/win-x64/node.exe dist
           cd dist && zip -qr -9 EasyBridge-windows-x64.zip EasyBridge
+      - name: One-file program
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq nsis >/dev/null
+          bash tools/single.sh dist/EasyBridge "$VERSION" dist/EasyBridge-windows-x64.exe
       - uses: actions/upload-artifact@v4
         with:
           name: app-windows
@@ -46,10 +50,10 @@ jobs:
         run: |
           node -p "require('./latest.json').body" > notes.md
           if gh release view "v$VERSION" >/dev/null 2>&1; then
-            gh release upload "v$VERSION" dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256 --clobber
+            gh release upload "v$VERSION" dist/EasyBridge-windows-x64.exe dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256 --clobber
           else
             gh release create "v$VERSION" --title "Easy Bridge $VERSION" --notes-file notes.md --latest \
-              dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256
+              dist/EasyBridge-windows-x64.exe dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256
           fi
 
   image:

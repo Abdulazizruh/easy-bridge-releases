@@ -39,6 +39,7 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq nsis >/dev/null
           bash tools/single.sh dist/EasyBridge "$VERSION" dist/EasyBridge-windows-x64.exe
+          (cd dist && sha256sum EasyBridge-windows-x64.exe > EasyBridge-windows-x64.exe.sha256)
       - uses: actions/upload-artifact@v4
         with:
           name: app-windows
@@ -50,10 +51,10 @@ jobs:
         run: |
           node -p "require('./latest.json').body" > notes.md
           if gh release view "v$VERSION" >/dev/null 2>&1; then
-            gh release upload "v$VERSION" dist/EasyBridge-windows-x64.exe dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256 --clobber
+            gh release upload "v$VERSION" dist/EasyBridge-windows-x64.exe dist/EasyBridge-windows-x64.exe.sha256 dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256 --clobber
           else
             gh release create "v$VERSION" --title "Easy Bridge $VERSION" --notes-file notes.md --latest \
-              dist/EasyBridge-windows-x64.exe dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256
+              dist/EasyBridge-windows-x64.exe dist/EasyBridge-windows-x64.exe.sha256 dist/EasyBridge-windows-x64.zip core-$VERSION.zip core-$VERSION.zip.sha256
           fi
 
   image:

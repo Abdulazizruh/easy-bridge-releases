@@ -66,6 +66,7 @@ Section
   run:
   System::Call 'Kernel32::SetEnvironmentVariable(t "EB_DATA", t "$4")i'
   System::Call 'Kernel32::SetEnvironmentVariable(t "EB_LAUNCHER", t "$EXEPATH")i'
+  System::Call 'Kernel32::SetEnvironmentVariable(t "EB_LAUNCHER_VERSION", t "${VERSION}")i'
   ${GetParameters} $3
   Exec '"$0\EasyBridge.exe" $3'
 SectionEnd

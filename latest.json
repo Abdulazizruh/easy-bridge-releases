@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.28",
-  "body": "- Windows stops asking about the network after every restart: with one confirmation the app writes Windows' answer for both the bridge and the app — allowed on home and work networks, blocked on public ones — clearing older answers. The home page offers «Allow once» while the answer is missing, and says when Windows has the network set to «Public»; it is checked at start and every ten minutes.",
+  "tag_name": "v0.1.29",
+  "body": "- Windows comes as one program file, EasyBridge.exe. Its first start unpacks the app once into the user's local app folder; later starts open at once. Everything that belongs to the user — settings, pairings, plugins, backups and updates — sits in one folder beside it, «EasyBridge-data». Starting with Windows goes through the program file. The folder version stays available.",
   "assets": [
     {
-      "name": "core-0.1.28.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.28.zip"
+      "name": "core-0.1.29.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.29.zip"
     },
     {
-      "name": "core-0.1.28.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.28.zip.sha256"
+      "name": "core-0.1.29.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.29.zip.sha256"
     }
   ]
 }

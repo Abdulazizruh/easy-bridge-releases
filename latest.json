@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.24",
-  "body": "- «Open from devices at home» on the Windows and Mac app: when switched on, the app also opens on port 8585 from a phone, an iPad or another computer on the same network, with the password sign-in of the Linux version. The address is shown with a copy button; the password is chosen or changed from the app window, and one button signs every device out. Off until switched on; the app window itself needs no password.",
+  "tag_name": "v0.1.25",
+  "body": "- Windows: switching on «Open from devices at home» asks Windows itself for the network permission, with one confirmation, and clears any earlier block for the app. If it is refused or missing, the card says so with an «Ask for permission» button; if Windows has the network set to «Public», the card says so with a button to the network settings.",
   "assets": [
     {
-      "name": "core-0.1.24.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.24.zip"
+      "name": "core-0.1.25.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.25.zip"
     },
     {
-      "name": "core-0.1.24.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.24.zip.sha256"
+      "name": "core-0.1.25.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.25.zip.sha256"
     }
   ]
 }

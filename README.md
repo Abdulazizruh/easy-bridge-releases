@@ -9,6 +9,10 @@
 
 بجانب الملف يظهر مجلد واحد اسمه `EasyBridge-data`، وفيه الإعدادات والربط والإضافات والنسخ الاحتياطية والتحديثات. انقل الملف والمجلد معًا لتنقل كل شيء. التحديثات تصل من داخل التطبيق.
 
+| الرئيسية | التحكم | الربط |
+|---|---|---|
+| ![الرئيسية](docs/home.png) | ![التحكم](docs/control.png) | ![الربط](docs/pairing.png) |
+
 **من نسخة المجلد السابقة:** في النسخة القديمة اختر «حفظ النسخة كملف» من صفحة التحديثات والنسخ الاحتياطي، ثم في الملف الجديد اختر «استرجاع من ملف». يبقى الربط مع Home كما هو. نسخة المجلد ما زالت متاحة [هنا](https://github.com/Abdulazizruh/easy-bridge-releases/releases/latest/download/EasyBridge-windows-x64.zip).
 
 ## Linux و Raspberry Pi و CasaOS
@@ -35,6 +39,8 @@ docker run -d --name easy-bridge --network host --restart unless-stopped -v /opt
 
 **Synology:** في Container Manager أنشئ مشروعًا (Project) والصق [ملف التثبيت](https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/casaos/docker-compose.yml)، وغيّر مسار المجلد `/DATA/AppData/$AppID/data` إلى مجلد عندك مثل `/volume1/docker/easy-bridge`. يعمل على أجهزة Synology بمعالج x86 أو ARM 64-bit.
 
+**التحديثات موقّعة:** التطبيق لا يثبّت أي تحديث إلا إذا كان موقّعًا بمفتاح Easy Bridge. التفاصيل في [سياسة الأمان](SECURITY.md).
+
 [سياسة الخصوصية](PRIVACY.md)
 
 ---
@@ -44,6 +50,8 @@ A desktop app that brings smart devices into Apple Home and Matter, with the plu
 **[Download for Windows — one file](https://github.com/Abdulazizruh/easy-bridge-releases/releases/latest/download/EasyBridge-windows-x64.exe)** — put `EasyBridge.exe` in any folder and run it (the first start takes about a minute). One folder, `EasyBridge-data`, appears beside it with the settings, pairings, plugins, backups and updates; move both together to move everything. Updates arrive inside the app. The [folder version](https://github.com/Abdulazizruh/easy-bridge-releases/releases/latest/download/EasyBridge-windows-x64.zip) is still available.
 
 **Linux, Raspberry Pi, CasaOS:** the same app without a window, opened in the browser on port **8585**. In CasaOS add the app store source `https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/casaos/easy-bridge-casaos-store.zip`, or use Custom Install with the [install file](https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/casaos/docker-compose.yml). With Docker: `docker run -d --name easy-bridge --network host --restart unless-stopped -v /opt/easy-bridge:/data ghcr.io/abdulazizruh/easy-bridge:latest`. Choose the sign-in password the first time the page opens. **ZimaOS (ZimaBoard)** works the same as CasaOS. **Synology:** in Container Manager create a Project from the install file and change `/DATA/AppData/$AppID/data` to a folder of yours, such as `/volume1/docker/easy-bridge` (x86 or 64-bit ARM models).
+
+**Signed updates:** the app installs no update unless it is signed with the Easy Bridge key; see the [security policy](SECURITY.md).
 
 [Privacy policy](PRIVACY.md)
 

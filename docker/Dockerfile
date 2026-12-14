@@ -20,6 +20,9 @@ ENV EASYBRIDGE_ROOT=/data \
     NODE_ENV=production
 VOLUME /data
 EXPOSE 8585
+# Healthy while the page answers; CasaOS and monitors see a hung bridge.
+HEALTHCHECK --interval=60s --timeout=10s --start-period=120s --retries=3 \
+  CMD node -e "require('http').get('http://127.0.0.1:'+(process.env.EB_PORT||8585)+'/api/auth',(r)=>process.exit(r.statusCode===200?0:1)).on('error',()=>process.exit(1))"
 # The bridge restarts itself after an update from inside the app by exiting; the container's restart policy starts it again.
 ENTRYPOINT ["/usr/bin/tini", "--"]
 CMD ["node", "/app/boot-headless.js"]

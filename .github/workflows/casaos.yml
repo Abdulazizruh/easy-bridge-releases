@@ -1,0 +1,27 @@
+name: CasaOS
+# The CasaOS install file and app store source, for the current version. Runs after a new image, or on its own when
+# only the CasaOS files change (which does not rebuild the image).
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['casaos/**']
+permissions:
+  contents: write
+jobs:
+  casaos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install file and app store source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(node -p "require('./latest.json').tag_name.replace(/^v/,'')")
+          mkdir -p out/easy-bridge-casaos-store/Apps/EasyBridge
+          sed "s/__VERSION__/$V/" casaos/docker-compose.template.yml > out/docker-compose.yml
+          cp out/docker-compose.yml casaos/icon.png out/easy-bridge-casaos-store/Apps/EasyBridge/
+          (cd out && zip -qr easy-bridge-casaos-store.zip easy-bridge-casaos-store)
+          gh release view casaos >/dev/null 2>&1 || gh release create casaos --title "CasaOS" --notes "Install file and app store source for CasaOS. Updated with every version." --latest=false
+          gh release upload casaos out/docker-compose.yml out/easy-bridge-casaos-store.zip --clobber

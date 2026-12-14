@@ -9,11 +9,11 @@
   "assets": [
     {
       "name": "core-0.1.31.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.31.zip"
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.31/core-0.1.31.zip"
     },
     {
       "name": "core-0.1.31.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.31.zip.sha256"
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.31/core-0.1.31.zip.sha256"
     }
   ]
 }

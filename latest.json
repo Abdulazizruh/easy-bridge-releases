@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.29",
-  "body": "- Windows comes as one program file, EasyBridge.exe. Its first start unpacks the app once into the user's local app folder; later starts open at once. Everything that belongs to the user — settings, pairings, plugins, backups and updates — sits in one folder beside it, «EasyBridge-data». Starting with Windows goes through the program file. The folder version stays available.",
+  "tag_name": "v0.1.30",
+  "body": "- The one-file program unpacks the app inside its own folder, «EasyBridge-data\\app», beside the file, instead of the user's local app folder, and removes the copy 0.1.29 left there. Everything — the unpacked app, settings, pairings, backups and updates — is now in that one folder; nothing is written elsewhere. Only where the folder cannot be written to (such as Program Files) is the user's local app folder used.",
   "assets": [
     {
-      "name": "core-0.1.29.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.29.zip"
+      "name": "core-0.1.30.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.30.zip"
     },
     {
-      "name": "core-0.1.29.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.29.zip.sha256"
+      "name": "core-0.1.30.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.30.zip.sha256"
     }
   ]
 }

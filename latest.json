@@ -1,11 +1,6 @@
 {
   "tag_name": "v0.1.31",
   "body": "- Earlier downloads move to the one-file program on their own, once someone has the app window open: the folder version downloads EasyBridge.exe, checks it against its published SHA-256, moves the settings, pairings, plugins, backups and updates into «EasyBridge-data» beside it, restarts from it, and removes the old program files once the bridge runs; if anything fails, everything is put back. An older one-file program replaces itself with the newer one the same way. The home page shows the progress, then says once what changed and where everything is, and asks Windows once for the network answer at the new place.",
-  "program": {
-    "version": "0.1.31",
-    "exe": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.31/EasyBridge-windows-x64.exe",
-    "sha256": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.31/EasyBridge-windows-x64.exe.sha256"
-  },
   "assets": [
     {
       "name": "core-0.1.31.zip",

@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.21",
-  "body": "- Plugin updates on Windows no longer fail with «EBUSY: resource busy or locked»: the bridge and every plugin page are stopped before npm moves the plugin folder, a folder still held is tried again, and the bridge starts again after.",
+  "tag_name": "v0.1.22",
+  "body": "- Runs without a window on Linux, Raspberry Pi and CasaOS: the same pages open from any device at home on port 8585, signed in to with a password chosen the first time (kept as a scrypt hash; sessions last 30 days; five wrong tries wait a minute; a page from another site cannot send commands). Sign out and password change are in the app.\n- A container image for amd64 and arm64, a CasaOS install file and a CasaOS app store source come with every version.",
   "assets": [
     {
-      "name": "core-0.1.21.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.21.zip"
+      "name": "core-0.1.22.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.22.zip"
     },
     {
-      "name": "core-0.1.21.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.21.zip.sha256"
+      "name": "core-0.1.22.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.22.zip.sha256"
     }
   ]
 }

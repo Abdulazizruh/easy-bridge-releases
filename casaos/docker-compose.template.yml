@@ -8,7 +8,7 @@ services:
     restart: unless-stopped
     environment:
       EB_PORT: "8585"
-      TZ: $TZ
+      TZ: ${TZ:-UTC}
     volumes:
       - type: bind
         source: /DATA/AppData/$AppID/data
@@ -38,7 +38,10 @@ x-casaos:
   category: Home Automation
   icon: https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/casaos/icon.png
   thumbnail: https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/casaos/icon.png
-  screenshot_link: []
+  screenshot_link:
+    - https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/docs/home.png
+    - https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/docs/control.png
+    - https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/docs/pairing.png
   index: /
   port_map: "8585"
   scheme: http

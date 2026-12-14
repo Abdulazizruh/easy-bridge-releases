@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.25",
-  "body": "- Windows: switching on «Open from devices at home» asks Windows itself for the network permission, with one confirmation, and clears any earlier block for the app. If it is refused or missing, the card says so with an «Ask for permission» button; if Windows has the network set to «Public», the card says so with a button to the network settings.",
+  "tag_name": "v0.1.26",
+  "body": "- The password form opens only when «Choose password» or «Change password» is pressed, inside the home-devices card, with a Cancel button; the current password is asked only once one is set. It no longer sits open on the updates page of the app window.\n- What is typed in a page's fields is kept when the page refreshes.",
   "assets": [
     {
-      "name": "core-0.1.25.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.25.zip"
+      "name": "core-0.1.26.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.26.zip"
     },
     {
-      "name": "core-0.1.25.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.25.zip.sha256"
+      "name": "core-0.1.26.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.26.zip.sha256"
     }
   ]
 }

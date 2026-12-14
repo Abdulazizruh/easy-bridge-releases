@@ -1,14 +1,19 @@
 {
-  "tag_name": "v0.1.30",
-  "body": "- The one-file program unpacks the app inside its own folder, «EasyBridge-data\\app», beside the file, instead of the user's local app folder, and removes the copy 0.1.29 left there. Everything — the unpacked app, settings, pairings, backups and updates — is now in that one folder; nothing is written elsewhere. Only where the folder cannot be written to (such as Program Files) is the user's local app folder used.",
+  "tag_name": "v0.1.31",
+  "body": "- Earlier downloads move to the one-file program on their own, once someone has the app window open: the folder version downloads EasyBridge.exe, checks it against its published SHA-256, moves the settings, pairings, plugins, backups and updates into «EasyBridge-data» beside it, restarts from it, and removes the old program files once the bridge runs; if anything fails, everything is put back. An older one-file program replaces itself with the newer one the same way. The home page shows the progress, then says once what changed and where everything is, and asks Windows once for the network answer at the new place.",
+  "program": {
+    "version": "0.1.31",
+    "exe": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.31/EasyBridge-windows-x64.exe",
+    "sha256": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.31/EasyBridge-windows-x64.exe.sha256"
+  },
   "assets": [
     {
-      "name": "core-0.1.30.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.30.zip"
+      "name": "core-0.1.31.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.31.zip"
     },
     {
-      "name": "core-0.1.30.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.30.zip.sha256"
+      "name": "core-0.1.31.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.31.zip.sha256"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.1.32",
-  "body": "- Switching the folder version to the one-file program removes only the old program's own known files; anything else beside it stays. The switch runs only from a real Easy Bridge folder, and the update notice names the program entry so 0.1.31 never acts on it.\n- An app update that ships a newer plugin replaces only that plugin; the others keep the versions they were updated to.\n- Restoring a backup unpacks and checks it in a folder of its own first. The current data is moved aside, comes back if the swap fails, and stays as «data.before-restore» until the next restore.\n- Plugin updates that arrive together are installed in one stop of the bridge.\n\n- Updates are signed: the app installs an update, and the one-file program replaces itself, only when the file's checksum carries a valid Ed25519 signature from the Easy Bridge key, whose public half is pinned in the app. A file that only matches a published checksum is refused.\n- Update links point at each release's own files, which do not change once published, instead of a branch.\n- Releases are built, signed and checked in a private build; the public repository holds no binaries and nothing that can sign. The container image is built only after the package's signature is checked, with provenance and an SBOM, and reports its health.",
+  "tag_name": "v0.1.33",
+  "body": "- «Add device» asks which maker the device is from (Samsung, Tuya, Sensibo), with each plugin's own icon, then opens that plugin's own setup: the TV wizard, or the plugin's settings page.",
   "launcher": {
     "version": "0.1.32",
     "exe": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/EasyBridge-windows-x64.exe",
@@ -8,16 +8,16 @@
   },
   "assets": [
     {
-      "name": "core-0.1.32.zip",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/core-0.1.32.zip"
+      "name": "core-0.1.33.zip",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.33/core-0.1.33.zip"
     },
     {
-      "name": "core-0.1.32.zip.sha256",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/core-0.1.32.zip.sha256"
+      "name": "core-0.1.33.zip.sha256",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.33/core-0.1.33.zip.sha256"
     },
     {
-      "name": "core-0.1.32.zip.sha256.sig",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/core-0.1.32.zip.sha256.sig"
+      "name": "core-0.1.33.zip.sha256.sig",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.33/core-0.1.33.zip.sha256.sig"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "tag_name": "v0.1.27",
-  "body": "- Sign-in from devices at home takes a user name and a password, both chosen together (a password set before keeps working with the user name «admin»). The sign-in page shows the second password field only when choosing them the first time, follows the app's language, and tells how to recover forgotten details.",
+  "tag_name": "v0.1.28",
+  "body": "- Windows stops asking about the network after every restart: with one confirmation the app writes Windows' answer for both the bridge and the app — allowed on home and work networks, blocked on public ones — clearing older answers. The home page offers «Allow once» while the answer is missing, and says when Windows has the network set to «Public»; it is checked at start and every ten minutes.",
   "assets": [
     {
-      "name": "core-0.1.27.zip",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.27.zip"
+      "name": "core-0.1.28.zip",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.28.zip"
     },
     {
-      "name": "core-0.1.27.zip.sha256",
-      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.27.zip.sha256"
+      "name": "core-0.1.28.zip.sha256",
+      "browser_download_url": "https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/core-0.1.28.zip.sha256"
     }
   ]
 }

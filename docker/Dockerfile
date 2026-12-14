@@ -10,6 +10,7 @@ LABEL org.opencontainers.image.title="Easy Bridge" \
 COPY core-${VERSION}.zip /tmp/core.zip
 RUN apt-get update \
  && apt-get install -y --no-install-recommends unzip ca-certificates tini \
+ && mkdir -p /app \
  && unzip -q /tmp/core.zip -d /app/core \
  && cp /app/core/boot-headless.js /app/boot-headless.js \
  && rm /tmp/core.zip \

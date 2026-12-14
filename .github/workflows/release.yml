@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['latest.json']
+    paths: ['latest.json', 'docker/**', 'casaos/**']
 permissions:
   contents: write
 env:

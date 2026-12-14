@@ -1,14 +1,23 @@
 {
-  "tag_name": "v0.1.31",
-  "body": "- Earlier downloads move to the one-file program on their own, once someone has the app window open: the folder version downloads EasyBridge.exe, checks it against its published SHA-256, moves the settings, pairings, plugins, backups and updates into «EasyBridge-data» beside it, restarts from it, and removes the old program files once the bridge runs; if anything fails, everything is put back. An older one-file program replaces itself with the newer one the same way. The home page shows the progress, then says once what changed and where everything is, and asks Windows once for the network answer at the new place.",
+  "tag_name": "v0.1.32",
+  "body": "- Switching the folder version to the one-file program removes only the old program's own known files; anything else beside it stays. The switch runs only from a real Easy Bridge folder, and the update notice names the program entry so 0.1.31 never acts on it.\n- An app update that ships a newer plugin replaces only that plugin; the others keep the versions they were updated to.\n- Restoring a backup unpacks and checks it in a folder of its own first. The current data is moved aside, comes back if the swap fails, and stays as «data.before-restore» until the next restore.\n- Plugin updates that arrive together are installed in one stop of the bridge.\n\n- Updates are signed: the app installs an update, and the one-file program replaces itself, only when the file's checksum carries a valid Ed25519 signature from the Easy Bridge key, whose public half is pinned in the app. A file that only matches a published checksum is refused.\n- Update links point at each release's own files, which do not change once published, instead of a branch.\n- Releases are built, signed and checked in a private build; the public repository holds no binaries and nothing that can sign. The container image is built only after the package's signature is checked, with provenance and an SBOM, and reports its health.",
+  "launcher": {
+    "version": "0.1.32",
+    "exe": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/EasyBridge-windows-x64.exe",
+    "sha256": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/EasyBridge-windows-x64.exe.sha256"
+  },
   "assets": [
     {
-      "name": "core-0.1.31.zip",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.31/core-0.1.31.zip"
+      "name": "core-0.1.32.zip",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/core-0.1.32.zip"
     },
     {
-      "name": "core-0.1.31.zip.sha256",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.31/core-0.1.31.zip.sha256"
+      "name": "core-0.1.32.zip.sha256",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/core-0.1.32.zip.sha256"
+    },
+    {
+      "name": "core-0.1.32.zip.sha256.sig",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/core-0.1.32.zip.sha256.sig"
     }
   ]
 }

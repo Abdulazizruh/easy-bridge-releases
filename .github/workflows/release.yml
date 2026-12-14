@@ -35,6 +35,11 @@ jobs:
           npm install --no-audit --no-fund --loglevel=error
           node tools/assemble.js core-$VERSION.zip dl/electron-v$ELECTRON_VERSION-win32-x64.zip dl/win-x64/node.exe dist
           cd dist && zip -qr -9 EasyBridge-windows-x64.zip EasyBridge
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-windows
+          path: dist/EasyBridge
+          retention-days: 3
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}
@@ -87,3 +92,40 @@ jobs:
           (cd out && zip -qr easy-bridge-casaos-store.zip easy-bridge-casaos-store)
           gh release view casaos >/dev/null 2>&1 || gh release create casaos --title "CasaOS" --notes "Install file and app store source for CasaOS. Updated with every version." --latest=false
           gh release upload casaos out/docker-compose.yml out/easy-bridge-casaos-store.zip --clobber
+
+  store:
+    # The Microsoft Store package (MSIX), built once the identity from Partner Center is in store/identity.json.
+    # It is unsigned: the Store signs it after certification. It is uploaded by hand in Partner Center.
+    needs: windows
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Identity
+        id: id
+        shell: pwsh
+        run: |
+          $i = Get-Content store/identity.json | ConvertFrom-Json
+          if (-not $i.name) { "ready=false" >> $env:GITHUB_OUTPUT; Write-Host "No Store identity yet: the Store package is not built."; exit 0 }
+          "ready=true" >> $env:GITHUB_OUTPUT
+      - uses: actions/download-artifact@v4
+        if: steps.id.outputs.ready == 'true'
+        with:
+          name: app-windows
+          path: pkg
+      - name: Package
+        if: steps.id.outputs.ready == 'true'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $i = Get-Content store/identity.json | ConvertFrom-Json
+          $v = (Get-Content latest.json | ConvertFrom-Json).tag_name.TrimStart('v')
+          $m = (Get-Content store/AppxManifest.template.xml -Raw).Replace('__NAME__', $i.name).Replace('__PUBLISHER__', [Security.SecurityElement]::Escape($i.publisher)).Replace('__PUBLISHER_DISPLAY__', [Security.SecurityElement]::Escape($i.publisherDisplayName)).Replace('__DISPLAY__', $i.displayName).Replace('__VERSION__', "$v.0")
+          Set-Content -Path pkg/AppxManifest.xml -Value $m -Encoding utf8
+          Copy-Item -Recurse store/Assets pkg/Assets
+          $tool = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\*\x64\makeappx.exe" | Sort-Object FullName -Descending | Select-Object -First 1
+          & $tool.FullName pack /d pkg /p "EasyBridge-store-$v.msix" /o
+          if ($LASTEXITCODE -ne 0) { exit 1 }
+          gh release upload "v$v" "EasyBridge-store-$v.msix" --clobber

@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.1.33",
-  "body": "- «Add device» asks which maker the device is from (Samsung, Tuya, Sensibo), with each plugin's own icon, then opens that plugin's own setup: the TV wizard, or the plugin's settings page.",
+  "tag_name": "v0.1.34",
+  "body": "- Plugin store: every Homebridge plugin that carries an easybridge.json and the keyword «easybridge» shows after an hourly automatic check (no install scripts, no known critical vulnerabilities, only the web addresses it declares). Tiers: by Easy Bridge, verified, checked; an unverified plugin asks for a second press with the check results. Installed at the exact checked version, removable, its settings kept.\n- Developers and verification page: the guide for plugin authors, and an owner mode (a GitHub token kept on this computer only) where verification requests are decided on their card.\n- Plugins without a settings page of their own get fields built from their config.schema.json; a plugin's own page is found also where config.schema.json points (customUiPath).\n- Home Assistant link (built in): connect with the address and a long-lived token, choose entities for Easy Bridge only or also for Apple Home and Matter. Lights, switches, fans, covers, locks, sensors and climate; commands go to Home Assistant over one WebSocket.\n- Control page: devices offered to Easy Bridge only get their own card; standard feature keys and values (DEVICE-STANDARD.md) are named in the page's language.",
   "launcher": {
     "version": "0.1.32",
     "exe": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/EasyBridge-windows-x64.exe",
@@ -8,16 +8,16 @@
   },
   "assets": [
     {
-      "name": "core-0.1.33.zip",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.33/core-0.1.33.zip"
+      "name": "core-0.1.34.zip",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.34/core-0.1.34.zip"
     },
     {
-      "name": "core-0.1.33.zip.sha256",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.33/core-0.1.33.zip.sha256"
+      "name": "core-0.1.34.zip.sha256",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.34/core-0.1.34.zip.sha256"
     },
     {
-      "name": "core-0.1.33.zip.sha256.sig",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.33/core-0.1.33.zip.sha256.sig"
+      "name": "core-0.1.34.zip.sha256.sig",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.34/core-0.1.34.zip.sha256.sig"
     }
   ]
 }

@@ -1,0 +1,52 @@
+# Tuya Easy · `homebridge-tuya-easy`
+
+> صفحة يكتبها الفحص الآلي لمتجر Easy Bridge حسب [السياسة](../../POLICIES.md). للاعتراض على قرار: [اعتراض](https://github.com/Abdulazizruh/easy-bridge-releases/issues/new?template=objection.yml) خلال 14 يومًا.
+> This page is written by the Easy Bridge store's checker under the [policy](../../POLICIES.md). To object to a decision: [objection](https://github.com/Abdulazizruh/easy-bridge-releases/issues/new?template=objection.yml) within 14 days.
+
+## العربية
+
+- النسخة: `1.5.3`
+- الدرجة: **من Easy Bridge · موثّقة في Easy Bridge**
+
+### معادلة الجودة: 65 / 100 (المحترفة من 75)
+
+| المعيار | القيمة | النقاط |
+|---|---|---|
+| التنزيلات الشهرية | 8,503 | 24.1 / 25 |
+| النجوم على GitHub | 1 | 1.1 / 15 |
+| التفرعات | 0 | 0 / 5 |
+| حداثة آخر إصدار | قبل يومين | 15 / 15 |
+| صحة البلاغات | 0% مغلقة (0/1) | 0 / 15 |
+| اختبارات وبناء آلي | اختبارات · بناء ناجح | 10 / 10 |
+| التحكم بكل الخصائص | مدعوم | 10 / 10 |
+| الوصفان والأيقونة | عربي · إنجليزي · أيقونة | 5 / 5 |
+
+### الفحص الآلي
+
+- ✓ إضافة من Easy Bridge
+- ✓ لا تشغّل أوامر عند التثبيت
+- ✓ لا توجد ثغرات معروفة في مكتباتها
+
+## English
+
+- Version: `1.5.3`
+- Level: **By Easy Bridge · Verified in Easy Bridge**
+
+### Quality score: 65 / 100 (professional from 75)
+
+| Criterion | Value | Points |
+|---|---|---|
+| Monthly downloads | 8,503 | 24.1 / 25 |
+| GitHub stars | 1 | 1.1 / 15 |
+| Forks | 0 | 0 / 5 |
+| Latest release | 2 days ago | 15 / 15 |
+| Issue health | 0% closed (0/1) | 0 / 15 |
+| Tests and automatic build | tests · build passing | 10 / 10 |
+| Full control (hostControl.js) | supported | 10 / 10 |
+| Descriptions and icon | Arabic · English · icon | 5 / 5 |
+
+### Automatic check
+
+- ✓ A plugin by Easy Bridge
+- ✓ Runs no commands at install
+- ✓ No known vulnerabilities in its libraries

@@ -1,10 +1,12 @@
 {
-  "updated": "2026-12-18T09:08:53.176Z",
+  "updated": "2026-12-18T10:37:06.526Z",
   "criteria": {
     "downloads": 1000,
-    "months": 6
+    "months": 6,
+    "pro": 75
   },
   "policy": "homebridge-verified",
+  "policyVersion": "1.0",
   "plugins": [
     {
       "name": "homebridge-samsung-local",
@@ -44,21 +46,91 @@
           "ok": true,
           "ar": "لا توجد ثغرات معروفة في مكتباتها",
           "en": "No known vulnerabilities in its libraries"
-        },
-        {
-          "ok": true,
-          "ar": "38,556 تنزيل شهريًا",
-          "en": "38,556 downloads a month"
-        },
-        {
-          "ok": true,
-          "ar": "آخر إصدار حديث",
-          "en": "Recent release"
         }
       ],
       "status": "meets",
+      "github": {
+        "repo": "Abdulazizruh/homebridge-samsung-local",
+        "stars": 5,
+        "forks": 0,
+        "issues": {
+          "all": 3,
+          "closed": 0
+        },
+        "ci": true,
+        "at": "2026-12-18T10:36:56.642Z"
+      },
+      "score": {
+        "total": 67,
+        "items": [
+          {
+            "key": "downloads",
+            "max": 25,
+            "points": 25,
+            "value": 38556
+          },
+          {
+            "key": "stars",
+            "max": 15,
+            "points": 2.4,
+            "value": 5
+          },
+          {
+            "key": "forks",
+            "max": 5,
+            "points": 0,
+            "value": 0
+          },
+          {
+            "key": "recency",
+            "max": 15,
+            "points": 15,
+            "value": 0
+          },
+          {
+            "key": "issues",
+            "max": 15,
+            "points": 0,
+            "value": {
+              "all": 3,
+              "closed": 0
+            }
+          },
+          {
+            "key": "ci",
+            "max": 10,
+            "points": 10,
+            "value": {
+              "tests": true,
+              "ci": true
+            }
+          },
+          {
+            "key": "hostControl",
+            "max": 10,
+            "points": 10,
+            "value": true
+          },
+          {
+            "key": "describe",
+            "max": 5,
+            "points": 5,
+            "value": {
+              "ar": true,
+              "en": true,
+              "icon": true
+            }
+          }
+        ]
+      },
+      "mine": true,
       "tier": "mine",
-      "homebridgeVerified": true
+      "level": 2,
+      "homebridgeVerified": true,
+      "decision": null,
+      "blocked": null,
+      "kind": null,
+      "page": "https://github.com/Abdulazizruh/easy-bridge-releases/blob/main/catalog/plugins/homebridge-samsung-local.md"
     },
     {
       "name": "homebridge-tuya-easy",
@@ -98,21 +170,91 @@
           "ok": true,
           "ar": "لا توجد ثغرات معروفة في مكتباتها",
           "en": "No known vulnerabilities in its libraries"
-        },
-        {
-          "ok": true,
-          "ar": "8,503 تنزيل شهريًا",
-          "en": "8,503 downloads a month"
-        },
-        {
-          "ok": true,
-          "ar": "آخر إصدار حديث",
-          "en": "Recent release"
         }
       ],
       "status": "meets",
+      "github": {
+        "repo": "Abdulazizruh/homebridge-tuya-easy",
+        "stars": 1,
+        "forks": 0,
+        "issues": {
+          "all": 1,
+          "closed": 0
+        },
+        "ci": true,
+        "at": "2026-12-18T10:37:02.951Z"
+      },
+      "score": {
+        "total": 65,
+        "items": [
+          {
+            "key": "downloads",
+            "max": 25,
+            "points": 24.1,
+            "value": 8503
+          },
+          {
+            "key": "stars",
+            "max": 15,
+            "points": 1.1,
+            "value": 1
+          },
+          {
+            "key": "forks",
+            "max": 5,
+            "points": 0,
+            "value": 0
+          },
+          {
+            "key": "recency",
+            "max": 15,
+            "points": 15,
+            "value": 2
+          },
+          {
+            "key": "issues",
+            "max": 15,
+            "points": 0,
+            "value": {
+              "all": 1,
+              "closed": 0
+            }
+          },
+          {
+            "key": "ci",
+            "max": 10,
+            "points": 10,
+            "value": {
+              "tests": true,
+              "ci": true
+            }
+          },
+          {
+            "key": "hostControl",
+            "max": 10,
+            "points": 10,
+            "value": true
+          },
+          {
+            "key": "describe",
+            "max": 5,
+            "points": 5,
+            "value": {
+              "ar": true,
+              "en": true,
+              "icon": true
+            }
+          }
+        ]
+      },
+      "mine": true,
       "tier": "mine",
-      "homebridgeVerified": false
+      "level": 2,
+      "homebridgeVerified": false,
+      "decision": null,
+      "blocked": null,
+      "kind": null,
+      "page": "https://github.com/Abdulazizruh/easy-bridge-releases/blob/main/catalog/plugins/homebridge-tuya-easy.md"
     },
     {
       "name": "homebridge-sensibo-easy",
@@ -152,22 +294,98 @@
           "ok": true,
           "ar": "لا توجد ثغرات معروفة في مكتباتها",
           "en": "No known vulnerabilities in its libraries"
-        },
-        {
-          "ok": true,
-          "ar": "10,605 تنزيل شهريًا",
-          "en": "10,605 downloads a month"
-        },
-        {
-          "ok": true,
-          "ar": "آخر إصدار حديث",
-          "en": "Recent release"
         }
       ],
       "status": "meets",
+      "github": {
+        "repo": "Abdulazizruh/homebridge-sensibo-easy",
+        "stars": 0,
+        "forks": 0,
+        "issues": {
+          "all": 0,
+          "closed": 0
+        },
+        "ci": true,
+        "at": "2026-12-18T10:37:06.526Z"
+      },
+      "score": {
+        "total": 80,
+        "items": [
+          {
+            "key": "downloads",
+            "max": 25,
+            "points": 25,
+            "value": 10605
+          },
+          {
+            "key": "stars",
+            "max": 15,
+            "points": 0,
+            "value": 0
+          },
+          {
+            "key": "forks",
+            "max": 5,
+            "points": 0,
+            "value": 0
+          },
+          {
+            "key": "recency",
+            "max": 15,
+            "points": 15,
+            "value": 4
+          },
+          {
+            "key": "issues",
+            "max": 15,
+            "points": 15,
+            "value": {
+              "all": 0,
+              "closed": 0
+            }
+          },
+          {
+            "key": "ci",
+            "max": 10,
+            "points": 10,
+            "value": {
+              "tests": true,
+              "ci": true
+            }
+          },
+          {
+            "key": "hostControl",
+            "max": 10,
+            "points": 10,
+            "value": true
+          },
+          {
+            "key": "describe",
+            "max": 5,
+            "points": 5,
+            "value": {
+              "ar": true,
+              "en": true,
+              "icon": true
+            }
+          }
+        ]
+      },
+      "mine": true,
       "tier": "mine",
-      "homebridgeVerified": false
+      "level": 3,
+      "homebridgeVerified": false,
+      "decision": null,
+      "blocked": null,
+      "kind": null,
+      "page": "https://github.com/Abdulazizruh/easy-bridge-releases/blob/main/catalog/plugins/homebridge-sensibo-easy.md",
+      "best": [
+        "ac",
+        "purifier",
+        "air-quality"
+      ]
     }
   ],
-  "review": []
+  "review": [],
+  "withdrawn": []
 }

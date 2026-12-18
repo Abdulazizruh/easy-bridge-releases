@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T15:05:00.865Z",
+  "updated": "2026-12-18T23:44:45.703Z",
   "criteria": {
     "downloads": 1000,
     "months": 6,
@@ -10,8 +10,8 @@
   "plugins": [
     {
       "name": "homebridge-samsung-local",
-      "version": "2.0.25",
-      "published": "2026-12-17T21:48:36.097Z",
+      "version": "2.0.27",
+      "published": "2026-12-18T23:23:03.760Z",
       "downloads": 38913,
       "repo": "https://github.com/Abdulazizruh/homebridge-samsung-local",
       "title": "Samsung Local",
@@ -209,7 +209,7 @@
             "key": "recency",
             "max": 15,
             "points": 15,
-            "value": 2
+            "value": 3
           },
           {
             "key": "issues",

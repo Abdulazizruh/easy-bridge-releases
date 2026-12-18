@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:48:17.064Z",
+  "updated": "2026-12-18T07:49:33.225Z",
   "criteria": {
     "downloads": 1000,
     "months": 6
@@ -9,7 +9,7 @@
       "name": "homebridge-samsung-local",
       "version": "2.0.25",
       "published": "2026-12-17T21:48:36.097Z",
-      "downloads": 0,
+      "downloads": 38556,
       "repo": "https://github.com/Abdulazizruh/homebridge-samsung-local",
       "title": "Samsung Local",
       "description": {
@@ -45,10 +45,9 @@
           "en": "No known vulnerabilities in its libraries"
         },
         {
-          "ok": false,
-          "warn": true,
-          "ar": "0 تنزيل شهريًا، أقل من حد التوثيق",
-          "en": "0 downloads a month, under the verification bar"
+          "ok": true,
+          "ar": "38,556 تنزيل شهريًا",
+          "en": "38,556 downloads a month"
         },
         {
           "ok": true,
@@ -56,14 +55,14 @@
           "en": "Recent release"
         }
       ],
-      "status": "short",
+      "status": "meets",
       "tier": "mine"
     },
     {
       "name": "homebridge-tuya-easy",
       "version": "1.5.3",
       "published": "2026-12-15T23:12:12.330Z",
-      "downloads": 0,
+      "downloads": 8503,
       "repo": "https://github.com/Abdulazizruh/homebridge-tuya-easy",
       "title": "Tuya Easy",
       "description": {
@@ -99,10 +98,9 @@
           "en": "No known vulnerabilities in its libraries"
         },
         {
-          "ok": false,
-          "warn": true,
-          "ar": "0 تنزيل شهريًا، أقل من حد التوثيق",
-          "en": "0 downloads a month, under the verification bar"
+          "ok": true,
+          "ar": "8,503 تنزيل شهريًا",
+          "en": "8,503 downloads a month"
         },
         {
           "ok": true,
@@ -110,14 +108,14 @@
           "en": "Recent release"
         }
       ],
-      "status": "short",
+      "status": "meets",
       "tier": "mine"
     },
     {
       "name": "homebridge-sensibo-easy",
       "version": "1.3.0",
       "published": "2026-12-14T03:59:49.056Z",
-      "downloads": 0,
+      "downloads": 10605,
       "repo": "https://github.com/Abdulazizruh/homebridge-sensibo-easy",
       "title": "Sensibo Easy",
       "description": {
@@ -153,10 +151,9 @@
           "en": "No known vulnerabilities in its libraries"
         },
         {
-          "ok": false,
-          "warn": true,
-          "ar": "0 تنزيل شهريًا، أقل من حد التوثيق",
-          "en": "0 downloads a month, under the verification bar"
+          "ok": true,
+          "ar": "10,605 تنزيل شهريًا",
+          "en": "10,605 downloads a month"
         },
         {
           "ok": true,
@@ -164,7 +161,7 @@
           "en": "Recent release"
         }
       ],
-      "status": "short",
+      "status": "meets",
       "tier": "mine"
     }
   ],

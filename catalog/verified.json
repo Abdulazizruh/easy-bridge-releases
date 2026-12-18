@@ -6,5 +6,9 @@
     "homebridge-sensibo-easy"
   ],
   "verified": [],
-  "rejected": []
+  "pro": [],
+  "rejected": [],
+  "declined": [],
+  "actions": {},
+  "blocked": {}
 }

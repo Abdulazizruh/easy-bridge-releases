@@ -9,7 +9,7 @@ Easy Bridge تطبيق لـ Windows و Linux يشغّل محرك Homebridge نف
 **المتجر يقبل حاليًا الإضافات الموثّقة في برنامج «Verified by Homebridge» فقط.** نعتمد مراجعة فريق Homebridge جهةً ثالثةً للثقة بالإضافة، ثم نشغّل فحصنا الآلي فوقها. والإضافة غير الموثّقة تبقى في قائمة الانتظار ولا تظهر للمستخدمين، حتى تُوثَّق في Homebridge.
 
 - طريقة التوثيق ومعاييره عند Homebridge: https://github.com/homebridge/verified
-- Easy Bridge مشروع مستقل، ولا علاقة له بفريق Homebridge، ولا يمثّله. وعبارة «موثّقة في Homebridge» في المتجر تنقل حالة الإضافة في قائمة Homebridge الرسمية كما هي.
+- Easy Bridge مشروع مستقل، ولا يرتبط بفريق Homebridge، ولا يمثّله. وعبارة «موثّقة في Homebridge» في المتجر تنقل حالة الإضافة في قائمة Homebridge الرسمية كما هي.
 
 ### الطريقة الأسرع: أداة الانضمام
 
@@ -58,12 +58,17 @@ curl -fsSLO https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/
 - تتصل فقط بالعناوين المذكورة في `network`.
 - تذكر اسم منصتها في `config.schema.json`.
 
-### من يظهر في المتجر
+### من يظهر في المتجر، ودرجات التوثيق
 
-- **موثّقة:** موثّقة في Homebridge، ونجحت في فحصنا الآلي.
-- **بانتظار التوثيق:** لم تُوثَّق في Homebridge بعد. لا تظهر للمستخدمين، وتظهر تلقائيًا بعد توثيقها.
-- **فشلت في الفحص:** لا تظهر، حتى لو كانت موثّقة في Homebridge.
-- صاحب Easy Bridge يستطيع قبول إضافة بعينها للتجربة قبل توثيقها.
+القواعد كاملة في [سياسة المتجر](POLICIES.md). باختصار:
+
+- **الدرجة 1 · موثّقة في Homebridge:** آليًا، متى كانت موثّقة في Homebridge ونجحت في فحصنا الآلي.
+- **الدرجة 2 · موثّقة في Easy Bridge:** بقرار المتجر بعد تجربة فعلية، مع وصف عربي وإنجليزي واتباع [معيار الأجهزة](DEVICE-STANDARD.md).
+- **الدرجة 3 · محترفة ★:** بقرار المتجر متى بلغت 75 نقطة أو أكثر في معادلة الجودة (التنزيلات، النجوم، التفرعات، حداثة الإصدار، صحة البلاغات، الاختبارات والبناء الآلي، `hostControl.js`، الوصفان والأيقونة). والأعلى نقاطًا في كل نوع جهاز تحمل شارة «الأفضل في فئته».
+- **بانتظار التوثيق:** لم تُوثَّق في Homebridge بعد. لا تظهر للمستخدمين، وتظهر تلقائيًا بعد توثيقها. وصاحب Easy Bridge يستطيع قبول إضافة بعينها للتجربة قبل توثيقها.
+- **فشلت في الفحص:** لا تظهر، حتى لو كانت موثّقة في Homebridge، وتعود تلقائيًا بعد الإصلاح.
+
+نقاط إضافتك ونتيجة فحصها وأي قرار عليها تظهر في صفحتها العامة: [catalog/README.md](catalog/README.md). وللمتجر حق خفض الدرجة أو سحب التوثيق أو سحب الإضافة أو إيقاف نسخة منها عند المخالفة، ولك الاعتراض خلال 14 يومًا بالنموذج «اعتراض».
 
 ### 4. اختياري: التحكم بكل الخصائص
 
@@ -90,6 +95,6 @@ curl -fsSLO https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/
 3. **Publish on npm as usual.** The store picks it up within an hour and runs the automatic check: no install scripts, no known critical vulnerabilities, only the declared web addresses, a platform named in `config.schema.json`.
 4. **Optional:** [examples/hostControl.js](examples/hostControl.js) shows every feature of your devices on the Control page, also the ones not in Apple Home. It works only inside Easy Bridge.
 
-**Who shows in the store:** *verified* (verified by Homebridge and passed our automatic check). *Waiting* (not yet verified by Homebridge) and *failed* plugins are not shown. The Easy Bridge owner can accept one plugin for a trial before its verification.
+**Who shows in the store, and the levels** (full rules in the [store policy](POLICIES.md)): **level 1, verified by Homebridge**, automatically, once Homebridge verified it and it passed our check · **level 2, verified in Easy Bridge**, the store's decision after a real trial, with Arabic and English descriptions and the [device standard](DEVICE-STANDARD.md) · **level 3, professional ★**, the store's decision at 75 points or more in the quality score (downloads, stars, forks, release recency, issue health, tests and build, `hostControl.js`, descriptions and icon); the highest score for each kind of device carries "Best in its category". *Waiting* (not yet verified by Homebridge) and *failed* plugins are not shown; the Easy Bridge owner can accept one plugin for a trial before its verification. Your score, check result and any decision show on your plugin's public page: [catalog/README.md](catalog/README.md). The store may lower or withdraw verification, remove a plugin or stop a version when the rules are broken; you may object within 14 days with the "Objection" form.
 
 **Settings:** a plugin's own settings page (`homebridge-ui`) shows as it is; without one, Easy Bridge builds the fields from `config.schema.json`.

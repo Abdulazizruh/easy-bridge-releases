@@ -1,0 +1,37 @@
+name: اعتراض على قرار · Objection to a decision
+description: لصاحب الإضافة، خلال 14 يومًا من القرار · For a plugin's owner, within 14 days of the decision
+title: "اعتراض · Objection: "
+labels: [objection]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        يُرد على الاعتراض خلال 7 أيام، والقرار بعده نهائي. السياسة: [POLICIES.md](https://github.com/Abdulazizruh/easy-bridge-releases/blob/main/POLICIES.md)
+        An objection is answered within 7 days; the decision is then final. Policy: [POLICIES.md](https://github.com/Abdulazizruh/easy-bridge-releases/blob/main/POLICIES.md)
+  - type: input
+    id: plugin
+    attributes:
+      label: اسم الإضافة على npm · Plugin name on npm
+      placeholder: homebridge-example
+    validations:
+      required: true
+  - type: input
+    id: decision
+    attributes:
+      label: القرار الذي تعترض عليه · The decision you object to
+      description: كما يظهر في صفحة الإضافة العامة · As shown on the plugin's public page
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: سبب الاعتراض، وما أصلحته · Why you object, and what you fixed
+    validations:
+      required: true
+  - type: checkboxes
+    id: owner
+    attributes:
+      label: التأكيد · Confirmation
+      options:
+        - label: أنا صاحب هذه الإضافة أو أحد القائمين عليها · I own or maintain this plugin
+          required: true

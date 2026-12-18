@@ -9,6 +9,8 @@ on:
     paths: ['catalog/verified.json', 'tools/catalog.js']
 permissions:
   contents: write
+  actions: read
+  issues: read
 concurrency: { group: catalog, cancel-in-progress: false }
 jobs:
   check:
@@ -19,6 +21,9 @@ jobs:
         with: { node-version: 22 }
       - name: Check the plugins
         run: node tools/catalog.js
+        env:
+          # read-only figures for the quality score: stars, forks, issues and build results of public repositories
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Save the catalog
         run: |
           git config user.name "Abdulazizruh"

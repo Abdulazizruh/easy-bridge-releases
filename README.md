@@ -69,6 +69,6 @@ curl -fsSLO https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/
 
 **شرط أساسي:** المتجر يقبل حاليًا الإضافات الموثّقة في «Verified by Homebridge» فقط. · **Basic requirement:** for now the store accepts only plugins verified by Homebridge.
 
-الشرح الكامل · Full guide: [DEVELOPERS.md](DEVELOPERS.md) · معيار الأجهزة · Device standard: [DEVICE-STANDARD.md](DEVICE-STANDARD.md)
+الشرح الكامل · Full guide: [DEVELOPERS.md](DEVELOPERS.md) · سياسة المتجر ودرجات التوثيق · Store policy and levels: [POLICIES.md](POLICIES.md) · معيار الأجهزة · Device standard: [DEVICE-STANDARD.md](DEVICE-STANDARD.md) · الإضافات ونقاطها · Plugins and scores: [catalog/README.md](catalog/README.md)
 
-Easy Bridge مشروع مستقل، ولا علاقة له بفريق Homebridge ولا بفريق Home Assistant. · Easy Bridge is independent and not affiliated with the Homebridge or Home Assistant teams.
+Easy Bridge مشروع مستقل، ولا يرتبط بفريق Homebridge أو فريق Home Assistant. · Easy Bridge is independent and not affiliated with the Homebridge or Home Assistant teams.

@@ -1,0 +1,38 @@
+name: بلاغ عن إضافة · Report a plugin
+description: مخالفة لسياسة المتجر (للثغرات الأمنية استخدم البلاغ الخاص) · A breach of the store policy (for security holes use a private report)
+title: "بلاغ · Report: "
+labels: [report]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **الثغرات الأمنية لا تُكتب هنا:** أرسلها بشكل خاص من تبويب Security (Report a vulnerability)، كما في [SECURITY.md](https://github.com/Abdulazizruh/easy-bridge-releases/blob/main/SECURITY.md).
+        **Security holes do not go here:** send them privately from the Security tab (Report a vulnerability), as [SECURITY.md](https://github.com/Abdulazizruh/easy-bridge-releases/blob/main/SECURITY.md) explains.
+  - type: input
+    id: plugin
+    attributes:
+      label: اسم الإضافة على npm ونسختها · Plugin name on npm and version
+      placeholder: homebridge-example 1.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: نوع المخالفة · Kind of breach
+      options:
+        - وصف ناقص أو غير دقيق · Missing or inaccurate description
+        - تتصل بعنوان غير مذكور في ملفها · Contacts an address not in its file
+        - سلوك غير مذكور في وصفها · Behaviour not in its description
+        - تجمع بيانات أو ترسلها دون إفصاح · Collects or sends data without saying so
+        - إعلانات أو دفع داخل الإضافة · Ads or in-plugin payment
+        - تنتحل إضافة أخرى · Impersonates another plugin
+        - غير ذلك · Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: ما الذي رأيته؟ · What did you see?
+      description: احذف من أي سجل تلصقه رموز الربط وعناوين IP وأسماء الحسابات · Remove pairing codes, IP addresses and account names from any log you paste
+    validations:
+      required: true

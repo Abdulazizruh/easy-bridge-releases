@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:37:06.526Z",
+  "updated": "2026-12-18T15:05:00.865Z",
   "criteria": {
     "downloads": 1000,
     "months": 6,
@@ -12,7 +12,7 @@
       "name": "homebridge-samsung-local",
       "version": "2.0.25",
       "published": "2026-12-17T21:48:36.097Z",
-      "downloads": 38556,
+      "downloads": 38913,
       "repo": "https://github.com/Abdulazizruh/homebridge-samsung-local",
       "title": "Samsung Local",
       "description": {
@@ -67,7 +67,7 @@
             "key": "downloads",
             "max": 25,
             "points": 25,
-            "value": 38556
+            "value": 38913
           },
           {
             "key": "stars",
@@ -136,7 +136,7 @@
       "name": "homebridge-tuya-easy",
       "version": "1.5.3",
       "published": "2026-12-15T23:12:12.330Z",
-      "downloads": 8503,
+      "downloads": 8595,
       "repo": "https://github.com/Abdulazizruh/homebridge-tuya-easy",
       "title": "Tuya Easy",
       "description": {
@@ -190,8 +190,8 @@
           {
             "key": "downloads",
             "max": 25,
-            "points": 24.1,
-            "value": 8503
+            "points": 24.2,
+            "value": 8595
           },
           {
             "key": "stars",
@@ -260,7 +260,7 @@
       "name": "homebridge-sensibo-easy",
       "version": "1.3.0",
       "published": "2026-12-14T03:59:49.056Z",
-      "downloads": 10605,
+      "downloads": 10689,
       "repo": "https://github.com/Abdulazizruh/homebridge-sensibo-easy",
       "title": "Sensibo Easy",
       "description": {
@@ -315,7 +315,7 @@
             "key": "downloads",
             "max": 25,
             "points": 25,
-            "value": 10605
+            "value": 10689
           },
           {
             "key": "stars",

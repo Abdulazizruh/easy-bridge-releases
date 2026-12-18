@@ -1,0 +1,12 @@
+{
+  "name": "Example Lights",
+  "description": {
+    "ar": "إضاءة Example عبر الشبكة المحلية.",
+    "en": "Example lights over the local network."
+  },
+  "icon": "assets/icon.png",
+  "devices": ["light", "switch"],
+  "behavior": "standard",
+  "addDevice": "settings",
+  "network": ["api.example.com"]
+}

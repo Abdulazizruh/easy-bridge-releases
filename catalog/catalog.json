@@ -1,0 +1,172 @@
+{
+  "updated": "2026-12-18T07:48:17.064Z",
+  "criteria": {
+    "downloads": 1000,
+    "months": 6
+  },
+  "plugins": [
+    {
+      "name": "homebridge-samsung-local",
+      "version": "2.0.25",
+      "published": "2026-12-17T21:48:36.097Z",
+      "downloads": 0,
+      "repo": "https://github.com/Abdulazizruh/homebridge-samsung-local",
+      "title": "Samsung Local",
+      "description": {
+        "ar": "مكيفات وغسالات وتلفزيونات Samsung، محليًا بدون سحابة.",
+        "en": "Samsung air conditioners, washers and TVs, locally without the cloud."
+      },
+      "devices": [
+        "ac",
+        "washer",
+        "tv"
+      ],
+      "devicesText": {
+        "ar": "مكيفات، غسالات، تلفزيونات",
+        "en": "Air conditioners, Washers, TVs"
+      },
+      "behavior": "standard",
+      "platform": "SamsungLocal",
+      "icon": "icons/homebridge-samsung-local.png",
+      "checks": [
+        {
+          "ok": true,
+          "ar": "إضافة من Easy Bridge",
+          "en": "A plugin by Easy Bridge"
+        },
+        {
+          "ok": true,
+          "ar": "لا تشغّل أوامر عند التثبيت",
+          "en": "Runs no commands at install"
+        },
+        {
+          "ok": true,
+          "ar": "لا توجد ثغرات معروفة في مكتباتها",
+          "en": "No known vulnerabilities in its libraries"
+        },
+        {
+          "ok": false,
+          "warn": true,
+          "ar": "0 تنزيل شهريًا، أقل من حد التوثيق",
+          "en": "0 downloads a month, under the verification bar"
+        },
+        {
+          "ok": true,
+          "ar": "آخر إصدار حديث",
+          "en": "Recent release"
+        }
+      ],
+      "status": "short",
+      "tier": "mine"
+    },
+    {
+      "name": "homebridge-tuya-easy",
+      "version": "1.5.3",
+      "published": "2026-12-15T23:12:12.330Z",
+      "downloads": 0,
+      "repo": "https://github.com/Abdulazizruh/homebridge-tuya-easy",
+      "title": "Tuya Easy",
+      "description": {
+        "ar": "مقابس ومفاتيح وإضاءة Tuya، مع ربط الحساب مرة واحدة.",
+        "en": "Tuya plugs, switches and lights, with a one-time account link."
+      },
+      "devices": [
+        "outlet",
+        "switch",
+        "light"
+      ],
+      "devicesText": {
+        "ar": "مقابس، مفاتيح، إضاءة",
+        "en": "Plugs, Switches, Lights"
+      },
+      "behavior": "standard",
+      "platform": "TuyaEasy",
+      "icon": "icons/homebridge-tuya-easy.png",
+      "checks": [
+        {
+          "ok": true,
+          "ar": "إضافة من Easy Bridge",
+          "en": "A plugin by Easy Bridge"
+        },
+        {
+          "ok": true,
+          "ar": "لا تشغّل أوامر عند التثبيت",
+          "en": "Runs no commands at install"
+        },
+        {
+          "ok": true,
+          "ar": "لا توجد ثغرات معروفة في مكتباتها",
+          "en": "No known vulnerabilities in its libraries"
+        },
+        {
+          "ok": false,
+          "warn": true,
+          "ar": "0 تنزيل شهريًا، أقل من حد التوثيق",
+          "en": "0 downloads a month, under the verification bar"
+        },
+        {
+          "ok": true,
+          "ar": "آخر إصدار حديث",
+          "en": "Recent release"
+        }
+      ],
+      "status": "short",
+      "tier": "mine"
+    },
+    {
+      "name": "homebridge-sensibo-easy",
+      "version": "1.3.0",
+      "published": "2026-12-14T03:59:49.056Z",
+      "downloads": 0,
+      "repo": "https://github.com/Abdulazizruh/homebridge-sensibo-easy",
+      "title": "Sensibo Easy",
+      "description": {
+        "ar": "Sensibo Air و Pure و Elements، مع قراءات جودة الهواء.",
+        "en": "Sensibo Air, Pure and Elements, with air-quality readings."
+      },
+      "devices": [
+        "ac",
+        "purifier",
+        "air-quality"
+      ],
+      "devicesText": {
+        "ar": "مكيفات، منقيات هواء، جودة الهواء",
+        "en": "Air conditioners, Purifiers, Air quality"
+      },
+      "behavior": "standard",
+      "platform": "SensiboEasy",
+      "icon": "icons/homebridge-sensibo-easy.png",
+      "checks": [
+        {
+          "ok": true,
+          "ar": "إضافة من Easy Bridge",
+          "en": "A plugin by Easy Bridge"
+        },
+        {
+          "ok": true,
+          "ar": "لا تشغّل أوامر عند التثبيت",
+          "en": "Runs no commands at install"
+        },
+        {
+          "ok": true,
+          "ar": "لا توجد ثغرات معروفة في مكتباتها",
+          "en": "No known vulnerabilities in its libraries"
+        },
+        {
+          "ok": false,
+          "warn": true,
+          "ar": "0 تنزيل شهريًا، أقل من حد التوثيق",
+          "en": "0 downloads a month, under the verification bar"
+        },
+        {
+          "ok": true,
+          "ar": "آخر إصدار حديث",
+          "en": "Recent release"
+        }
+      ],
+      "status": "short",
+      "tier": "mine"
+    }
+  ],
+  "review": []
+}

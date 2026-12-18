@@ -1,54 +1,56 @@
-name: Store decision · قرار المتجر
+name: قرار المتجر
 # The store owner's decision from GitHub, on the web or the phone app: Run workflow, fill the form, Run. It writes
 # catalog/verified.json with tools/decide.js (the same rules as the app's owner mode), rebuilds the catalog straight
 # away, and every Easy Bridge app sees it with its next catalog read. Only people with write access can run it.
+# Labels and choices are in Arabic alone, with no Latin words inside, so no line mixes the two directions on GitHub's
+# page; GitHub shows each field's English id (plugin, decision, reason, version, note) under it.
 on:
   workflow_dispatch:
     inputs:
       plugin:
-        description: 'اسم الإضافة على npm · Plugin name on npm'
+        description: 'اسم الإضافة'
         required: true
         type: string
       decision:
-        description: 'القرار · Decision'
+        description: 'القرار'
         required: true
         type: choice
         options:
-          - 'verify · توثيق في Easy Bridge'
-          - 'pro · محترفة'
-          - 'decline · إبقاء على درجتها'
-          - 'reject · رفض وإخفاء'
-          - 'clear · إعادة للمراجعة'
-          - 'warn · تنبيه صاحبها (30 يومًا)'
-          - 'downgrade · خفض الدرجة'
-          - 'revoke · سحب التوثيق'
-          - 'delist · سحب من المتجر'
-          - 'block · إيقاف نسخة'
-          - 'lift · رفع القرار'
+          - 'توثيق في المتجر'
+          - 'محترفة'
+          - 'إبقاء على درجتها'
+          - 'رفض وإخفاء'
+          - 'إعادة للمراجعة'
+          - 'تنبيه صاحبها بمهلة 30 يومًا'
+          - 'خفض الدرجة'
+          - 'سحب التوثيق'
+          - 'سحب من المتجر'
+          - 'إيقاف نسخة'
+          - 'رفع القرار'
       reason:
-        description: 'السبب، للتنبيه والخفض والسحب والإيقاف · Reason, for warn, downgrade, revoke, delist, block'
+        description: 'السبب، للتنبيه والخفض والسحب والإيقاف فقط'
         required: false
         type: choice
-        default: 'none · بدون'
+        default: 'بدون سبب'
         options:
-          - 'none · بدون'
-          - 'desc · وصف ناقص أو غير دقيق'
-          - 'host · عنوان غير مذكور في ملفها'
-          - 'slow · تأخر الرد على البلاغات'
-          - 'hidden · سلوك غير مذكور في وصفها'
-          - 'vuln · ثغرة عالية لم تُصلح في مهلتها'
-          - 'hb · سُحب توثيقها في Homebridge'
-          - 'malware · كود ضار'
-          - 'data · جمع بيانات دون إفصاح'
-          - 'exploit · ثغرة حرجة مستغلة'
-          - 'impersonation · انتحال إضافة أخرى'
-          - 'request · بطلب صاحبها'
+          - 'بدون سبب'
+          - 'وصف ناقص أو غير دقيق'
+          - 'عنوان غير مذكور في ملفها'
+          - 'تأخر الرد على البلاغات'
+          - 'سلوك غير مذكور في وصفها'
+          - 'ثغرة عالية لم تُصلح في مهلتها'
+          - 'سحبت الجهة المرجعية توثيقها'
+          - 'كود ضار'
+          - 'جمع بيانات دون إفصاح'
+          - 'ثغرة حرجة مستغلة'
+          - 'انتحال إضافة أخرى'
+          - 'بطلب صاحبها'
       version:
-        description: 'النسخة، لإيقاف نسخة فقط · Version, only to stop a version'
+        description: 'رقم النسخة، لإيقاف نسخة فقط'
         required: false
         type: string
       note:
-        description: 'ملاحظة تظهر في صفحتها (اختيارية) · A note shown on its page (optional)'
+        description: 'ملاحظة تظهر في صفحتها، اختيارية'
         required: false
         type: string
 permissions:
@@ -71,8 +73,19 @@ jobs:
           VERSION: ${{ inputs.version }}
           NOTE: ${{ inputs.note }}
         run: |
-          d="${DECISION%% *}"; r="${REASON%% *}"; [ "$r" = "none" ] && r=""
-          node tools/decide.js "$(echo "$PLUGIN" | tr -d '[:space:]')" "$d" --reason "$r" --version "$VERSION" --note "$NOTE"
+          case "$DECISION" in
+            'توثيق في المتجر') d=verify ;; 'محترفة') d=pro ;; 'إبقاء على درجتها') d=decline ;; 'رفض وإخفاء') d=reject ;;
+            'إعادة للمراجعة') d=clear ;; 'تنبيه صاحبها بمهلة 30 يومًا') d=warn ;; 'خفض الدرجة') d=downgrade ;; 'سحب التوثيق') d=revoke ;;
+            'سحب من المتجر') d=delist ;; 'إيقاف نسخة') d=block ;; 'رفع القرار') d=lift ;; *) echo "Unknown decision"; exit 1 ;;
+          esac
+          case "$REASON" in
+            'وصف ناقص أو غير دقيق') r=desc ;; 'عنوان غير مذكور في ملفها') r=host ;; 'تأخر الرد على البلاغات') r=slow ;;
+            'سلوك غير مذكور في وصفها') r=hidden ;; 'ثغرة عالية لم تُصلح في مهلتها') r=vuln ;; 'سحبت الجهة المرجعية توثيقها') r=hb ;;
+            'كود ضار') r=malware ;; 'جمع بيانات دون إفصاح') r=data ;; 'ثغرة حرجة مستغلة') r=exploit ;;
+            'انتحال إضافة أخرى') r=impersonation ;; 'بطلب صاحبها') r=request ;; *) r="" ;;
+          esac
+          echo "DECISION_KEY=$d" >> "$GITHUB_ENV"
+          node tools/decide.js "$(echo "$PLUGIN" | tr -d '[:space:]')" "$d" --reason "$r" --version "$(echo "$VERSION" | tr -d '[:space:]')" --note "$NOTE"
       - name: Rebuild the catalog
         run: node tools/catalog.js
         env:
@@ -80,11 +93,10 @@ jobs:
       - name: Save
         env:
           PLUGIN: ${{ inputs.plugin }}
-          DECISION: ${{ inputs.decision }}
         run: |
           git config user.name "Abdulazizruh"
           git config user.email "174837309+Abdulazizruh@users.noreply.github.com"
           git add catalog
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
-          git commit -m "Store decision: ${DECISION%% *} $PLUGIN [skip ci]"
+          git commit -m "Store decision: $DECISION_KEY $PLUGIN [skip ci]"
           git pull --rebase origin main && git push

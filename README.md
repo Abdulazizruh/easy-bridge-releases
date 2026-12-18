@@ -56,3 +56,19 @@ A desktop app that brings smart devices into Apple Home and Matter, with the plu
 [Privacy policy](PRIVACY.md)
 
 Copyright (c) 2026 Abdulazizruh. All rights reserved. See `LICENSE`.
+
+## للمطورين: أضف إضافتك إلى متجر Easy Bridge · For plugin developers
+
+Easy Bridge يشغّل محرك Homebridge نفسه، فإضافتك تعمل فيه كما هي. لتظهر في متجره، شغّل هذا السطر داخل مجلد إضافتك ثم انشر الإصدار على npm:
+
+Easy Bridge runs the Homebridge engine itself, so your plugin already works in it. To show in its store, run this in your plugin folder, then publish on npm:
+
+```
+curl -fsSLO https://raw.githubusercontent.com/Abdulazizruh/easy-bridge-releases/main/tools/join.js && node join.js
+```
+
+**شرط أساسي:** المتجر يقبل حاليًا الإضافات الموثّقة في «Verified by Homebridge» فقط. · **Basic requirement:** for now the store accepts only plugins verified by Homebridge.
+
+الشرح الكامل · Full guide: [DEVELOPERS.md](DEVELOPERS.md) · معيار الأجهزة · Device standard: [DEVICE-STANDARD.md](DEVICE-STANDARD.md)
+
+Easy Bridge مشروع مستقل، ولا علاقة له بفريق Homebridge ولا بفريق Home Assistant. · Easy Bridge is independent and not affiliated with the Homebridge or Home Assistant teams.

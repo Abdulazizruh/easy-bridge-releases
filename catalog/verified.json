@@ -1,5 +1,10 @@
 {
-  "mine": ["homebridge-samsung-local", "homebridge-tuya-easy", "homebridge-sensibo-easy"],
+  "policy": "homebridge-verified",
+  "mine": [
+    "homebridge-samsung-local",
+    "homebridge-tuya-easy",
+    "homebridge-sensibo-easy"
+  ],
   "verified": [],
   "rejected": []
 }

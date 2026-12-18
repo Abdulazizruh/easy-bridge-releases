@@ -108,6 +108,10 @@ const lang = (i) => (i === 0 ? '، ' : ', ');
 
 (async () => {
   const decisions = JSON.parse(fs.readFileSync(path.join(ROOT, 'verified.json'), 'utf8'));
+  // For now the store accepts only plugins Homebridge itself has verified (its official list), besides Easy Bridge's own:
+  // Homebridge's review then stands in for ours. The other ones wait in the review list until the policy changes.
+  const hbVerified = new Set(await getJson('https://raw.githubusercontent.com/homebridge/verified/latest/verified-plugins.json').catch(() => []));
+  const policy = decisions.policy || 'homebridge-verified';
   const search = await getJson('https://registry.npmjs.org/-/v1/search?text=keywords:easybridge&size=250');
   const names = [...new Set([...decisions.mine, ...search.objects.map((o) => o.package.name)])].filter((n) => !decisions.rejected.includes(n));
   const entries = [];
@@ -117,11 +121,18 @@ const lang = (i) => (i === 0 ? '، ' : ', ');
   const plugins = []; const review = [];
   for (const e of entries) {
     const mine = decisions.mine.includes(e.name);
-    const tier = mine ? 'mine' : decisions.verified.includes(e.name) ? 'verified' : e.status === 'failed' ? 'failed' : 'scanned';
-    if (tier !== 'failed') plugins.push({ ...e, tier });
-    if (!mine && tier !== 'verified') review.push({ name: e.name, version: e.version, status: e.status, checks: e.checks });
+    const hb = hbVerified.has(e.name);
+    if (!mine) e.checks.unshift(hb ? ok('موثّقة في Homebridge', 'Verified by Homebridge') : bad('غير موثّقة في Homebridge', 'Not verified by Homebridge'));
+    const failed = e.checks.some((c) => !c.ok && !c.warn && !(c.en === 'Not verified by Homebridge'));
+    let tier;
+    if (mine) tier = 'mine';
+    else if (failed) tier = 'failed';
+    else if (policy === 'homebridge-verified') tier = hb || decisions.verified.includes(e.name) ? 'verified' : 'waiting';
+    else tier = decisions.verified.includes(e.name) || hb ? 'verified' : 'scanned';
+    if (tier === 'mine' || tier === 'verified' || tier === 'scanned') plugins.push({ ...e, tier, homebridgeVerified: hb });
+    if (!mine && tier !== 'verified') review.push({ name: e.name, version: e.version, status: failed ? 'failed' : tier === 'waiting' ? 'waiting' : e.status, checks: e.checks });
   }
-  const out = { criteria: CRITERIA, plugins, review };
+  const out = { criteria: CRITERIA, policy, plugins, review };
   const file = path.join(ROOT, 'catalog.json');
   const old = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null;
   if (old) delete old.updated;

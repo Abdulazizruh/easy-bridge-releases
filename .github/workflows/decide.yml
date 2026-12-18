@@ -1,0 +1,90 @@
+name: Store decision · قرار المتجر
+# The store owner's decision from GitHub, on the web or the phone app: Run workflow, fill the form, Run. It writes
+# catalog/verified.json with tools/decide.js (the same rules as the app's owner mode), rebuilds the catalog straight
+# away, and every Easy Bridge app sees it with its next catalog read. Only people with write access can run it.
+on:
+  workflow_dispatch:
+    inputs:
+      plugin:
+        description: 'اسم الإضافة على npm · Plugin name on npm'
+        required: true
+        type: string
+      decision:
+        description: 'القرار · Decision'
+        required: true
+        type: choice
+        options:
+          - 'verify · توثيق في Easy Bridge'
+          - 'pro · محترفة'
+          - 'decline · إبقاء على درجتها'
+          - 'reject · رفض وإخفاء'
+          - 'clear · إعادة للمراجعة'
+          - 'warn · تنبيه صاحبها (30 يومًا)'
+          - 'downgrade · خفض الدرجة'
+          - 'revoke · سحب التوثيق'
+          - 'delist · سحب من المتجر'
+          - 'block · إيقاف نسخة'
+          - 'lift · رفع القرار'
+      reason:
+        description: 'السبب، للتنبيه والخفض والسحب والإيقاف · Reason, for warn, downgrade, revoke, delist, block'
+        required: false
+        type: choice
+        default: 'none · بدون'
+        options:
+          - 'none · بدون'
+          - 'desc · وصف ناقص أو غير دقيق'
+          - 'host · عنوان غير مذكور في ملفها'
+          - 'slow · تأخر الرد على البلاغات'
+          - 'hidden · سلوك غير مذكور في وصفها'
+          - 'vuln · ثغرة عالية لم تُصلح في مهلتها'
+          - 'hb · سُحب توثيقها في Homebridge'
+          - 'malware · كود ضار'
+          - 'data · جمع بيانات دون إفصاح'
+          - 'exploit · ثغرة حرجة مستغلة'
+          - 'impersonation · انتحال إضافة أخرى'
+          - 'request · بطلب صاحبها'
+      version:
+        description: 'النسخة، لإيقاف نسخة فقط · Version, only to stop a version'
+        required: false
+        type: string
+      note:
+        description: 'ملاحظة تظهر في صفحتها (اختيارية) · A note shown on its page (optional)'
+        required: false
+        type: string
+permissions:
+  contents: write
+  actions: read
+  issues: read
+concurrency: { group: catalog, cancel-in-progress: false }
+jobs:
+  decide:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Apply the decision
+        env:
+          PLUGIN: ${{ inputs.plugin }}
+          DECISION: ${{ inputs.decision }}
+          REASON: ${{ inputs.reason }}
+          VERSION: ${{ inputs.version }}
+          NOTE: ${{ inputs.note }}
+        run: |
+          d="${DECISION%% *}"; r="${REASON%% *}"; [ "$r" = "none" ] && r=""
+          node tools/decide.js "$(echo "$PLUGIN" | tr -d '[:space:]')" "$d" --reason "$r" --version "$VERSION" --note "$NOTE"
+      - name: Rebuild the catalog
+        run: node tools/catalog.js
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Save
+        env:
+          PLUGIN: ${{ inputs.plugin }}
+          DECISION: ${{ inputs.decision }}
+        run: |
+          git config user.name "Abdulazizruh"
+          git config user.email "174837309+Abdulazizruh@users.noreply.github.com"
+          git add catalog
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Store decision: ${DECISION%% *} $PLUGIN [skip ci]"
+          git pull --rebase origin main && git push

@@ -4,14 +4,14 @@
 
 | الإضافة | الدرجة | النقاط |
 |---|---|---|
-| [Samsung Local](plugins/homebridge-samsung-local.md) | من Easy Bridge · موثّقة في Easy Bridge | 67 |
-| [Tuya Easy](plugins/homebridge-tuya-easy.md) | من Easy Bridge · موثّقة في Easy Bridge | 65 |
+| [Samsung Local](plugins/homebridge-samsung-local.md) | من Easy Bridge · موثّقة في Easy Bridge | 68 |
+| [Tuya Easy](plugins/homebridge-tuya-easy.md) | من Easy Bridge · موثّقة في Easy Bridge | 66 |
 | [Sensibo Easy](plugins/homebridge-sensibo-easy.md) | من Easy Bridge · ★ محترفة · الأفضل في فئته | 80 |
 
 | Plugin | Level | Score |
 |---|---|---|
-| [Samsung Local](plugins/homebridge-samsung-local.md) | By Easy Bridge · Verified in Easy Bridge | 67 |
-| [Tuya Easy](plugins/homebridge-tuya-easy.md) | By Easy Bridge · Verified in Easy Bridge | 65 |
+| [Samsung Local](plugins/homebridge-samsung-local.md) | By Easy Bridge · Verified in Easy Bridge | 68 |
+| [Tuya Easy](plugins/homebridge-tuya-easy.md) | By Easy Bridge · Verified in Easy Bridge | 66 |
 | [Sensibo Easy](plugins/homebridge-sensibo-easy.md) | By Easy Bridge · ★ Professional · best in category | 80 |
 
 

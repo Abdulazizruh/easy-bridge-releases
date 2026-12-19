@@ -46,7 +46,11 @@ async function pool(items, n, fn) {
 }
 
 // prev: the library of the last catalog (reused for a day). skip: names already in the store's own section.
-async function buildLibrary({ prev, prevAt, skip, getJson, root }) {
+// Not device plugins: the Homebridge web UI, which Easy Bridge replaces.
+const NOT_DEVICES = new Set(['homebridge-config-ui-x']);
+async function buildLibrary({ prev, prevAt, skip, getJson: get, root }) {
+  // npm answers many requests from one runner with «too many requests» now and then: each one is tried again, slower.
+  const getJson = async (url) => { for (let i = 0; ; i += 1) { try { return await get(url); } catch (e) { if (i >= 4 || /HTTP 404/.test(e.message)) throw e; await new Promise((r) => setTimeout(r, 1500 * 2 ** i)); } } };
   if (prev && prevAt && Date.now() - Date.parse(prevAt) < DAY && !process.env.EB_LIBRARY_NOW) return { library: prev.filter((p) => !skip.has(p.name)), at: prevAt, reused: true };
   const flags = await getJson(SOURCE);
   // The names that moved: Homebridge keeps the old name with { from, to, switch }; the store lists only the new one.
@@ -58,10 +62,11 @@ async function buildLibrary({ prev, prevAt, skip, getJson, root }) {
     if (f.hidden) continue;
     names.add(moved[name] ? moved[name].to : name);
   }
-  for (const n of skip) names.delete(n);
+  for (const n of [...skip, ...NOT_DEVICES]) names.delete(n);
   const overrides = path.join(root, 'overrides');
   const stats = { verified: names.size, deprecated: 0, installHook: 0, missing: 0 };
-  const rows = await pool([...names], 8, async (name) => {
+  const prevBy = new Map((prev || []).map((p) => [p.name, p]));
+  const rows = await pool([...names], 4, async (name) => {
     try {
       const meta = await getJson(`https://registry.npmjs.org/${name.replace('/', '%2f')}/latest`);
       if (meta.deprecated) { stats.deprecated += 1; return null; }
@@ -84,7 +89,7 @@ async function buildLibrary({ prev, prevAt, skip, getJson, root }) {
         movedFrom: Object.entries(moved).filter(([, m]) => m.to === name).map(([from, m]) => ({ from, switch: m.switch || null })),
         downloads: 0,
       };
-    } catch { stats.missing += 1; return null; }
+    } catch { stats.missing += 1; return prevBy.get(name) || null; } // unreachable now: the last known entry stays
   });
   const library = rows.filter(Boolean);
   // Monthly downloads, to rank the list: npm answers up to 128 unscoped names at once, and scoped ones one by one.
@@ -96,7 +101,8 @@ async function buildLibrary({ prev, prevAt, skip, getJson, root }) {
   await pool(library.filter((p) => p.name.startsWith('@')), 4, async (p) => { try { p.downloads = (await getJson(`https://api.npmjs.org/downloads/point/last-month/${p.name}`)).downloads || 0; } catch { /* none */ } });
   library.sort((a, b) => Number(a.unmaintained) - Number(b.unmaintained) || b.downloads - a.downloads || a.name.localeCompare(b.name));
   console.log(`library: ${library.length} of ${stats.verified} verified (deprecated ${stats.deprecated}, install commands ${stats.installHook}, not found ${stats.missing})`);
-  return { library, at: new Date().toISOString(), reused: false };
+  // Too many unreachable: tried again on the next hourly run instead of waiting a day.
+  return { library, at: stats.missing > names.size * 0.02 ? null : new Date().toISOString(), reused: false };
 }
 
 module.exports = { buildLibrary, guessDevices };

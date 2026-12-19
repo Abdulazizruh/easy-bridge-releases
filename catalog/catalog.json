@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T14:13:08.597Z",
+  "updated": "2026-12-19T17:41:05.662Z",
   "criteria": {
     "downloads": 1000,
     "months": 6,
@@ -526,28 +526,6 @@
       "downloads": 20652
     },
     {
-      "name": "@switchbot/homebridge-switchbot",
-      "title": "SwitchBot",
-      "description": {
-        "ar": null,
-        "en": "The SwitchBot plugin allows you to access your SwitchBot device(s) from HomeKit."
-      },
-      "devices": [
-        "light",
-        "outlet",
-        "fan",
-        "purifier"
-      ],
-      "guessed": true,
-      "version": "5.7.0",
-      "license": "ISC",
-      "repo": "https://github.com/OpenWonderLabs/homebridge-switchbot",
-      "author": "SwitchBot",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 20268
-    },
-    {
       "name": "homebridge-gsh",
       "title": "Homebridge Google Smart Home",
       "description": {
@@ -664,7 +642,8 @@
       "author": "NorthernMan54",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 10262
+      "downloads": 10262,
+      "checkedAt": "2026-12-19T17:41:07.880Z"
     },
     {
       "name": "homebridge-tasmota-control",
@@ -727,7 +706,8 @@
       "author": "Manuel Zamfir",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 8829
+      "downloads": 8829,
+      "checkedAt": "2026-12-19T17:41:10.041Z"
     },
     {
       "name": "homebridge-hue",
@@ -790,45 +770,6 @@
       "downloads": 7366
     },
     {
-      "name": "@tplnet/homebridge-heos-multiroom-audio",
-      "title": "Homebridge HEOS Multiroom-Audio (tplnet)",
-      "description": {
-        "ar": null,
-        "en": "HEOS multiroom audio in Apple Home: Denon and Marantz HEOS speakers, amplifiers and AV receivers (Denon Home, Home Amp, Marantz Cinema, Denon AVR, CEOL). Power, volume, inputs, play/pause, automatic discovery."
-      },
-      "devices": [
-        "tv"
-      ],
-      "guessed": true,
-      "version": "2.2.3",
-      "license": "GPL-3.0-only",
-      "repo": "https://github.com/tplnet/homebridge-heos-multiroom-audio",
-      "author": "tplnet",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 7057
-    },
-    {
-      "name": "@jackietreeh0rn/homebridge-blink-security",
-      "title": "Blink Security",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for Amazon Blink security cameras"
-      },
-      "devices": [
-        "camera",
-        "security"
-      ],
-      "guessed": true,
-      "version": "2.4.4",
-      "license": "GPL-3.0-or-later",
-      "repo": "https://github.com/BitWise-0x/homebridge-blink-security",
-      "author": "Rob",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 6639
-    },
-    {
       "name": "homebridge-loxone-proxy",
       "title": "Homebridge Loxone Proxy",
       "description": {
@@ -848,25 +789,6 @@
       "downloads": 6376
     },
     {
-      "name": "@homebridge-plugins/homebridge-smarthq",
-      "title": "Homebridge SmartHQ",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin to integrate SmartHQ appliances into HomeKit."
-      },
-      "devices": [
-        "washer"
-      ],
-      "guessed": true,
-      "version": "0.11.0",
-      "license": "ISC",
-      "repo": "https://github.com/homebridge-plugins/homebridge-smarthq",
-      "author": "bwp91",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 6149
-    },
-    {
       "name": "homebridge-camera-ui",
       "title": "Camera Ui",
       "description": {
@@ -884,7 +806,8 @@
       "author": "SeydX",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 6091
+      "downloads": 6091,
+      "checkedAt": "2026-12-19T17:41:09.805Z"
     },
     {
       "name": "homebridge-kasa-python",
@@ -922,7 +845,8 @@
       "author": "Maximilian Leith",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 5625
+      "downloads": 5625,
+      "checkedAt": "2026-12-19T17:41:08.260Z"
     },
     {
       "name": "homebridge-midea-platform",
@@ -979,7 +903,8 @@
       "author": "Manuel Zamfir",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 5078
+      "downloads": 5078,
+      "checkedAt": "2026-12-19T17:41:09.651Z"
     },
     {
       "name": "@homebridge-plugins/homebridge-ewelink",
@@ -1071,7 +996,8 @@
       "author": "Jacky Liang",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 4269
+      "downloads": 4269,
+      "checkedAt": "2026-12-19T17:41:07.381Z"
     },
     {
       "name": "homebridge-zp",
@@ -1215,54 +1141,6 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 3721
-    },
-    {
-      "name": "@homebridge-plugins/homebridge-wemo",
-      "title": "Wemo",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin to integrate Wemo devices into HomeKit."
-      },
-      "devices": [
-        "outlet"
-      ],
-      "guessed": true,
-      "version": "7.7.7",
-      "license": "MIT",
-      "repo": "https://github.com/homebridge-plugins/homebridge-wemo",
-      "author": "bwp91",
-      "unmaintained": false,
-      "movedFrom": [
-        {
-          "from": "homebridge-wemo",
-          "switch": "7.0.0"
-        }
-      ],
-      "downloads": 3698
-    },
-    {
-      "name": "@homebridge-plugins/homebridge-tuya",
-      "title": "Homebridge Tuya",
-      "description": {
-        "ar": null,
-        "en": "Forked from 0x5e/homebridge-tuya-platform, with a focus on fixing bugs and adding new device support."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "2.7.1",
-      "license": "MIT",
-      "repo": "https://github.com/homebridge-plugins/homebridge-tuya",
-      "author": "tassy-h",
-      "unmaintained": false,
-      "movedFrom": [
-        {
-          "from": "@tassy-h/homebridge-tuya-platform",
-          "switch": "2.0.2-beta.3"
-        }
-      ],
-      "downloads": 3642
     },
     {
       "name": "homebridge-levoit-humidifiers",
@@ -1454,25 +1332,6 @@
       "checkedAt": "2026-12-19T14:13:09.453Z"
     },
     {
-      "name": "@jackietreeh0rn/homebridge-smartrent",
-      "title": "SmartRent",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for SmartRent installations"
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "3.0.15",
-      "license": "GPL-3.0-or-later",
-      "repo": "https://github.com/BitWise-0x/homebridge-smartrent",
-      "author": "Rob",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 3180
-    },
-    {
       "name": "homebridge-nest",
       "title": "Nest",
       "description": {
@@ -1534,7 +1393,8 @@
       "author": "Oliver Rummeyer",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 3131
+      "downloads": 3131,
+      "checkedAt": "2026-12-19T17:41:08.296Z"
     },
     {
       "name": "homebridge-homepod-israel-hebrew",
@@ -1662,30 +1522,6 @@
       "downloads": 2857
     },
     {
-      "name": "@homebridge-plugins/homebridge-updater",
-      "title": "Homebridge Updater",
-      "description": {
-        "ar": null,
-        "en": "A Homebridge plugin for checking for updates to Homebridge and plugins"
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "3.1.15",
-      "license": "BSD-2-Clause",
-      "repo": "https://github.com/homebridge-plugins/homebridge-updater",
-      "author": "bwp91",
-      "unmaintained": false,
-      "movedFrom": [
-        {
-          "from": "@homebridge-plugins/homebridge-plugin-update-check",
-          "switch": "3.0.7"
-        }
-      ],
-      "downloads": 2802
-    },
-    {
       "name": "homebridge-hilo",
       "title": "Hilo",
       "description": {
@@ -1763,49 +1599,6 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 2723
-    },
-    {
-      "name": "@homebridge-plugins/homebridge-sharkiq",
-      "title": "SharkIQ Plugin",
-      "description": {
-        "ar": null,
-        "en": "A Homebridge plugin to connect your Shark Vacuum to homebridge."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "1.6.7",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/homebridge-plugins/homebridge-sharkiq",
-      "author": "bwp91",
-      "unmaintained": false,
-      "movedFrom": [
-        {
-          "from": "homebridge-sharkiq",
-          "switch": "1.3.2"
-        }
-      ],
-      "downloads": 2721
-    },
-    {
-      "name": "@o-lukas/homebridge-smartthings-tv",
-      "title": "Homebridge SmartThings TV",
-      "description": {
-        "ar": null,
-        "en": "This is a plugin for Homebridge. It offers some basic functions to control Samsung TVs using the SmartThings API."
-      },
-      "devices": [
-        "tv"
-      ],
-      "guessed": true,
-      "version": "4.0.0",
-      "license": "MIT",
-      "repo": "https://github.com/o-lukas/homebridge-smartthings-tv",
-      "author": "o-lukas",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 2657
     },
     {
       "name": "@homebridge-plugins/homebridge-august",
@@ -2335,7 +2128,8 @@
       "author": "Aaron Sapp",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 2082
+      "downloads": 2082,
+      "checkedAt": "2026-12-19T17:41:09.403Z"
     },
     {
       "name": "homebridge-yeelighter",
@@ -2453,7 +2247,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1983
+      "downloads": 1983,
+      "checkedAt": "2026-12-19T17:41:08.644Z"
     },
     {
       "name": "@atdr/homebridge-philipsair-platform",
@@ -2725,7 +2520,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1749
+      "downloads": 1749,
+      "checkedAt": "2026-12-19T17:41:08.784Z"
     },
     {
       "name": "homebridge-rachio-irrigation",
@@ -2764,7 +2560,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1728
+      "downloads": 1728,
+      "checkedAt": "2026-12-19T17:41:08.012Z"
     },
     {
       "name": "homebridge-shelly-matter",
@@ -2947,7 +2744,8 @@
       "author": "RebootDigital",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1676
+      "downloads": 1676,
+      "checkedAt": "2026-12-19T17:41:08.867Z"
     },
     {
       "name": "homebridge-winix-purifiers",
@@ -3005,7 +2803,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1641
+      "downloads": 1641,
+      "checkedAt": "2026-12-19T17:41:09.235Z"
     },
     {
       "name": "homebridge-script2",
@@ -3128,26 +2927,6 @@
       "downloads": 1583
     },
     {
-      "name": "@homebridge-plugins/homebridge-shelly-energy",
-      "title": "Homebridge Shelly Energy",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin that learns your appliances from a Shelly whole-house energy meter and shows each one in Apple Home with live watts and energy over Matter. Local only."
-      },
-      "devices": [
-        "switch",
-        "washer"
-      ],
-      "guessed": true,
-      "version": "1.1.0",
-      "license": "MIT",
-      "repo": "https://github.com/homebridge-plugins/homebridge-shelly-energy",
-      "author": "bwp91",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 1529
-    },
-    {
       "name": "homebridge-freeathome-local-api",
       "title": "free@home Local API",
       "description": {
@@ -3202,7 +2981,8 @@
       "author": "tbaur",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1498
+      "downloads": 1498,
+      "checkedAt": "2026-12-19T17:41:09.271Z"
     },
     {
       "name": "homebridge-persistent-alarm",
@@ -3376,7 +3156,8 @@
       "author": "Douglas M. Blakeley",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1397
+      "downloads": 1397,
+      "checkedAt": "2026-12-19T17:41:08.747Z"
     },
     {
       "name": "homebridge-envisalink",
@@ -3453,7 +3234,8 @@
       "author": "deadbone",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1379
+      "downloads": 1379,
+      "checkedAt": "2026-12-19T17:41:09.766Z"
     },
     {
       "name": "homebridge-sensibo-ac",
@@ -3513,26 +3295,6 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1337
-    },
-    {
-      "name": "@toharush/homebridge-redalert",
-      "title": "Red Alert",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for Israeli Red Alert (Pikud HaOref) notifications via HomeKit motion sensors"
-      },
-      "devices": [
-        "sensor",
-        "security"
-      ],
-      "guessed": true,
-      "version": "2.2.0",
-      "license": "MIT",
-      "repo": "https://github.com/toharush/homebridge-redalert",
-      "author": "toharush",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 1336
     },
     {
       "name": "homebridge-eveatmo",
@@ -3820,7 +3582,8 @@
       "author": "Joey Hage",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1224
+      "downloads": 1224,
+      "checkedAt": "2026-12-19T17:41:07.894Z"
     },
     {
       "name": "homebridge-automower-platform",
@@ -3839,33 +3602,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1213
-    },
-    {
-      "name": "@homebridge-plugins/homebridge-tado",
-      "title": "Tado",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for controlling tado° devices."
-      },
-      "devices": [
-        "ac",
-        "thermostat",
-        "sensor"
-      ],
-      "guessed": true,
-      "version": "10.2.0",
-      "license": "MIT",
-      "repo": "https://github.com/homebridge-plugins/homebridge-tado",
-      "author": "smart7324",
-      "unmaintained": false,
-      "movedFrom": [
-        {
-          "from": "homebridge-tado-platform",
-          "switch": "6.0.14"
-        }
-      ],
-      "downloads": 1202
+      "downloads": 1213,
+      "checkedAt": "2026-12-19T17:41:08.626Z"
     },
     {
       "name": "homebridge-http-sensors-switches",
@@ -4003,7 +3741,8 @@
       "author": "dwaan",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1147
+      "downloads": 1147,
+      "checkedAt": "2026-12-19T17:41:07.320Z"
     },
     {
       "name": "homebridge-node-alarm-dot-com",
@@ -4156,7 +3895,8 @@
       "author": "tbaur",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1092
+      "downloads": 1092,
+      "checkedAt": "2026-12-19T17:41:10.175Z"
     },
     {
       "name": "homebridge-nuheat2",
@@ -4316,25 +4056,6 @@
       "downloads": 1048
     },
     {
-      "name": "@viguza/homebridge-ezviz",
-      "title": "EZVIZ Homebridge Plugin",
-      "description": {
-        "ar": null,
-        "en": "A short description about what your plugin does."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "2.3.0",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/viguza/homebridge-ezviz",
-      "author": "Victor Guzman",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 1040
-    },
-    {
       "name": "homebridge-kumo",
       "title": "Homebridge Kumo",
       "description": {
@@ -4390,7 +4111,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 1028
+      "downloads": 1028,
+      "checkedAt": "2026-12-19T17:41:09.845Z"
     },
     {
       "name": "homebridge-nanoleaf-scene-bridge",
@@ -4468,7 +4190,8 @@
       "author": "Michael Ahern",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 993
+      "downloads": 993,
+      "checkedAt": "2026-12-19T17:41:07.758Z"
     },
     {
       "name": "homebridge-coviva-hager",
@@ -4545,7 +4268,8 @@
       "author": "Normen Hansen",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 973
+      "downloads": 973,
+      "checkedAt": "2026-12-19T17:41:09.527Z"
     },
     {
       "name": "homebridge-dahua-ultimate",
@@ -4584,7 +4308,8 @@
       "author": "Gabriel Corral",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 969
+      "downloads": 969,
+      "checkedAt": "2026-12-19T17:41:07.925Z"
     },
     {
       "name": "homebridge-itwinkle-tree",
@@ -4784,7 +4509,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 918
+      "downloads": 918,
+      "checkedAt": "2026-12-19T17:41:09.969Z"
     },
     {
       "name": "homebridge-beoplay",
@@ -4803,7 +4529,8 @@
       "author": "connectjunkie",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 917
+      "downloads": 917,
+      "checkedAt": "2026-12-19T17:41:08.899Z"
     },
     {
       "name": "homebridge-delay-switch",
@@ -4861,7 +4588,8 @@
       "author": "diegoweb100",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 908
+      "downloads": 908,
+      "checkedAt": "2026-12-19T17:41:09.530Z"
     },
     {
       "name": "homebridge-intuis-energy",
@@ -4904,25 +4632,6 @@
       "movedFrom": [],
       "downloads": 890,
       "checkedAt": "2026-12-19T14:13:09.851Z"
-    },
-    {
-      "name": "@mdjhnson/homebridge-yoto",
-      "title": "Homebridge Yoto",
-      "description": {
-        "ar": null,
-        "en": "Control your Yoto players through Apple HomeKit with real-time MQTT updates"
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "1.1.0",
-      "license": "MIT",
-      "repo": "https://github.com/mdjhnson/homebridge-yoto",
-      "author": "mdjhnson",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 887
     },
     {
       "name": "@elshaer/homebridge-hdl-buspro-enhanced",
@@ -5001,7 +4710,8 @@
       "author": "Dean L. Young",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 865
+      "downloads": 865,
+      "checkedAt": "2026-12-19T17:41:08.687Z"
     },
     {
       "name": "homebridge-tempurpedic",
@@ -5157,7 +4867,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 833
+      "downloads": 833,
+      "checkedAt": "2026-12-19T17:41:09.240Z"
     },
     {
       "name": "homebridge-sunsynk",
@@ -5234,7 +4945,8 @@
       "author": "Kyle Boyer",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 811
+      "downloads": 811,
+      "checkedAt": "2026-12-19T17:41:09.046Z"
     },
     {
       "name": "homebridge-airfi",
@@ -5253,7 +4965,8 @@
       "author": "Jan Lindström",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 799
+      "downloads": 799,
+      "checkedAt": "2026-12-19T17:41:07.691Z"
     },
     {
       "name": "homebridge-dahua-alerts",
@@ -5374,27 +5087,6 @@
       "checkedAt": "2026-12-19T14:13:10.456Z"
     },
     {
-      "name": "@pellebot/homebridge-fritz-platform-hb2",
-      "title": "Homebridge FRITZ!Box Platform (HB2)",
-      "description": {
-        "ar": null,
-        "en": "Homebridge 2.0 plugin for AVM FRITZ!DECT devices (thermostats, lamps, sensors, OBIS smart-meter readers), FRITZ!Box templates and scenarios as switches, FRITZ!Box router switches (Guest WLAN, WPS) and optional WLAN presence sensors. Node 22"
-      },
-      "devices": [
-        "thermostat",
-        "switch",
-        "sensor"
-      ],
-      "guessed": true,
-      "version": "1.4.3",
-      "license": "MIT",
-      "repo": "https://github.com/PelleBot/homebridge-fritz-platform-ng",
-      "author": "PelleBot",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 784
-    },
-    {
       "name": "homebridge-ac-freedom",
       "title": "Homebridge AC Freedom",
       "description": {
@@ -5411,7 +5103,8 @@
       "author": "azadaydinli",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 778
+      "downloads": 778,
+      "checkedAt": "2026-12-19T17:41:07.202Z"
     },
     {
       "name": "homebridge-boschcontrolpanel_bgseries",
@@ -5430,7 +5123,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 774
+      "downloads": 774,
+      "checkedAt": "2026-12-19T17:41:09.486Z"
     },
     {
       "name": "homebridge-pentair-cloud",
@@ -5571,7 +5265,8 @@
       "author": "Joshua Appleman",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 748
+      "downloads": 748,
+      "checkedAt": "2026-12-19T17:41:09.090Z"
     },
     {
       "name": "homebridge-tempo",
@@ -5807,7 +5502,8 @@
       "author": "Pierpaolo Follia",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 687
+      "downloads": 687,
+      "checkedAt": "2026-12-19T17:41:10.097Z"
     },
     {
       "name": "homebridge-bewave-mqtt",
@@ -5826,7 +5522,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 686
+      "downloads": 686,
+      "checkedAt": "2026-12-19T17:41:08.930Z"
     },
     {
       "name": "homebridge-levoit-air-purifier",
@@ -5999,7 +5696,8 @@
       "author": "bstillitano",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 670
+      "downloads": 670,
+      "checkedAt": "2026-12-19T17:41:07.263Z"
     },
     {
       "name": "homebridge-airport-express-connected",
@@ -6018,7 +5716,8 @@
       "author": "Maximilian Leith",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 667
+      "downloads": 667,
+      "checkedAt": "2026-12-19T17:41:07.643Z"
     },
     {
       "name": "homebridge-deebotecovacs",
@@ -6077,26 +5776,6 @@
       "movedFrom": [],
       "downloads": 658,
       "checkedAt": "2026-12-19T14:13:10.319Z"
-    },
-    {
-      "name": "@qandnotu/homebridge-molekule",
-      "title": "Molekule",
-      "description": {
-        "ar": null,
-        "en": "A Plugin for Molekule Air Purifiers for use with Homebridge."
-      },
-      "devices": [
-        "purifier",
-        "air-quality"
-      ],
-      "guessed": true,
-      "version": "1.5.5",
-      "license": "Unlicense",
-      "repo": "https://github.com/QandnotU/homebridge-molekule",
-      "author": null,
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 656
     },
     {
       "name": "homebridge-moonraker",
@@ -6192,7 +5871,8 @@
       "author": "Shane McWhorter",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 645
+      "downloads": 645,
+      "checkedAt": "2026-12-19T17:41:08.040Z"
     },
     {
       "name": "homebridge-tempstick",
@@ -6250,7 +5930,8 @@
       "author": "uamanager",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 640
+      "downloads": 640,
+      "checkedAt": "2026-12-19T17:41:09.749Z"
     },
     {
       "name": "homebridge-trane-nexia",
@@ -6424,7 +6105,8 @@
       "author": "Jake Goldman",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 611
+      "downloads": 611,
+      "checkedAt": "2026-12-19T17:41:07.767Z"
     },
     {
       "name": "homebridge-androidtv",
@@ -6443,7 +6125,8 @@
       "author": "@louis49",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 611
+      "downloads": 611,
+      "checkedAt": "2026-12-19T17:41:08.158Z"
     },
     {
       "name": "homebridge-denon-heos",
@@ -6543,25 +6226,6 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 598
-    },
-    {
-      "name": "@vandubois/homebridge-virtual-switch",
-      "title": "Homebridge Virtual Switches",
-      "description": {
-        "ar": null,
-        "en": "Creation of virtual switches, triggered independently and by keywords appearing in the Homebridge log file."
-      },
-      "devices": [
-        "switch"
-      ],
-      "guessed": true,
-      "version": "1.2.10",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/Plankske/hb-virtual-switch",
-      "author": "DVDP",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 591
     },
     {
       "name": "homebridge-qolsys",
@@ -6676,7 +6340,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 577
+      "downloads": 577,
+      "checkedAt": "2026-12-19T17:41:07.304Z"
     },
     {
       "name": "homebridge-anthemreceiver",
@@ -6695,7 +6360,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 572
+      "downloads": 572,
+      "checkedAt": "2026-12-19T17:41:08.205Z"
     },
     {
       "name": "homebridge-caddx-interlogix",
@@ -6714,7 +6380,8 @@
       "author": "Spyros Smparounis",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 572
+      "downloads": 572,
+      "checkedAt": "2026-12-19T17:41:09.724Z"
     },
     {
       "name": "homebridge-intelliclima",
@@ -6753,27 +6420,6 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 567
-    },
-    {
-      "name": "@jay-d-tyler/homebridge-somfy-protect-automate",
-      "title": "Somfy Protect Automate",
-      "description": {
-        "ar": null,
-        "en": "Homebridge switches for disarming Somfy Protect or arming it for Away and Night automations"
-      },
-      "devices": [
-        "switch",
-        "cover",
-        "security"
-      ],
-      "guessed": true,
-      "version": "2.1.1",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/jay-d-tyler/homebridge-somfy-protect-automate",
-      "author": "Jay Tyler",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 565
     },
     {
       "name": "homebridge-nuvo",
@@ -6984,7 +6630,8 @@
       "author": "Daniel Caspi",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 540
+      "downloads": 540,
+      "checkedAt": "2026-12-19T17:41:09.158Z"
     },
     {
       "name": "homebridge-gogogate2",
@@ -7100,7 +6747,8 @@
       "author": "Stefan Nienhuis",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 530
+      "downloads": 530,
+      "checkedAt": "2026-12-19T17:41:09.349Z"
     },
     {
       "name": "homebridge-palgate",
@@ -7317,7 +6965,8 @@
       "author": "Pierpaolo Follia",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 510
+      "downloads": 510,
+      "checkedAt": "2026-12-19T17:41:10.079Z"
     },
     {
       "name": "homebridge-homepod-mini-music-sensor",
@@ -7356,26 +7005,6 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 505
-    },
-    {
-      "name": "@jay-d-tyler/homebridge-somfy-protect",
-      "title": "Somfy Protect",
-      "description": {
-        "ar": null,
-        "en": "Modern Homebridge plugin to integrate Somfy Protect home security system with HomeKit."
-      },
-      "devices": [
-        "cover",
-        "security"
-      ],
-      "guessed": true,
-      "version": "2.3.4",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/jay-d-tyler/homebridge-somfy-protect",
-      "author": "Jay",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 504
     },
     {
       "name": "homebridge-mitsubishi-heatpump",
@@ -7476,25 +7105,6 @@
       "checkedAt": "2026-12-19T14:13:10.675Z"
     },
     {
-      "name": "@pietrolubini/homebridge-ecoflow",
-      "title": "Homebridge EcoFlow",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for EcoFlow devices"
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "1.6.0",
-      "license": "MIT",
-      "repo": "https://github.com/PietroLubini/homebridge-ecoflow",
-      "author": "PietroLubini",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 501
-    },
-    {
       "name": "homebridge-signalk",
       "title": "Signal K",
       "description": {
@@ -7588,7 +7198,8 @@
       "author": "davidmerrique",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 490
+      "downloads": 490,
+      "checkedAt": "2026-12-19T17:41:07.341Z"
     },
     {
       "name": "homebridge-bondbridge",
@@ -7610,7 +7221,8 @@
       "author": "Ung Sing Wong",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 488
+      "downloads": 488,
+      "checkedAt": "2026-12-19T17:41:09.417Z"
     },
     {
       "name": "homebridge-abode-lights",
@@ -7630,7 +7242,8 @@
       "author": "Chris Smith",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 486
+      "downloads": 486,
+      "checkedAt": "2026-12-19T17:41:07.228Z"
     },
     {
       "name": "homebridge-homeassistant-things",
@@ -7755,7 +7368,8 @@
       "author": "Pierpaolo Follia",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 474
+      "downloads": 474,
+      "checkedAt": "2026-12-19T17:41:10.411Z"
     },
     {
       "name": "homebridge-meaco",
@@ -7872,7 +7486,8 @@
       "author": "Nicolas Dujardin",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 461
+      "downloads": 461,
+      "checkedAt": "2026-12-19T17:41:08.569Z"
     },
     {
       "name": "homebridge-platform-orbit",
@@ -7911,7 +7526,8 @@
       "author": "Garia.Net",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 449
+      "downloads": 449,
+      "checkedAt": "2026-12-19T17:41:09.598Z"
     },
     {
       "name": "homebridge-plugin-govee",
@@ -8187,7 +7803,8 @@
       "author": "Normen Hansen",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 403
+      "downloads": 403,
+      "checkedAt": "2026-12-19T17:41:07.186Z"
     },
     {
       "name": "homebridge-porsche-taycan",
@@ -8210,25 +7827,6 @@
       "checkedAt": "2026-12-19T14:13:09.889Z"
     },
     {
-      "name": "@ubreu/homebridge-helios-kwl",
-      "title": "Homebridge Helios KWL Plugin",
-      "description": {
-        "ar": null,
-        "en": "Control Helios KWL from Homebridge."
-      },
-      "devices": [
-        "fan"
-      ],
-      "guessed": true,
-      "version": "0.3.0",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/ubreu/homebridge-helios-kwl",
-      "author": null,
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 398
-    },
-    {
       "name": "homebridge-agile-octopus-rates",
       "title": "Homebridge Agile Octopus Rates",
       "description": {
@@ -8245,7 +7843,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 396
+      "downloads": 396,
+      "checkedAt": "2026-12-19T17:41:07.506Z"
     },
     {
       "name": "homebridge-mercedesme",
@@ -8379,7 +7978,8 @@
       "author": "Dean van Niekerk",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 386
+      "downloads": 386,
+      "checkedAt": "2026-12-19T17:41:09.878Z"
     },
     {
       "name": "homebridge-overda-uranus",
@@ -8456,7 +8056,8 @@
       "author": "Niklas31",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 379
+      "downloads": 379,
+      "checkedAt": "2026-12-19T17:41:07.432Z"
     },
     {
       "name": "homebridge-tessie",
@@ -8609,7 +8210,8 @@
       "author": "Francisco Javier Horrillo Sancho",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 357
+      "downloads": 357,
+      "checkedAt": "2026-12-19T17:41:07.881Z"
     },
     {
       "name": "homebridge-rpc3control",
@@ -8925,25 +8527,6 @@
       "downloads": 335
     },
     {
-      "name": "@rygine/homebridge-omnilogic-local",
-      "title": "OmniLogicLocal",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for local control of Hayward OmniLogic pool controllers"
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "1.0.0",
-      "license": "MIT",
-      "repo": "https://github.com/rygine/omnilogic-local",
-      "author": "Ry Racherbaumer",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 334
-    },
-    {
       "name": "homebridge-ambient-realtime",
       "title": "Ambient",
       "description": {
@@ -8961,7 +8544,8 @@
       "author": "John Valiquette",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 334
+      "downloads": 334,
+      "checkedAt": "2026-12-19T17:41:08.122Z"
     },
     {
       "name": "homebridge-velux",
@@ -9077,7 +8661,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 314
+      "downloads": 314,
+      "checkedAt": "2026-12-19T17:41:08.143Z"
     },
     {
       "name": "homebridge-away-mode",
@@ -9096,7 +8681,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 314
+      "downloads": 314,
+      "checkedAt": "2026-12-19T17:41:08.666Z"
     },
     {
       "name": "homebridge-ftp-motion",
@@ -9231,7 +8817,8 @@
       "author": "Cedric Lewe",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 305
+      "downloads": 305,
+      "checkedAt": "2026-12-19T17:41:08.466Z"
     },
     {
       "name": "homebridge-mertik-fireplace",
@@ -9269,7 +8856,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 303
+      "downloads": 303,
+      "checkedAt": "2026-12-19T17:41:07.865Z"
     },
     {
       "name": "homebridge-ble-thermobeacon",
@@ -9288,7 +8876,8 @@
       "author": "Lars Strojny",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 303
+      "downloads": 303,
+      "checkedAt": "2026-12-19T17:41:09.124Z"
     },
     {
       "name": "homebridge-monster-smart-lighting",
@@ -9421,7 +9010,8 @@
       "author": "HJD",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 294
+      "downloads": 294,
+      "checkedAt": "2026-12-19T17:41:10.004Z"
     },
     {
       "name": "homebridge-digitalstrom-plugin",
@@ -9497,7 +9087,8 @@
       "author": "Boris Yonchev",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 293
+      "downloads": 293,
+      "checkedAt": "2026-12-19T17:41:09.690Z"
     },
     {
       "name": "homebridge-smarthomeng",
@@ -9593,7 +9184,8 @@
       "author": "NightPants",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 290
+      "downloads": 290,
+      "checkedAt": "2026-12-19T17:41:08.024Z"
     },
     {
       "name": "homebridge-aws-iot",
@@ -9612,7 +9204,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 287
+      "downloads": 287,
+      "checkedAt": "2026-12-19T17:41:08.772Z"
     },
     {
       "name": "@cteq3132/homebridge-heatzy-pilote-as-thermostat",
@@ -9651,7 +9244,8 @@
       "author": "Brad Aurisch",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 286
+      "downloads": 286,
+      "checkedAt": "2026-12-19T17:41:09.967Z"
     },
     {
       "name": "homebridge-cuby",
@@ -9709,7 +9303,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 283
+      "downloads": 283,
+      "checkedAt": "2026-12-19T17:41:08.893Z"
     },
     {
       "name": "homebridge-petkit-pet-feeder",
@@ -9999,7 +9594,8 @@
       "author": "HJD https://github.com/hjdhjd",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 274
+      "downloads": 274,
+      "checkedAt": "2026-12-19T17:41:09.198Z"
     },
     {
       "name": "homebridge-sonos",
@@ -10038,7 +9634,8 @@
       "author": "Long Zhao",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 270
+      "downloads": 270,
+      "checkedAt": "2026-12-19T17:41:09.916Z"
     },
     {
       "name": "homebridge-atlas",
@@ -10057,7 +9654,8 @@
       "author": "Dean van Niekerk",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 269
+      "downloads": 269,
+      "checkedAt": "2026-12-19T17:41:08.497Z"
     },
     {
       "name": "homebridge-ngbs-icon-thermostat",
@@ -10327,7 +9925,8 @@
       "author": "James Pearce",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 259
+      "downloads": 259,
+      "checkedAt": "2026-12-19T17:41:08.230Z"
     },
     {
       "name": "homebridge-red-alert-via-kumta",
@@ -10350,25 +9949,6 @@
       "checkedAt": "2026-12-19T14:13:10.240Z"
     },
     {
-      "name": "@prasad-edlabadkar/homebridge-wiser",
-      "title": "Wiser",
-      "description": {
-        "ar": null,
-        "en": "C-Bus Wiser plugin for homebridge: https://github.com/prasad-edlabadka/homebridge-wiser"
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "2.0.5",
-      "license": "MIT",
-      "repo": "https://github.com/prasad-edlabadka/homebridge-wiser",
-      "author": null,
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 258
-    },
-    {
       "name": "homebridge-brewer",
       "title": "Brewer",
       "description": {
@@ -10385,7 +9965,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 258
+      "downloads": 258,
+      "checkedAt": "2026-12-19T17:41:09.568Z"
     },
     {
       "name": "homebridge-juicebox",
@@ -10424,7 +10005,8 @@
       "author": "@louis49",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 257
+      "downloads": 257,
+      "checkedAt": "2026-12-19T17:41:09.642Z"
     },
     {
       "name": "homebridge-exivo",
@@ -10481,7 +10063,8 @@
       "author": "David Maher",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 250
+      "downloads": 250,
+      "checkedAt": "2026-12-19T17:41:08.340Z"
     },
     {
       "name": "homebridge-television-universal-control",
@@ -10539,7 +10122,8 @@
       "author": "AlexDemzz",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 244
+      "downloads": 244,
+      "checkedAt": "2026-12-19T17:41:07.454Z"
     },
     {
       "name": "homebridge-connectlife-aircon",
@@ -10638,26 +10222,6 @@
       "downloads": 237
     },
     {
-      "name": "@smarterhomeapp/homebridge-vantage",
-      "title": "Vantage",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for Vantage InFusion (dynamic platform, HB 1.6+ / 2.0 ready)"
-      },
-      "devices": [
-        "ac",
-        "cover"
-      ],
-      "guessed": true,
-      "version": "1.1.6",
-      "license": "MIT",
-      "repo": "https://github.com/SmarterHomeApp/homebridge-vantage",
-      "author": null,
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 233
-    },
-    {
       "name": "homebridge-tadiran-ac",
       "title": "Tadiran Ac",
       "description": {
@@ -10731,7 +10295,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 229
+      "downloads": 229,
+      "checkedAt": "2026-12-19T17:41:07.992Z"
     },
     {
       "name": "homebridge-airconditioner-mitsubishi-au-nz",
@@ -10750,7 +10315,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 228
+      "downloads": 228,
+      "checkedAt": "2026-12-19T17:41:07.627Z"
     },
     {
       "name": "homebridge-sonos-multiroom",
@@ -10770,26 +10336,6 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 226
-    },
-    {
-      "name": "@ubreu/homebridge-ibricks",
-      "title": "Homebridge iBricks",
-      "description": {
-        "ar": null,
-        "en": "Control iBricks Presence Status from Homebridge."
-      },
-      "devices": [
-        "sensor",
-        "security"
-      ],
-      "guessed": true,
-      "version": "0.2.0",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/ubreu/homebridge-ibricks",
-      "author": null,
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 225
     },
     {
       "name": "homebridge-ies-heatpump",
@@ -10827,7 +10373,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 223
+      "downloads": 223,
+      "checkedAt": "2026-12-19T17:41:08.544Z"
     },
     {
       "name": "homebridge-glances",
@@ -11268,7 +10815,8 @@
       "author": "@produdegr",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 200
+      "downloads": 200,
+      "checkedAt": "2026-12-19T17:41:07.148Z"
     },
     {
       "name": "homebridge-homeworks",
@@ -11443,7 +10991,8 @@
       "author": "ghosty2004",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 195
+      "downloads": 195,
+      "checkedAt": "2026-12-19T17:41:10.203Z"
     },
     {
       "name": "homebridge-siemens-rds",
@@ -11585,25 +11134,6 @@
       "downloads": 187
     },
     {
-      "name": "@oblongmedulla/homebridge-pawport",
-      "title": "Pawport",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for the Pawport smart pet door"
-      },
-      "devices": [
-        "lock"
-      ],
-      "guessed": true,
-      "version": "1.6.0",
-      "license": "MIT",
-      "repo": "https://github.com/oblongmedulla/homebridge-pawport",
-      "author": "oblongmedulla",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 186
-    },
-    {
       "name": "homebridge-tovala",
       "title": "Tovala Smart Oven",
       "description": {
@@ -11639,7 +11169,8 @@
       "author": "Daniel Lehmann",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 185
+      "downloads": 185,
+      "checkedAt": "2026-12-19T17:41:07.619Z"
     },
     {
       "name": "homebridge-bgh-smartcontrol",
@@ -11658,7 +11189,8 @@
       "author": "craiem",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 185
+      "downloads": 185,
+      "checkedAt": "2026-12-19T17:41:08.984Z"
     },
     {
       "name": "homebridge-delay-countdown-switch",
@@ -11757,7 +11289,8 @@
       "author": "Codzelerate",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 181
+      "downloads": 181,
+      "checkedAt": "2026-12-19T17:41:09.466Z"
     },
     {
       "name": "homebridge-pc-volume",
@@ -11796,7 +11329,8 @@
       "author": "NeoRame",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 180
+      "downloads": 180,
+      "checkedAt": "2026-12-19T17:41:08.100Z"
     },
     {
       "name": "homebridge-lighthouse",
@@ -11993,25 +11527,6 @@
       "downloads": 171
     },
     {
-      "name": "@ncovercash/homebridge-wled-presets",
-      "title": "Homebridge WLED Presets",
-      "description": {
-        "ar": null,
-        "en": "An accessory plugin for homebridge to support WLED strip presets"
-      },
-      "devices": [
-        "light"
-      ],
-      "guessed": true,
-      "version": "1.1.4",
-      "license": "ISC",
-      "repo": "https://github.com/ncovercash/homebridge-wled-presets",
-      "author": "Noah Overcash",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 169
-    },
-    {
       "name": "homebridge-aiper",
       "title": "Aiper",
       "description": {
@@ -12028,7 +11543,8 @@
       "author": "Jagger Hannah",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 169
+      "downloads": 169,
+      "checkedAt": "2026-12-19T17:41:07.873Z"
     },
     {
       "name": "homebridge-purpleair",
@@ -12287,25 +11803,6 @@
       "checkedAt": "2026-12-19T14:13:08.927Z"
     },
     {
-      "name": "@string-bean/homebridge-drayton-wiser",
-      "title": "Homebridge Drayton Wiser",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for Drayton Wiser heating systems"
-      },
-      "devices": [
-        "thermostat"
-      ],
-      "guessed": true,
-      "version": "0.5.0",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/stringbean/homebridge-drayton-wiser",
-      "author": "Michael Stringer",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 161
-    },
-    {
       "name": "homebridge-advanced-timer",
       "title": "Advanced Timer",
       "description": {
@@ -12322,7 +11819,8 @@
       "author": "elfive@elfive.cn",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 161
+      "downloads": 161,
+      "checkedAt": "2026-12-19T17:41:07.413Z"
     },
     {
       "name": "homebridge-star-projector",
@@ -12380,44 +11878,6 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 158
-    },
-    {
-      "name": "@rsauget/homebridge-flexom",
-      "title": "Flexom",
-      "description": {
-        "ar": null,
-        "en": "Control Flexom devices with Homekit."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "3.1.0",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/rsauget/homebridge-flexom",
-      "author": "Raphaël Sauget",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 157
-    },
-    {
-      "name": "@xenuiswatching/homebridge-hubspace",
-      "title": "Homebridge Hubspace",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for controlling Hubspace accessories."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "2.3.3",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/XenuIsWatching/homebridge-hubspace",
-      "author": "Adam Simonicek & Ryan McClelland",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 157
     },
     {
       "name": "homebridge-omnilogic-pool",
@@ -12673,30 +12133,6 @@
       "downloads": 150
     },
     {
-      "name": "@homebridge-plugins/homebridge-tuya-web",
-      "title": "TuyaWebPlatform",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for use with Tuya devices (uses Home Assistant Tuya Web API)"
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "1.1.6",
-      "license": "MIT",
-      "repo": "https://github.com/homebridge-plugins/homebridge-tuya-web",
-      "author": "bwp91",
-      "unmaintained": false,
-      "movedFrom": [
-        {
-          "from": "@milo526/homebridge-tuya-web",
-          "switch": "1.1.6"
-        }
-      ],
-      "downloads": 149
-    },
-    {
       "name": "homebridge-ecoflow-river-3-plus",
       "title": "EcoFlow RIVER 3 Plus",
       "description": {
@@ -12751,7 +12187,8 @@
       "author": "Paul M.T.",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 147
+      "downloads": 147,
+      "checkedAt": "2026-12-19T17:41:09.120Z"
     },
     {
       "name": "homebridge-mystrataheat",
@@ -12929,7 +12366,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 141
+      "downloads": 141,
+      "checkedAt": "2026-12-19T17:41:09.368Z"
     },
     {
       "name": "homebridge-rivian",
@@ -12989,7 +12427,8 @@
       "author": "vaxter",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 140
+      "downloads": 140,
+      "checkedAt": "2026-12-19T17:41:08.314Z"
     },
     {
       "name": "homebridge-mitsubishi-wfrac",
@@ -13027,7 +12466,8 @@
       "author": "NightPants",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 139
+      "downloads": 139,
+      "checkedAt": "2026-12-19T17:41:07.581Z"
     },
     {
       "name": "homebridge-yindl",
@@ -13419,30 +12859,6 @@
       "downloads": 123
     },
     {
-      "name": "@homebridge-plugins/homebridge-wattbox",
-      "title": "WattBox",
-      "description": {
-        "ar": null,
-        "en": "WattBox plugin for Homebridge."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "3.3.1",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/homebridge-plugins/homebridge-wattbox",
-      "author": "derek-miller",
-      "unmaintained": false,
-      "movedFrom": [
-        {
-          "from": "homebridge-wattbox",
-          "switch": "3.2.0"
-        }
-      ],
-      "downloads": 122
-    },
-    {
       "name": "@dr_chai/homebridge-airthings",
       "title": "Homebridge Airthings",
       "description": {
@@ -13461,26 +12877,6 @@
       "movedFrom": [],
       "downloads": 121,
       "checkedAt": "2026-12-19T14:13:08.955Z"
-    },
-    {
-      "name": "@jerome71/homebridge-heatzy-platform",
-      "title": "Heatzy Platform",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for Heatzy Pilote (gen. 1 to 4), Elec'Pro and Pilote Pro: thermostat, humidity, boost, presence detection, open-window detection, schedule."
-      },
-      "devices": [
-        "thermostat",
-        "sensor"
-      ],
-      "guessed": true,
-      "version": "1.0.2",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/jerome71/homebridge-heatzy-platform",
-      "author": "Jérôme Colas",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 120
     },
     {
       "name": "homebridge-petkit-platform",
@@ -13693,26 +13089,8 @@
       "author": "Homebridge Community",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 115
-    },
-    {
-      "name": "@pst-on-npm/homebridge-enocean",
-      "title": "Homebridge EnOcean",
-      "description": {
-        "ar": null,
-        "en": "Integrate EnOcean® devices into Homebridge."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "1.5.2",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/pst-on-github/homebridge-enocean",
-      "author": "pst-on-github",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 114
+      "downloads": 115,
+      "checkedAt": "2026-12-19T17:41:08.823Z"
     },
     {
       "name": "homebridge-electrolux-live",
@@ -13872,25 +13250,6 @@
       "downloads": 111
     },
     {
-      "name": "@prs.io/homebridge-smartthings-webhook",
-      "title": "Homebridge Smartthings Webhook Plugin",
-      "description": {
-        "ar": null,
-        "en": "Connects SmartThings devices to Homebridge.  Automatically discovers devices."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "3.0.2",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/prs-io/homebridge-smartthings-webhook",
-      "author": null,
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 110
-    },
-    {
       "name": "homebridge-xbloom",
       "title": "xBloom",
       "description": {
@@ -14024,7 +13383,8 @@
       "author": "Mick Shaw",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 106
+      "downloads": 106,
+      "checkedAt": "2026-12-19T17:41:08.657Z"
     },
     {
       "name": "homebridge-deye",
@@ -14166,34 +13526,6 @@
       "downloads": 96
     },
     {
-      "name": "@homebridge-plugins/homebridge-unifi-smartpower",
-      "title": "UniFi SmartPower",
-      "description": {
-        "ar": null,
-        "en": "UniFi SmartPower plugin for Homebridge."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "2.4.1",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/homebridge-plugins/homebridge-unifi-smartpower",
-      "author": "derek-miller",
-      "unmaintained": false,
-      "movedFrom": [
-        {
-          "from": "@homebridge-plugins/homebridge-unifi-network",
-          "switch": "2.3.1"
-        },
-        {
-          "from": "homebridge-unifi-smartpower",
-          "switch": "2.3.1"
-        }
-      ],
-      "downloads": 92
-    },
-    {
       "name": "homebridge-lennox-icomfort-cloud",
       "title": "Homebridge Lennox iComfort Cloud",
       "description": {
@@ -14249,7 +13581,8 @@
       "author": "Alexander Muthler",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 90
+      "downloads": 90,
+      "checkedAt": "2026-12-19T17:41:09.016Z"
     },
     {
       "name": "homebridge-insnrg-pool",
@@ -14288,7 +13621,8 @@
       "author": null,
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 88
+      "downloads": 88,
+      "checkedAt": "2026-12-19T17:41:08.407Z"
     },
     {
       "name": "homebridge-electricitymaps",
@@ -14388,25 +13722,6 @@
       "downloads": 84
     },
     {
-      "name": "@mikezucker/homebridge-kohler-generator",
-      "title": "Kohler Generator",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for Kohler/Rehlko standby generator monitoring and outage/test notifications."
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "1.0.4",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/mikezucker/homebridge-kohler-generator",
-      "author": "Michael Zucker",
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 83
-    },
-    {
       "name": "homebridge-airtouch2plus",
       "title": "AirTouch 2+",
       "description": {
@@ -14424,7 +13739,8 @@
       "author": "dabs79",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 82
+      "downloads": 82,
+      "checkedAt": "2026-12-19T17:41:07.812Z"
     },
     {
       "name": "homebridge-aqua-temp-connect",
@@ -14444,7 +13760,8 @@
       "author": "Dean van Niekerk",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 81
+      "downloads": 81,
+      "checkedAt": "2026-12-19T17:41:08.373Z"
     },
     {
       "name": "homebridge-nee-vo-propane",
@@ -14780,25 +14097,6 @@
       "downloads": 58
     },
     {
-      "name": "@prasad.edlabadkar/homebridge-smarteefi",
-      "title": "Homebridge Smarteefi Platform",
-      "description": {
-        "ar": null,
-        "en": "Allows homebridge to control Smarteefi based devices"
-      },
-      "devices": [
-        "other"
-      ],
-      "guessed": true,
-      "version": "1.0.1",
-      "license": "Apache-2.0",
-      "repo": "https://github.com/prasad-edlabadka/homebridge-smarteefi",
-      "author": null,
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 55
-    },
-    {
       "name": "homebridge-rgb-ledstrip",
       "title": "Rgb Ledstrip",
       "description": {
@@ -14896,7 +14194,8 @@
       "author": "Michael Dombrowski",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 47
+      "downloads": 47,
+      "checkedAt": "2026-12-19T17:41:09.860Z"
     },
     {
       "name": "homebridge-bocco-notification",
@@ -14915,7 +14214,8 @@
       "author": "kgws",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 46
+      "downloads": 46,
+      "checkedAt": "2026-12-19T17:41:09.307Z"
     },
     {
       "name": "homebridge-atomberg-fan",
@@ -14934,26 +14234,8 @@
       "author": "Sangwan5688",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 45
-    },
-    {
-      "name": "@puchupala/homebridge-nature-remo-multi-toggle-light",
-      "title": "Homebridge Nature Remo Multi Toggle Light",
-      "description": {
-        "ar": null,
-        "en": "Homebridge plugin for toggle light connected to Nature Remo"
-      },
-      "devices": [
-        "light"
-      ],
-      "guessed": true,
-      "version": "1.0.0",
-      "license": "MIT",
-      "repo": "https://github.com/puchupala/homebridge-nature-remo-multi-toggle-light",
-      "author": null,
-      "unmaintained": false,
-      "movedFrom": [],
-      "downloads": 40
+      "downloads": 45,
+      "checkedAt": "2026-12-19T17:41:08.523Z"
     },
     {
       "name": "homebridge-logic-switch",
@@ -15230,6 +14512,458 @@
       "checkedAt": "2026-12-19T14:13:09.394Z"
     },
     {
+      "name": "@homebridge-plugins/homebridge-sharkiq",
+      "title": "SharkIQ Plugin",
+      "description": {
+        "ar": null,
+        "en": "A Homebridge plugin to connect your Shark Vacuum to homebridge."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "1.6.8",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/homebridge-plugins/homebridge-sharkiq",
+      "author": "bwp91",
+      "unmaintained": false,
+      "movedFrom": [
+        {
+          "from": "homebridge-sharkiq",
+          "switch": "1.3.2"
+        }
+      ],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:05.883Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-shelly-energy",
+      "title": "Homebridge Shelly Energy",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin that learns your appliances from a Shelly whole-house energy meter and shows each one in Apple Home with live watts and energy over Matter. Local only."
+      },
+      "devices": [
+        "switch",
+        "washer"
+      ],
+      "guessed": true,
+      "version": "1.1.0",
+      "license": "MIT",
+      "repo": "https://github.com/homebridge-plugins/homebridge-shelly-energy",
+      "author": "bwp91",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:05.897Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-smarthq",
+      "title": "Homebridge SmartHQ",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin to integrate SmartHQ appliances into HomeKit."
+      },
+      "devices": [
+        "washer"
+      ],
+      "guessed": true,
+      "version": "0.11.0",
+      "license": "ISC",
+      "repo": "https://github.com/homebridge-plugins/homebridge-smarthq",
+      "author": "bwp91",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:05.899Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-tado",
+      "title": "Tado",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for controlling tado° devices."
+      },
+      "devices": [
+        "ac",
+        "thermostat",
+        "sensor"
+      ],
+      "guessed": true,
+      "version": "10.2.0",
+      "license": "MIT",
+      "repo": "https://github.com/homebridge-plugins/homebridge-tado",
+      "author": "smart7324",
+      "unmaintained": false,
+      "movedFrom": [
+        {
+          "from": "homebridge-tado-platform",
+          "switch": "6.0.14"
+        }
+      ],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.004Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-tuya",
+      "title": "Homebridge Tuya",
+      "description": {
+        "ar": null,
+        "en": "Forked from 0x5e/homebridge-tuya-platform, with a focus on fixing bugs and adding new device support."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "2.7.1",
+      "license": "MIT",
+      "repo": "https://github.com/homebridge-plugins/homebridge-tuya",
+      "author": "tassy-h",
+      "unmaintained": false,
+      "movedFrom": [
+        {
+          "from": "@tassy-h/homebridge-tuya-platform",
+          "switch": "2.0.2-beta.3"
+        }
+      ],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.005Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-tuya-web",
+      "title": "TuyaWebPlatform",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for use with Tuya devices (uses Home Assistant Tuya Web API)"
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "1.1.6",
+      "license": "MIT",
+      "repo": "https://github.com/homebridge-plugins/homebridge-tuya-web",
+      "author": "bwp91",
+      "unmaintained": false,
+      "movedFrom": [
+        {
+          "from": "@milo526/homebridge-tuya-web",
+          "switch": "1.1.6"
+        }
+      ],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.013Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-unifi-smartpower",
+      "title": "UniFi SmartPower",
+      "description": {
+        "ar": null,
+        "en": "UniFi SmartPower plugin for Homebridge."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "2.4.1",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/homebridge-plugins/homebridge-unifi-smartpower",
+      "author": "derek-miller",
+      "unmaintained": false,
+      "movedFrom": [
+        {
+          "from": "@homebridge-plugins/homebridge-unifi-network",
+          "switch": "2.3.1"
+        },
+        {
+          "from": "homebridge-unifi-smartpower",
+          "switch": "2.3.1"
+        }
+      ],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.019Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-updater",
+      "title": "Homebridge Updater",
+      "description": {
+        "ar": null,
+        "en": "A Homebridge plugin for checking for updates to Homebridge and plugins"
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "3.1.16",
+      "license": "BSD-2-Clause",
+      "repo": "https://github.com/homebridge-plugins/homebridge-updater",
+      "author": "bwp91",
+      "unmaintained": false,
+      "movedFrom": [
+        {
+          "from": "@homebridge-plugins/homebridge-plugin-update-check",
+          "switch": "3.0.7"
+        }
+      ],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.128Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-wattbox",
+      "title": "WattBox",
+      "description": {
+        "ar": null,
+        "en": "WattBox plugin for Homebridge."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "3.3.1",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/homebridge-plugins/homebridge-wattbox",
+      "author": "derek-miller",
+      "unmaintained": false,
+      "movedFrom": [
+        {
+          "from": "homebridge-wattbox",
+          "switch": "3.2.0"
+        }
+      ],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.121Z"
+    },
+    {
+      "name": "@homebridge-plugins/homebridge-wemo",
+      "title": "Wemo",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin to integrate Wemo devices into HomeKit."
+      },
+      "devices": [
+        "outlet"
+      ],
+      "guessed": true,
+      "version": "7.7.7",
+      "license": "MIT",
+      "repo": "https://github.com/homebridge-plugins/homebridge-wemo",
+      "author": "bwp91",
+      "unmaintained": false,
+      "movedFrom": [
+        {
+          "from": "homebridge-wemo",
+          "switch": "7.0.0"
+        }
+      ],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.128Z"
+    },
+    {
+      "name": "@jackietreeh0rn/homebridge-blink-security",
+      "title": "Blink Security",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for Amazon Blink security cameras"
+      },
+      "devices": [
+        "camera",
+        "security"
+      ],
+      "guessed": true,
+      "version": "2.4.5",
+      "license": "GPL-3.0-or-later",
+      "repo": "https://github.com/BitWise-0x/homebridge-blink-security",
+      "author": "Rob",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.141Z"
+    },
+    {
+      "name": "@jackietreeh0rn/homebridge-smartrent",
+      "title": "SmartRent",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for SmartRent installations"
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "3.0.15",
+      "license": "GPL-3.0-or-later",
+      "repo": "https://github.com/BitWise-0x/homebridge-smartrent",
+      "author": "Rob",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.244Z"
+    },
+    {
+      "name": "@jay-d-tyler/homebridge-somfy-protect",
+      "title": "Somfy Protect",
+      "description": {
+        "ar": null,
+        "en": "Modern Homebridge plugin to integrate Somfy Protect home security system with HomeKit."
+      },
+      "devices": [
+        "cover",
+        "security"
+      ],
+      "guessed": true,
+      "version": "2.3.4",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/jay-d-tyler/homebridge-somfy-protect",
+      "author": "Jay",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.246Z"
+    },
+    {
+      "name": "@jay-d-tyler/homebridge-somfy-protect-automate",
+      "title": "Somfy Protect Automate",
+      "description": {
+        "ar": null,
+        "en": "Homebridge switches for disarming Somfy Protect or arming it for Away and Night automations"
+      },
+      "devices": [
+        "switch",
+        "cover",
+        "security"
+      ],
+      "guessed": true,
+      "version": "2.1.1",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/jay-d-tyler/homebridge-somfy-protect-automate",
+      "author": "Jay Tyler",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.247Z"
+    },
+    {
+      "name": "@jerome71/homebridge-heatzy-platform",
+      "title": "Heatzy Platform",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for Heatzy Pilote (gen. 1 to 4), Elec'Pro and Pilote Pro: thermostat, humidity, boost, presence detection, open-window detection, schedule."
+      },
+      "devices": [
+        "thermostat",
+        "sensor"
+      ],
+      "guessed": true,
+      "version": "1.0.2",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/jerome71/homebridge-heatzy-platform",
+      "author": "Jérôme Colas",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.261Z"
+    },
+    {
+      "name": "@mdjhnson/homebridge-yoto",
+      "title": "Homebridge Yoto",
+      "description": {
+        "ar": null,
+        "en": "Control your Yoto players through Apple HomeKit with real-time MQTT updates"
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "1.1.0",
+      "license": "MIT",
+      "repo": "https://github.com/mdjhnson/homebridge-yoto",
+      "author": "mdjhnson",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.375Z"
+    },
+    {
+      "name": "@mikezucker/homebridge-kohler-generator",
+      "title": "Kohler Generator",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for Kohler/Rehlko standby generator monitoring and outage/test notifications."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "1.0.4",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/mikezucker/homebridge-kohler-generator",
+      "author": "Michael Zucker",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.363Z"
+    },
+    {
+      "name": "@ncovercash/homebridge-wled-presets",
+      "title": "Homebridge WLED Presets",
+      "description": {
+        "ar": null,
+        "en": "An accessory plugin for homebridge to support WLED strip presets"
+      },
+      "devices": [
+        "light"
+      ],
+      "guessed": true,
+      "version": "1.1.4",
+      "license": "ISC",
+      "repo": "https://github.com/ncovercash/homebridge-wled-presets",
+      "author": "Noah Overcash",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.358Z"
+    },
+    {
+      "name": "@o-lukas/homebridge-smartthings-tv",
+      "title": "Homebridge SmartThings TV",
+      "description": {
+        "ar": null,
+        "en": "This is a plugin for Homebridge. It offers some basic functions to control Samsung TVs using the SmartThings API."
+      },
+      "devices": [
+        "tv"
+      ],
+      "guessed": true,
+      "version": "4.0.0",
+      "license": "MIT",
+      "repo": "https://github.com/o-lukas/homebridge-smartthings-tv",
+      "author": "o-lukas",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.377Z"
+    },
+    {
+      "name": "@oblongmedulla/homebridge-pawport",
+      "title": "Pawport",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for the Pawport smart pet door"
+      },
+      "devices": [
+        "lock"
+      ],
+      "guessed": true,
+      "version": "1.6.0",
+      "license": "MIT",
+      "repo": "https://github.com/oblongmedulla/homebridge-pawport",
+      "author": "oblongmedulla",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.476Z"
+    },
+    {
       "name": "@omarshahine/homebridge-eight-sleep",
       "title": "Eight Sleep",
       "description": {
@@ -15247,7 +14981,417 @@
       "author": "Omar Shahine",
       "unmaintained": false,
       "movedFrom": [],
-      "downloads": 0
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.478Z"
+    },
+    {
+      "name": "@pellebot/homebridge-fritz-platform-hb2",
+      "title": "Homebridge FRITZ!Box Platform (HB2)",
+      "description": {
+        "ar": null,
+        "en": "Homebridge 2.0 plugin for AVM FRITZ!DECT devices (thermostats, lamps, sensors, OBIS smart-meter readers), FRITZ!Box templates and scenarios as switches, FRITZ!Box router switches (Guest WLAN, WPS) and optional WLAN presence sensors. Node 22"
+      },
+      "devices": [
+        "thermostat",
+        "switch",
+        "sensor"
+      ],
+      "guessed": true,
+      "version": "1.4.5",
+      "license": "MIT",
+      "repo": "https://github.com/PelleBot/homebridge-fritz-platform-ng",
+      "author": "PelleBot",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.493Z"
+    },
+    {
+      "name": "@pietrolubini/homebridge-ecoflow",
+      "title": "Homebridge EcoFlow",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for EcoFlow devices"
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "1.6.0",
+      "license": "MIT",
+      "repo": "https://github.com/PietroLubini/homebridge-ecoflow",
+      "author": "PietroLubini",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.507Z"
+    },
+    {
+      "name": "@prasad-edlabadkar/homebridge-wiser",
+      "title": "Wiser",
+      "description": {
+        "ar": null,
+        "en": "C-Bus Wiser plugin for homebridge: https://github.com/prasad-edlabadka/homebridge-wiser"
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "2.0.5",
+      "license": "MIT",
+      "repo": "https://github.com/prasad-edlabadka/homebridge-wiser",
+      "author": null,
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.596Z"
+    },
+    {
+      "name": "@prasad.edlabadkar/homebridge-smarteefi",
+      "title": "Homebridge Smarteefi Platform",
+      "description": {
+        "ar": null,
+        "en": "Allows homebridge to control Smarteefi based devices"
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "1.0.1",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/prasad-edlabadka/homebridge-smarteefi",
+      "author": null,
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.598Z"
+    },
+    {
+      "name": "@prs.io/homebridge-smartthings-webhook",
+      "title": "Homebridge Smartthings Webhook Plugin",
+      "description": {
+        "ar": null,
+        "en": "Connects SmartThings devices to Homebridge.  Automatically discovers devices."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "3.0.2",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/prs-io/homebridge-smartthings-webhook",
+      "author": null,
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.629Z"
+    },
+    {
+      "name": "@pst-on-npm/homebridge-enocean",
+      "title": "Homebridge EnOcean",
+      "description": {
+        "ar": null,
+        "en": "Integrate EnOcean® devices into Homebridge."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "1.5.2",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/pst-on-github/homebridge-enocean",
+      "author": "pst-on-github",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.636Z"
+    },
+    {
+      "name": "@puchupala/homebridge-nature-remo-multi-toggle-light",
+      "title": "Homebridge Nature Remo Multi Toggle Light",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for toggle light connected to Nature Remo"
+      },
+      "devices": [
+        "light"
+      ],
+      "guessed": true,
+      "version": "1.0.0",
+      "license": "MIT",
+      "repo": "https://github.com/puchupala/homebridge-nature-remo-multi-toggle-light",
+      "author": null,
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.722Z"
+    },
+    {
+      "name": "@qandnotu/homebridge-molekule",
+      "title": "Molekule",
+      "description": {
+        "ar": null,
+        "en": "A Plugin for Molekule Air Purifiers for use with Homebridge."
+      },
+      "devices": [
+        "purifier",
+        "air-quality"
+      ],
+      "guessed": true,
+      "version": "1.5.5",
+      "license": "Unlicense",
+      "repo": "https://github.com/QandnotU/homebridge-molekule",
+      "author": null,
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.716Z"
+    },
+    {
+      "name": "@rsauget/homebridge-flexom",
+      "title": "Flexom",
+      "description": {
+        "ar": null,
+        "en": "Control Flexom devices with Homekit."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "3.1.0",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/rsauget/homebridge-flexom",
+      "author": "Raphaël Sauget",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.763Z"
+    },
+    {
+      "name": "@rygine/homebridge-omnilogic-local",
+      "title": "OmniLogicLocal",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for local control of Hayward OmniLogic pool controllers"
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "1.0.0",
+      "license": "MIT",
+      "repo": "https://github.com/rygine/omnilogic-local",
+      "author": "Ry Racherbaumer",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.756Z"
+    },
+    {
+      "name": "@smarterhomeapp/homebridge-vantage",
+      "title": "Vantage",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for Vantage InFusion (dynamic platform, HB 1.6+ / 2.0 ready)"
+      },
+      "devices": [
+        "ac",
+        "cover"
+      ],
+      "guessed": true,
+      "version": "1.1.6",
+      "license": "MIT",
+      "repo": "https://github.com/SmarterHomeApp/homebridge-vantage",
+      "author": null,
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.841Z"
+    },
+    {
+      "name": "@string-bean/homebridge-drayton-wiser",
+      "title": "Homebridge Drayton Wiser",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for Drayton Wiser heating systems"
+      },
+      "devices": [
+        "thermostat"
+      ],
+      "guessed": true,
+      "version": "0.5.0",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/stringbean/homebridge-drayton-wiser",
+      "author": "Michael Stringer",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.838Z"
+    },
+    {
+      "name": "@switchbot/homebridge-switchbot",
+      "title": "SwitchBot",
+      "description": {
+        "ar": null,
+        "en": "The SwitchBot plugin allows you to access your SwitchBot device(s) from HomeKit."
+      },
+      "devices": [
+        "light",
+        "outlet",
+        "fan",
+        "purifier"
+      ],
+      "guessed": true,
+      "version": "5.7.0",
+      "license": "ISC",
+      "repo": "https://github.com/OpenWonderLabs/homebridge-switchbot",
+      "author": "SwitchBot",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.880Z"
+    },
+    {
+      "name": "@toharush/homebridge-redalert",
+      "title": "Red Alert",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for Israeli Red Alert (Pikud HaOref) notifications via HomeKit motion sensors"
+      },
+      "devices": [
+        "sensor",
+        "security"
+      ],
+      "guessed": true,
+      "version": "2.2.0",
+      "license": "MIT",
+      "repo": "https://github.com/toharush/homebridge-redalert",
+      "author": "toharush",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.968Z"
+    },
+    {
+      "name": "@tplnet/homebridge-heos-multiroom-audio",
+      "title": "Homebridge HEOS Multiroom-Audio (tplnet)",
+      "description": {
+        "ar": null,
+        "en": "HEOS multiroom audio in Apple Home: Denon and Marantz HEOS speakers, amplifiers and AV receivers (Denon Home, Home Amp, Marantz Cinema, Denon AVR, CEOL). Power, volume, inputs, play/pause, automatic discovery."
+      },
+      "devices": [
+        "tv"
+      ],
+      "guessed": true,
+      "version": "2.2.3",
+      "license": "GPL-3.0-only",
+      "repo": "https://github.com/tplnet/homebridge-heos-multiroom-audio",
+      "author": "tplnet",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.951Z"
+    },
+    {
+      "name": "@ubreu/homebridge-helios-kwl",
+      "title": "Homebridge Helios KWL Plugin",
+      "description": {
+        "ar": null,
+        "en": "Control Helios KWL from Homebridge."
+      },
+      "devices": [
+        "fan"
+      ],
+      "guessed": true,
+      "version": "0.3.0",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/ubreu/homebridge-helios-kwl",
+      "author": null,
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:06.976Z"
+    },
+    {
+      "name": "@ubreu/homebridge-ibricks",
+      "title": "Homebridge iBricks",
+      "description": {
+        "ar": null,
+        "en": "Control iBricks Presence Status from Homebridge."
+      },
+      "devices": [
+        "sensor",
+        "security"
+      ],
+      "guessed": true,
+      "version": "0.2.0",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/ubreu/homebridge-ibricks",
+      "author": null,
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:07.021Z"
+    },
+    {
+      "name": "@vandubois/homebridge-virtual-switch",
+      "title": "Homebridge Virtual Switches",
+      "description": {
+        "ar": null,
+        "en": "Creation of virtual switches, triggered independently and by keywords appearing in the Homebridge log file."
+      },
+      "devices": [
+        "switch"
+      ],
+      "guessed": true,
+      "version": "1.2.10",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/Plankske/hb-virtual-switch",
+      "author": "DVDP",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:07.071Z"
+    },
+    {
+      "name": "@viguza/homebridge-ezviz",
+      "title": "EZVIZ Homebridge Plugin",
+      "description": {
+        "ar": null,
+        "en": "A short description about what your plugin does."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "2.3.0",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/viguza/homebridge-ezviz",
+      "author": "Victor Guzman",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:07.088Z"
+    },
+    {
+      "name": "@xenuiswatching/homebridge-hubspace",
+      "title": "Homebridge Hubspace",
+      "description": {
+        "ar": null,
+        "en": "Homebridge plugin for controlling Hubspace accessories."
+      },
+      "devices": [
+        "other"
+      ],
+      "guessed": true,
+      "version": "2.3.3",
+      "license": "Apache-2.0",
+      "repo": "https://github.com/XenuIsWatching/homebridge-hubspace",
+      "author": "Adam Simonicek & Ryan McClelland",
+      "unmaintained": false,
+      "movedFrom": [],
+      "downloads": 0,
+      "checkedAt": "2026-12-19T17:41:07.086Z"
     },
     {
       "name": "homebridge-teltocharge",
@@ -15365,5 +15509,5 @@
       "downloads": 248
     }
   ],
-  "libraryAt": "2026-12-19T14:13:11.914Z"
+  "libraryAt": "2026-12-19T17:41:14.689Z"
 }

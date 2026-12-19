@@ -5,7 +5,7 @@
 
 ## العربية
 
-- النسخة: `2.0.27`
+- النسخة: `2.0.29`
 - الدرجة: **من Easy Bridge · موثّقة في Easy Bridge**
 
 ### معادلة الجودة: 68 / 100 (المحترفة من 75)
@@ -29,7 +29,7 @@
 
 ## English
 
-- Version: `2.0.27`
+- Version: `2.0.29`
 - Level: **By Easy Bridge · Verified in Easy Bridge**
 
 ### Quality score: 68 / 100 (professional from 75)

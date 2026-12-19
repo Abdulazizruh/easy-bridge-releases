@@ -1,6 +1,6 @@
 {
-  "tag_name": "v0.1.36",
-  "body": "- Store levels under the new store policy (POLICIES.md): verified by Homebridge (1), verified in Easy Bridge (2), professional (3), and «Best in its category» for the highest score in each kind of device. Each card shows its quality score out of 100; pressing the score or the badges shows it item by item (downloads, stars, forks, latest release, issue health, tests and build, full control, descriptions and icon) with a link to the plugin's public page.\n- Owner mode: requests, breaches and decisions as cards with their own buttons, as in concept board 18: verify in Easy Bridge, professional, refuse; warn its owner (with a reason, 30 days to fix, and a ready GitHub issue for its owner), lower the level, withdraw verification; remove from the store, stop one version, lift the decision. Every listed plugin can be decided on.\n- A plugin installed here that the store withdrew, or whose version it stopped, shows a yellow (serious) or red (critical) notice on Home and on the plugins page, with the reason, «Remove plugin» and the details; its automatic updates stop.\n- Store plugins update only to the version the store checked, never to a newer unchecked one; a stopped version is never installed or updated to, for the built-in plugins too.",
+  "tag_name": "v0.1.37",
+  "body": "- The plugin store gains the «Homebridge verified library» (store policy 1.1): every plugin the Homebridge team verified, in a section under the Easy Bridge plugins, at level 1. Each shows the symbol of its kind of device (no icons are copied), a filter by kind of device with counts, and «Show more». The Arabic page shows an Arabic line about what each plugin runs until its Arabic description is written.\n- Plugins Homebridge marks as unmaintained carry a yellow badge, come last, and ask for confirmation before installing; renamed plugins are listed and installed under their new name.\n- Library plugins update only to the version the store checked, like the store's own plugins.\n- Plugin names in mixed languages keep their order (e.g. «AirTouch 2+»).\n- Fix: asking to confirm an install no longer also shows «Plugin installed».",
   "launcher": {
     "version": "0.1.32",
     "exe": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.32/EasyBridge-windows-x64.exe",
@@ -8,16 +8,16 @@
   },
   "assets": [
     {
-      "name": "core-0.1.36.zip",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.36/core-0.1.36.zip"
+      "name": "core-0.1.37.zip",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.37/core-0.1.37.zip"
     },
     {
-      "name": "core-0.1.36.zip.sha256",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.36/core-0.1.36.zip.sha256"
+      "name": "core-0.1.37.zip.sha256",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.37/core-0.1.37.zip.sha256"
     },
     {
-      "name": "core-0.1.36.zip.sha256.sig",
-      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.36/core-0.1.36.zip.sha256.sig"
+      "name": "core-0.1.37.zip.sha256.sig",
+      "browser_download_url": "https://github.com/Abdulazizruh/easy-bridge-releases/releases/download/v0.1.37/core-0.1.37.zip.sha256.sig"
     }
   ]
 }

@@ -12,7 +12,7 @@ const { execFileSync } = require('node:child_process');
 
 const ROOT = path.join(__dirname, '..', 'catalog');
 const CRITERIA = { downloads: 1000, months: 6, pro: 75 };
-const POLICY_VERSION = '1.0';
+const POLICY_VERSION = '1.1';
 const PAGES = 'https://github.com/Abdulazizruh/easy-bridge-releases/blob/main/catalog/plugins/';
 const TYPES = new Set(['outlet', 'switch', 'light', 'ac', 'thermostat', 'fan', 'purifier', 'cover', 'lock', 'sensor', 'air-quality', 'tv', 'washer', 'camera', 'doorbell', 'security', 'valve', 'other']);
 const TYPE_TEXT = { outlet: ['مقابس', 'Plugs'], switch: ['مفاتيح', 'Switches'], light: ['إضاءة', 'Lights'], ac: ['مكيفات', 'Air conditioners'], thermostat: ['ثرموستات', 'Thermostats'], fan: ['مراوح', 'Fans'], purifier: ['منقيات هواء', 'Purifiers'], cover: ['ستائر', 'Covers'], lock: ['أقفال', 'Locks'], sensor: ['حساسات', 'Sensors'], 'air-quality': ['جودة الهواء', 'Air quality'], tv: ['تلفزيونات', 'TVs'], washer: ['غسالات', 'Washers'], camera: ['كاميرات', 'Cameras'], doorbell: ['أجراس', 'Doorbells'], security: ['أنظمة أمان', 'Security'], valve: ['محابس', 'Valves'], other: ['أجهزة أخرى', 'Other devices'] };
@@ -238,7 +238,7 @@ function indexPage(listed, review) {
   const before = new Map([...(old?.plugins || []), ...(old?.review || [])].map((e) => [e.name, e]));
   // For now the store accepts only plugins Homebridge itself has verified (its official list), besides Easy Bridge's own:
   // Homebridge's review then stands in for ours. The other ones wait in the review list until the policy changes.
-  const hbVerified = new Set(await getJson(process.env.HB_VERIFIED || 'https://raw.githubusercontent.com/homebridge/verified/latest/verified-plugins.json').catch(() => []));
+  const hbVerified = new Set(await getJson(process.env.HB_VERIFIED || 'https://raw.githubusercontent.com/homebridge/plugins/latest/verified-plugins.json').catch(() => []));
   const policy = decisions.policy || 'homebridge-verified';
   const search = process.env.EB_SEARCH ? JSON.parse(fs.readFileSync(process.env.EB_SEARCH, 'utf8')) : await getJson('https://registry.npmjs.org/-/v1/search?text=keywords:easybridge&size=250');
   const names = [...new Set([...decisions.mine, ...search.objects.map((o) => o.package.name)])].filter((n) => !decisions.rejected.includes(n));
@@ -298,7 +298,11 @@ function indexPage(listed, review) {
     const top = plugins.filter((p) => p.level === 3 && p.devices.includes(type)).sort((x, y) => y.score.total - x.score.total || y.downloads - x.downloads)[0];
     if (top) (top.best = top.best || []).push(type);
   }
-  const out = { criteria: CRITERIA, policy, policyVersion: POLICY_VERSION, plugins, review, withdrawn };
+  // «مكتبة Homebridge الموثّقة»: the plugins Homebridge verified that have not joined with an easybridge.json (POLICIES.md 1.1).
+  const { buildLibrary } = require('./library');
+  const skip = new Set([...decisions.mine, ...entries.map((e) => e.name), ...decisions.rejected]);
+  const lib = await buildLibrary({ prev: old?.library, prevAt: old?.libraryAt, skip, getJson, root: ROOT }).catch((e) => { console.log(`library: ${e.message}`); return { library: old?.library || [], at: old?.libraryAt || null }; });
+  const out = { criteria: CRITERIA, policy, policyVersion: POLICY_VERSION, plugins, review, withdrawn, library: lib.library, libraryAt: lib.at };
   if (old) delete old.updated;
   if (old && JSON.stringify(old) === JSON.stringify(out)) { console.log('no change'); return; }
   fs.writeFileSync(file, `${JSON.stringify({ updated: now, ...out }, null, 2)}\n`);

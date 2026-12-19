@@ -1,6 +1,8 @@
 # سياسات وقواعد متجر Easy Bridge · Easy Bridge store policy
 
-النسخة 1.0 · تاريخ النفاذ 18 ديسمبر 2026 · Version 1.0 · Effective 18 December 2026
+النسخة 1.1 · تاريخ النفاذ 19 ديسمبر 2026 · Version 1.1 · Effective 19 December 2026
+
+الجديد في 1.1: «مكتبة Homebridge الموثّقة» في المتجر (البند 2-أ). · New in 1.1: the "Homebridge verified library" in the store (section 2a).
 
 - [بالعربية](#بالعربية)
 - [In English](#in-english)
@@ -21,7 +23,7 @@
 
 ### 2. شروط الإدراج في المتجر
 
-لا تظهر إضافة في المتجر إلا إذا حققت كل الشروط التالية. الفحص الآلي يتحقق منها كل ساعة، والإضافة التي يفشل فيها شرط واحد لا تظهر.
+للمتجر قسمان: «إضافات Easy Bridge» لمن انضم بملف `easybridge.json`، و«مكتبة Homebridge الموثّقة» (البند 2-أ). لا تظهر إضافة في قسم Easy Bridge إلا إذا حققت كل الشروط التالية. الفحص الآلي يتحقق منها كل ساعة، والإضافة التي يفشل فيها شرط واحد لا تظهر.
 
 | الشرط | يتحقق منه |
 |---|---|
@@ -35,6 +37,19 @@
 | رخصتها مفتوحة المصدر ومعروفة (MIT أو Apache-2.0 أو ما يماثلهما) | المراجعة |
 | لا تجمع بيانات المستخدم ولا ترسلها لطرف ثالث إلا لتشغيل الجهاز، ويُذكر ذلك في وصفها | المراجعة والبلاغات |
 | لا تعرض إعلانات، ولا تخفي ميزاتها الأساسية خلف دفع داخل الإضافة | المراجعة والبلاغات |
+
+#### 2-أ. مكتبة Homebridge الموثّقة
+
+كل إضافة وثّقها فريق Homebridge تظهر في قسم «مكتبة Homebridge الموثّقة» في الدرجة 1، ولو لم تنضم بملفنا، بالشروط التالية:
+
+- موثّقة في قائمة Homebridge الرسمية، وليست مخفية فيها.
+- لا تشغّل أوامر وقت التثبيت، وليست مهجورة (deprecated) على npm. الفحص الخفيف يتحقق من ذلك مرة كل يوم، والفحص الكامل يجري وقت تثبيتها.
+- التي يعلّمها Homebridge «غير مصانة» تظهر بشارة صفراء، وفي آخر القائمة، ويطلب التطبيق تأكيدًا قبل تثبيتها.
+- التي غيّرت اسمها تظهر باسمها الجديد.
+- لا ننسخ أيقونات Homebridge ولا أيقونات أصحاب الإضافات: تظهر بشعار نوع الجهاز، إلى أن يرسل صاحبها أيقونته في ملفه.
+- يجري عليها كل ما في البند 5 (حقوق المنصة)، ويُسحب أي منها خلال 7 أيام من طلب صاحبها.
+
+الدرجتان 2 و 3 لا تُمنحان إلا لمن انضم بملف `easybridge.json`.
 
 طريقة الانضمام: سطر واحد يشغّله صاحب الإضافة في مجلدها ([`tools/join.js`](tools/join.js))، يكتب الملف ويفحصها قبل النشر. ثم ينشر الإصدار على npm. التفاصيل في [DEVELOPERS.md](DEVELOPERS.md).
 
@@ -111,7 +126,7 @@
 - **الاستقلالية:** Easy Bridge مشروع مستقل، ولا يرتبط بفريق Homebridge أو فريق Home Assistant، ولا يمثّلهما. عبارة «موثّقة في Homebridge» تنقل حالة الإضافة في قائمتهم الرسمية كما هي، ولا نستخدم شعاراتهم.
 - **الملكية:** كل إضافة ملك صاحبها وتحت رخصته. المتجر يعرضها ويدلّ عليها فقط، ولا يعيد توزيع كودها.
 - **إخلاء المسؤولية:** التوثيق يعني أن الإضافة اجتازت الفحص والمراجعة في وقتها، ولا يعني ضمانًا لعملها أو سلامتها في كل الأحوال. المستخدم يثبّت الإضافات على مسؤوليته.
-- **تحديث السياسة:** للسياسة رقم نسخة وتاريخ، وأي تغيير يُعلَن في هذا المستودع قبل تطبيقه بـ 30 يومًا، إلا التغييرات الأمنية العاجلة.
+- **تحديث السياسة:** للسياسة رقم نسخة وتاريخ. التغيير الذي يضيف التزامًا على أصحاب الإضافات يُعلَن في هذا المستودع قبل تطبيقه بـ 30 يومًا، إلا التغييرات الأمنية العاجلة. والتغيير الذي يوسّع المتجر دون التزام جديد، مثل النسخة 1.1، يُطبَّق عند إعلانه.
 - **المرحلة التالية:** شرط توثيق Homebridge يُراجَع بعد 6 أشهر، لفتح الباب للإضافات الجديدة بتوثيق Easy Bridge وحده، وإضافة مراجع أخرى مثل قائمة HACS الافتراضية عند بدء دعم Home Assistant.
 
 ---
@@ -130,7 +145,7 @@ This policy sets who enters the Easy Bridge store, how a plugin is verified, and
 
 ### 2. Conditions to be listed
 
-A plugin shows in the store only when it meets every condition below. The automatic check runs every hour, and a plugin failing any one condition is not shown.
+The store has two sections: "Easy Bridge plugins", for plugins that joined with an `easybridge.json`, and the "Homebridge verified library" (section 2a). A plugin shows in the Easy Bridge section only when it meets every condition below. The automatic check runs every hour, and a plugin failing any one condition is not shown.
 
 | Condition | Checked by |
 |---|---|
@@ -144,6 +159,19 @@ A plugin shows in the store only when it meets every condition below. The automa
 | A known open-source licence (MIT, Apache-2.0 or similar) | Review |
 | Collects or sends no user data to third parties except to run the device, and says so in its description | Review and reports |
 | Shows no ads, and puts none of its core features behind an in-plugin payment | Review and reports |
+
+#### 2a. The Homebridge verified library
+
+Every plugin the Homebridge team verified shows in the "Homebridge verified library" section at level 1, even without our file, on these conditions:
+
+- It is verified in Homebridge's official list and not hidden there.
+- It runs no commands at install and is not deprecated on npm. A light check confirms this once a day; the full check runs when it is installed.
+- One Homebridge marks as unmaintained shows with a yellow badge, at the end of the list, and the app asks for confirmation before installing it.
+- One that moved to a new name shows under the new name.
+- We copy no icons, neither Homebridge's nor the owners': each shows the symbol of its kind of device until its owner sends an icon in their file.
+- Everything in section 5 (the platform's rights) applies, and any of them is removed within 7 days of its owner's request.
+
+Levels 2 and 3 are given only to plugins that joined with an `easybridge.json`.
 
 How to join: one line the owner runs in the plugin's folder ([`tools/join.js`](tools/join.js)) writes the file and checks the plugin before publishing; then the release is published on npm. Details in [DEVELOPERS.md](DEVELOPERS.md).
 
@@ -220,5 +248,5 @@ Easy Bridge store management may lower or withdraw a plugin's verification, remo
 - **Independence:** Easy Bridge is an independent project, not affiliated with or representing the Homebridge or Home Assistant teams. "Verified by Homebridge" reports the plugin's status in their official list as it is, and we use none of their logos.
 - **Ownership:** each plugin belongs to its owner under its licence. The store only shows it and points to it; it does not redistribute its code.
 - **Disclaimer:** verification means the plugin passed the check and review at that time; it is not a guarantee that it works or is safe in every case. Users install plugins at their own risk.
-- **Policy updates:** the policy has a version and a date, and any change is announced in this repository 30 days before it applies, except urgent security changes.
+- **Policy updates:** the policy has a version and a date. A change that adds an obligation on plugin owners is announced in this repository 30 days before it applies, except urgent security changes. A change that widens the store with no new obligation, like version 1.1, applies when announced.
 - **Next phase:** the Homebridge verification condition will be reviewed after 6 months, to open the store to new plugins with Easy Bridge verification alone, and to add other references such as the default HACS list once Home Assistant support starts.

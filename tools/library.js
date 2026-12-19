@@ -51,7 +51,6 @@ const NOT_DEVICES = new Set(['homebridge-config-ui-x']);
 async function buildLibrary({ prev, prevAt, skip, getJson: get, root }) {
   // npm answers many requests from one runner with «too many requests» now and then: each one is tried again, slower.
   const getJson = async (url) => { for (let i = 0; ; i += 1) { try { return await get(url); } catch (e) { if (i >= 4 || /HTTP 404/.test(e.message)) throw e; await new Promise((r) => setTimeout(r, 1500 * 2 ** i)); } } };
-  if (prev && prevAt && Date.now() - Date.parse(prevAt) < DAY && !process.env.EB_LIBRARY_NOW) return { library: prev.filter((p) => !skip.has(p.name)), at: prevAt, reused: true };
   const flags = await getJson(SOURCE);
   // The names that moved: Homebridge keeps the old name with { from, to, switch }; the store lists only the new one.
   const moved = {};
@@ -63,6 +62,9 @@ async function buildLibrary({ prev, prevAt, skip, getJson: get, root }) {
     names.add(moved[name] ? moved[name].to : name);
   }
   for (const n of [...skip, ...NOT_DEVICES]) names.delete(n);
+  // Within a day, and with nearly every plugin already known, the last library stands.
+  const known = (prev || []).filter((p) => names.has(p.name)).length;
+  if (prev && prevAt && Date.now() - Date.parse(prevAt) < DAY && known >= names.size * 0.98 && !process.env.EB_LIBRARY_NOW) return { library: prev.filter((p) => names.has(p.name)), at: prevAt, reused: true };
   const overrides = path.join(root, 'overrides');
   const stats = { verified: names.size, deprecated: 0, installHook: 0, missing: 0 };
   const prevBy = new Map((prev || []).map((p) => [p.name, p]));

@@ -1,6 +1,6 @@
 # متجر Easy Bridge · Easy Bridge store
 
-السياسة: [POLICIES.md](../POLICIES.md) · النسخة 1.0
+السياسة: [POLICIES.md](../POLICIES.md) · النسخة 1.1
 
 | الإضافة | الدرجة | النقاط |
 |---|---|---|

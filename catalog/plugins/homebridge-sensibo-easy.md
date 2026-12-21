@@ -12,10 +12,10 @@
 
 | المعيار | القيمة | النقاط |
 |---|---|---|
-| التنزيلات الشهرية | 10,857 | 25 / 25 |
+| التنزيلات الشهرية | 10,883 | 25 / 25 |
 | النجوم على GitHub | 0 | 0 / 15 |
 | التفرعات | 0 | 0 / 5 |
-| حداثة آخر إصدار | قبل 6 أيام | 15 / 15 |
+| حداثة آخر إصدار | قبل 7 أيام | 15 / 15 |
 | صحة البلاغات | لم تُفتح بلاغات | 15 / 15 |
 | اختبارات وبناء آلي | اختبارات · بناء ناجح | 10 / 10 |
 | التحكم بكل الخصائص | مدعوم | 10 / 10 |
@@ -36,10 +36,10 @@
 
 | Criterion | Value | Points |
 |---|---|---|
-| Monthly downloads | 10,857 | 25 / 25 |
+| Monthly downloads | 10,883 | 25 / 25 |
 | GitHub stars | 0 | 0 / 15 |
 | Forks | 0 | 0 / 5 |
-| Latest release | 6 days ago | 15 / 15 |
+| Latest release | 7 days ago | 15 / 15 |
 | Issue health | no issues | 15 / 15 |
 | Tests and automatic build | tests · build passing | 10 / 10 |
 | Full control (hostControl.js) | supported | 10 / 10 |

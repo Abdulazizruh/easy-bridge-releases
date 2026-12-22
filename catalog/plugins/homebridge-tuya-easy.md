@@ -5,7 +5,7 @@
 
 ## العربية
 
-- النسخة: `1.5.3`
+- النسخة: `1.5.5`
 - الدرجة: **من Easy Bridge · موثّقة في Easy Bridge**
 
 ### معادلة الجودة: 66 / 100 (المحترفة من 75)
@@ -15,7 +15,7 @@
 | التنزيلات الشهرية | 8,794 | 24.3 / 25 |
 | النجوم على GitHub | 2 | 1.5 / 15 |
 | التفرعات | 0 | 0 / 5 |
-| حداثة آخر إصدار | قبل 5 أيام | 15 / 15 |
+| حداثة آخر إصدار | اليوم | 15 / 15 |
 | صحة البلاغات | 0% مغلقة (0/2) | 0 / 15 |
 | اختبارات وبناء آلي | اختبارات · بناء ناجح | 10 / 10 |
 | التحكم بكل الخصائص | مدعوم | 10 / 10 |
@@ -29,7 +29,7 @@
 
 ## English
 
-- Version: `1.5.3`
+- Version: `1.5.5`
 - Level: **By Easy Bridge · Verified in Easy Bridge**
 
 ### Quality score: 66 / 100 (professional from 75)
@@ -39,7 +39,7 @@
 | Monthly downloads | 8,794 | 24.3 / 25 |
 | GitHub stars | 2 | 1.5 / 15 |
 | Forks | 0 | 0 / 5 |
-| Latest release | 5 days ago | 15 / 15 |
+| Latest release | today | 15 / 15 |
 | Issue health | 0% closed (0/2) | 0 / 15 |
 | Tests and automatic build | tests · build passing | 10 / 10 |
 | Full control (hostControl.js) | supported | 10 / 10 |

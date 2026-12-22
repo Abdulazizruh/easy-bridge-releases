@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:32:20.046Z",
+  "updated": "2026-12-22T09:03:22.764Z",
   "criteria": {
     "downloads": 1000,
     "months": 6,
@@ -333,7 +333,7 @@
             "key": "recency",
             "max": 15,
             "points": 15,
-            "value": 7
+            "value": 8
           },
           {
             "key": "issues",
@@ -507,7 +507,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 35098,
-      "checkedAt": "2026-12-20T22:31:00.065Z"
+      "checkedAt": "2026-12-22T09:03:24.490Z"
     },
     {
       "name": "homebridge-unifi-protect",
@@ -698,7 +698,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 9955,
-      "checkedAt": "2026-12-20T18:32:46.364Z"
+      "checkedAt": "2026-12-22T09:03:25.147Z"
     },
     {
       "name": "homebridge-hue",
@@ -756,14 +756,14 @@
         "doorbell"
       ],
       "guessed": true,
-      "version": "2.11.1",
+      "version": "2.11.2",
       "license": "Apache-2.0",
       "repo": "https://github.com/zmanuel1234/homebridge-comelit-doorbell",
       "author": "Manuel Zamfir",
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 8348,
-      "checkedAt": "2026-12-20T22:30:58.997Z"
+      "checkedAt": "2026-12-22T09:03:23.767Z"
     },
     {
       "name": "homebridge-giv-iog-local",
@@ -844,7 +844,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 5572,
-      "checkedAt": "2026-12-20T22:30:58.666Z"
+      "checkedAt": "2026-12-22T09:03:23.547Z"
     },
     {
       "name": "homebridge-appletv-enhanced",
@@ -904,7 +904,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 5086,
-      "checkedAt": "2026-12-20T22:30:58.508Z"
+      "checkedAt": "2026-12-22T09:03:23.486Z"
     },
     {
       "name": "@homebridge-plugins/homebridge-ewelink",
@@ -1084,7 +1084,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 4174,
-      "checkedAt": "2026-12-20T18:32:46.665Z"
+      "checkedAt": "2026-12-22T09:03:25.513Z"
     },
     {
       "name": "homebridge-zp",
@@ -1126,7 +1126,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 3762,
-      "checkedAt": "2026-12-20T22:31:00.746Z"
+      "checkedAt": "2026-12-22T09:03:25.000Z"
     },
     {
       "name": "homebridge-levoit-humidifiers",
@@ -1166,7 +1166,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 3653,
-      "checkedAt": "2026-12-20T22:31:00.486Z"
+      "checkedAt": "2026-12-22T09:03:24.723Z"
     },
     {
       "name": "@homebridge-plugins/homebridge-eufy",
@@ -1277,7 +1277,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 3500,
-      "checkedAt": "2026-12-20T18:32:46.523Z"
+      "checkedAt": "2026-12-22T09:03:25.339Z"
     },
     {
       "name": "@homebridge-plugins/homebridge-air",
@@ -1322,7 +1322,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 3314,
-      "checkedAt": "2026-12-20T22:31:00.602Z"
+      "checkedAt": "2026-12-22T09:03:24.860Z"
     },
     {
       "name": "@0x5e/homebridge-tuya-platform",
@@ -1362,7 +1362,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 3180,
-      "checkedAt": "2026-12-20T18:32:46.391Z"
+      "checkedAt": "2026-12-22T09:03:25.271Z"
     },
     {
       "name": "@chazepps/homebridge-hejhome",
@@ -1489,7 +1489,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 2975,
-      "checkedAt": "2026-12-20T22:31:00.277Z"
+      "checkedAt": "2026-12-22T09:03:24.633Z"
     },
     {
       "name": "homebridge-panasonic-ac-platform",
@@ -1724,7 +1724,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 2609,
-      "checkedAt": "2026-12-20T22:30:58.871Z"
+      "checkedAt": "2026-12-22T09:03:23.692Z"
     },
     {
       "name": "@dylannlaw/homebridge-daikin-air-purifier",
@@ -1765,7 +1765,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 2499,
-      "checkedAt": "2026-12-20T18:32:46.469Z"
+      "checkedAt": "2026-12-22T09:03:25.269Z"
     },
     {
       "name": "homebridge-flume",
@@ -1871,7 +1871,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 2430,
-      "checkedAt": "2026-12-20T22:30:59.304Z"
+      "checkedAt": "2026-12-22T09:03:24.031Z"
     },
     {
       "name": "homebridge-octopus-energy-live",
@@ -2069,14 +2069,14 @@
         "other"
       ],
       "guessed": true,
-      "version": "3.0.5",
+      "version": "3.0.7",
       "license": "GPL-3.0",
       "repo": "https://github.com/patchworkboy/homebridge-eDomoticz",
       "author": "PatchworkBoy",
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 2219,
-      "checkedAt": "2026-12-20T22:31:00.832Z"
+      "checkedAt": "2026-12-22T09:03:25.032Z"
     },
     {
       "name": "homebridge-nb",
@@ -2177,7 +2177,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 2095,
-      "checkedAt": "2026-12-20T22:30:58.218Z"
+      "checkedAt": "2026-12-22T09:03:23.314Z"
     },
     {
       "name": "homebridge-deconz",
@@ -2197,7 +2197,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 2057,
-      "checkedAt": "2026-12-20T22:31:00.026Z"
+      "checkedAt": "2026-12-22T09:03:24.331Z"
     },
     {
       "name": "homebridge-tapo-alarm-buttons",
@@ -2407,7 +2407,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1925,
-      "checkedAt": "2026-12-20T18:32:46.807Z"
+      "checkedAt": "2026-12-22T09:03:25.739Z"
     },
     {
       "name": "homebridge-harmony",
@@ -2814,7 +2814,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1698,
-      "checkedAt": "2026-12-20T22:30:58.069Z"
+      "checkedAt": "2026-12-22T09:03:23.301Z"
     },
     {
       "name": "homebridge-loxone-control",
@@ -2854,7 +2854,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1683,
-      "checkedAt": "2026-12-20T22:30:59.673Z"
+      "checkedAt": "2026-12-22T09:03:24.197Z"
     },
     {
       "name": "homebridge-blueair-purifier",
@@ -2874,7 +2874,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1679,
-      "checkedAt": "2026-12-20T22:30:58.043Z"
+      "checkedAt": "2026-12-22T09:03:23.279Z"
     },
     {
       "name": "homebridge-beautyrest-local",
@@ -3058,7 +3058,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1527,
-      "checkedAt": "2026-12-20T18:32:46.669Z"
+      "checkedAt": "2026-12-22T09:03:25.493Z"
     },
     {
       "name": "homebridge-tplink-smarthome",
@@ -3219,7 +3219,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1409,
-      "checkedAt": "2026-12-20T22:30:58.665Z"
+      "checkedAt": "2026-12-22T09:03:23.570Z"
     },
     {
       "name": "homebridge-smartthings-oauth",
@@ -3280,7 +3280,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1389,
-      "checkedAt": "2026-12-20T18:32:46.704Z"
+      "checkedAt": "2026-12-22T09:03:25.579Z"
     },
     {
       "name": "homebridge-wiz-lan",
@@ -3483,7 +3483,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1315,
-      "checkedAt": "2026-12-20T18:32:46.727Z"
+      "checkedAt": "2026-12-22T09:03:25.571Z"
     },
     {
       "name": "homebridge-concert",
@@ -3503,7 +3503,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1308,
-      "checkedAt": "2026-12-20T22:30:59.118Z"
+      "checkedAt": "2026-12-22T09:03:23.824Z"
     },
     {
       "name": "homebridge-envisalink",
@@ -3743,7 +3743,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1168,
-      "checkedAt": "2026-12-20T22:30:59.613Z"
+      "checkedAt": "2026-12-22T09:03:24.179Z"
     },
     {
       "name": "homebridge-http-sensors-switches",
@@ -3787,7 +3787,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1155,
-      "checkedAt": "2026-12-20T18:32:46.842Z"
+      "checkedAt": "2026-12-22T09:03:25.811Z"
     },
     {
       "name": "homebridge-volvo-xc90",
@@ -3887,7 +3887,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1128,
-      "checkedAt": "2026-12-20T22:31:00.554Z"
+      "checkedAt": "2026-12-22T09:03:24.828Z"
     },
     {
       "name": "homebridge-kidde-smoke-detectors",
@@ -3947,7 +3947,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1114,
-      "checkedAt": "2026-12-20T18:32:46.305Z"
+      "checkedAt": "2026-12-22T09:03:25.046Z"
     },
     {
       "name": "homebridge-ecowitt-weather-sensors",
@@ -3967,7 +3967,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1111,
-      "checkedAt": "2026-12-20T22:31:00.800Z"
+      "checkedAt": "2026-12-22T09:03:25.008Z"
     },
     {
       "name": "homebridge-dreame-mf10",
@@ -3987,7 +3987,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1106,
-      "checkedAt": "2026-12-20T22:31:00.364Z"
+      "checkedAt": "2026-12-22T09:03:24.687Z"
     },
     {
       "name": "homebridge-solaxcloud-api",
@@ -4048,7 +4048,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1084,
-      "checkedAt": "2026-12-20T22:30:59.664Z"
+      "checkedAt": "2026-12-22T09:03:24.182Z"
     },
     {
       "name": "homebridge-watts-home",
@@ -4192,7 +4192,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1042,
-      "checkedAt": "2026-12-20T22:30:59.414Z"
+      "checkedAt": "2026-12-22T09:03:24.031Z"
     },
     {
       "name": "homebridge-carrier-infinity",
@@ -4212,7 +4212,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 1030,
-      "checkedAt": "2026-12-20T22:30:58.744Z"
+      "checkedAt": "2026-12-22T09:03:23.566Z"
     },
     {
       "name": "homebridge-nuheat2",
@@ -4333,7 +4333,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 987,
-      "checkedAt": "2026-12-20T22:31:00.253Z"
+      "checkedAt": "2026-12-22T09:03:24.583Z"
     },
     {
       "name": "homebridge-coviva-hager",
@@ -4353,7 +4353,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 981,
-      "checkedAt": "2026-12-20T22:30:59.230Z"
+      "checkedAt": "2026-12-22T09:03:23.890Z"
     },
     {
       "name": "homebridge-dynamicapi",
@@ -4374,7 +4374,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 980,
-      "checkedAt": "2026-12-20T22:31:00.471Z"
+      "checkedAt": "2026-12-22T09:03:24.940Z"
     },
     {
       "name": "homebridge-rinnai-touch-platform",
@@ -4394,7 +4394,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 971,
-      "checkedAt": "2026-12-20T18:32:46.418Z"
+      "checkedAt": "2026-12-22T09:03:25.237Z"
     },
     {
       "name": "homebridge-itwinkle-tree",
@@ -4474,7 +4474,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 955,
-      "checkedAt": "2026-12-20T22:30:58.337Z"
+      "checkedAt": "2026-12-22T09:03:23.365Z"
     },
     {
       "name": "homebridge-ajax-sia",
@@ -4620,7 +4620,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 924,
-      "checkedAt": "2026-12-20T22:30:58.836Z"
+      "checkedAt": "2026-12-22T09:03:23.695Z"
     },
     {
       "name": "homebridge-teltocharge",
@@ -4722,7 +4722,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 912,
-      "checkedAt": "2026-12-20T22:30:59.724Z"
+      "checkedAt": "2026-12-22T09:03:24.155Z"
     },
     {
       "name": "homebridge-delay-switch",
@@ -4742,7 +4742,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 898,
-      "checkedAt": "2026-12-20T22:30:59.956Z"
+      "checkedAt": "2026-12-22T09:03:24.356Z"
     },
     {
       "name": "@elshaer/homebridge-hdl-buspro-enhanced",
@@ -4845,7 +4845,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 865,
-      "checkedAt": "2026-12-20T18:32:46.581Z"
+      "checkedAt": "2026-12-22T09:03:25.479Z"
     },
     {
       "name": "homebridge-gree-ac",
@@ -4906,7 +4906,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 862,
-      "checkedAt": "2026-12-20T22:30:58.405Z"
+      "checkedAt": "2026-12-22T09:03:23.435Z"
     },
     {
       "name": "homebridge-mi-desk-lamp-miio",
@@ -4988,7 +4988,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 847,
-      "checkedAt": "2026-12-20T22:30:59.665Z"
+      "checkedAt": "2026-12-22T09:03:24.131Z"
     },
     {
       "name": "homebridge-inteo-somfy-blinds",
@@ -5029,7 +5029,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 844,
-      "checkedAt": "2026-12-20T18:32:46.845Z"
+      "checkedAt": "2026-12-22T09:03:25.738Z"
     },
     {
       "name": "homebridge-blink-for-home-new",
@@ -5049,7 +5049,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 837,
-      "checkedAt": "2026-12-20T22:30:57.961Z"
+      "checkedAt": "2026-12-22T09:03:23.243Z"
     },
     {
       "name": "homebridge-enviroindoor",
@@ -5110,7 +5110,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 809,
-      "checkedAt": "2026-12-20T22:31:00.607Z"
+      "checkedAt": "2026-12-22T09:03:24.795Z"
     },
     {
       "name": "homebridge-ledup",
@@ -5190,7 +5190,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 792,
-      "checkedAt": "2026-12-20T22:30:57.823Z"
+      "checkedAt": "2026-12-22T09:03:23.140Z"
     },
     {
       "name": "homebridge-platform-maxcube",
@@ -5270,7 +5270,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 773,
-      "checkedAt": "2026-12-20T22:30:58.318Z"
+      "checkedAt": "2026-12-22T09:03:23.416Z"
     },
     {
       "name": "homebridge-myplace",
@@ -5395,7 +5395,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 754,
-      "checkedAt": "2026-12-20T22:31:00.480Z"
+      "checkedAt": "2026-12-22T09:03:24.710Z"
     },
     {
       "name": "homebridge-evohome",
@@ -5435,7 +5435,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 751,
-      "checkedAt": "2026-12-20T22:30:57.813Z"
+      "checkedAt": "2026-12-22T09:03:23.148Z"
     },
     {
       "name": "homebridge-dahua-alerts",
@@ -5457,7 +5457,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 750,
-      "checkedAt": "2026-12-20T22:30:59.498Z"
+      "checkedAt": "2026-12-22T09:03:24.107Z"
     },
     {
       "name": "homebridge-shelly",
@@ -5477,7 +5477,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 750,
-      "checkedAt": "2026-12-20T18:32:46.787Z"
+      "checkedAt": "2026-12-22T09:03:25.665Z"
     },
     {
       "name": "homebridge-tempo",
@@ -5537,7 +5537,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 745,
-      "checkedAt": "2026-12-20T18:32:46.556Z"
+      "checkedAt": "2026-12-22T09:03:25.417Z"
     },
     {
       "name": "homebridge-ysa2",
@@ -5641,7 +5641,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 709,
-      "checkedAt": "2026-12-20T22:31:00.203Z"
+      "checkedAt": "2026-12-22T09:03:24.589Z"
     },
     {
       "name": "homebridge-fordpass",
@@ -5761,7 +5761,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 683,
-      "checkedAt": "2026-12-20T22:30:57.712Z"
+      "checkedAt": "2026-12-22T09:03:23.064Z"
     },
     {
       "name": "homebridge-tuya-ir-hub",
@@ -5842,7 +5842,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 662,
-      "checkedAt": "2026-12-20T22:30:59.915Z"
+      "checkedAt": "2026-12-22T09:03:24.646Z"
     },
     {
       "name": "homebridge-dreambox",
@@ -5862,7 +5862,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 659,
-      "checkedAt": "2026-12-20T22:31:00.332Z"
+      "checkedAt": "2026-12-22T09:03:24.683Z"
     },
     {
       "name": "homebridge-moonraker",
@@ -5923,7 +5923,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 652,
-      "checkedAt": "2026-12-20T22:30:59.488Z"
+      "checkedAt": "2026-12-22T09:03:24.059Z"
     },
     {
       "name": "homebridge-mqtt-tasmota",
@@ -5966,7 +5966,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 646,
-      "checkedAt": "2026-12-20T22:30:59.068Z"
+      "checkedAt": "2026-12-22T09:03:23.791Z"
     },
     {
       "name": "homebridge-levoit-air-purifier",
@@ -6067,7 +6067,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 630,
-      "checkedAt": "2026-12-20T18:32:46.638Z"
+      "checkedAt": "2026-12-22T09:03:25.528Z"
     },
     {
       "name": "homebridge-universal-tasmota-irhvac",
@@ -6167,7 +6167,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 621,
-      "checkedAt": "2026-12-20T22:31:00.600Z"
+      "checkedAt": "2026-12-22T09:03:24.835Z"
     },
     {
       "name": "homebridge-daikin-tempsensor-nocloud",
@@ -6188,7 +6188,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 619,
-      "checkedAt": "2026-12-20T22:30:59.784Z"
+      "checkedAt": "2026-12-22T09:03:24.280Z"
     },
     {
       "name": "homebridge-airport-express-connected",
@@ -6248,7 +6248,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 615,
-      "checkedAt": "2026-12-20T18:32:46.419Z"
+      "checkedAt": "2026-12-22T09:03:25.248Z"
     },
     {
       "name": "homebridge-remootio",
@@ -6268,7 +6268,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 613,
-      "checkedAt": "2026-12-20T18:32:46.320Z"
+      "checkedAt": "2026-12-22T09:03:25.157Z"
     },
     {
       "name": "homebridge-verisure",
@@ -6330,7 +6330,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 605,
-      "checkedAt": "2026-12-20T22:30:58.617Z"
+      "checkedAt": "2026-12-22T09:03:23.561Z"
     },
     {
       "name": "homebridge-philips-android-tv",
@@ -6535,7 +6535,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 566,
-      "checkedAt": "2026-12-20T22:31:00.043Z"
+      "checkedAt": "2026-12-22T09:03:24.425Z"
     },
     {
       "name": "homebridge-eliot-smart-control",
@@ -6755,7 +6755,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 539,
-      "checkedAt": "2026-12-20T22:30:58.097Z"
+      "checkedAt": "2026-12-22T09:03:23.217Z"
     },
     {
       "name": "homebridge-gogogate2",
@@ -6895,7 +6895,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 533,
-      "checkedAt": "2026-12-20T22:30:58.569Z"
+      "checkedAt": "2026-12-22T09:03:23.532Z"
     },
     {
       "name": "homebridge-wattbox-ip",
@@ -7283,7 +7283,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 492,
-      "checkedAt": "2026-12-20T22:30:58.149Z"
+      "checkedAt": "2026-12-22T09:03:23.337Z"
     },
     {
       "name": "homebridge-dahua-gate-release",
@@ -7304,7 +7304,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 492,
-      "checkedAt": "2026-12-20T22:30:59.560Z"
+      "checkedAt": "2026-12-22T09:03:24.113Z"
     },
     {
       "name": "homebridge-unifi-protect-webhook",
@@ -7366,7 +7366,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 485,
-      "checkedAt": "2026-12-20T18:32:46.806Z"
+      "checkedAt": "2026-12-22T09:03:25.729Z"
     },
     {
       "name": "homebridge-elkm1",
@@ -7553,7 +7553,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 471,
-      "checkedAt": "2026-12-20T22:30:59.042Z"
+      "checkedAt": "2026-12-22T09:03:23.761Z"
     },
     {
       "name": "homebridge-sleepys-elite",
@@ -7656,7 +7656,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 464,
-      "checkedAt": "2026-12-20T22:30:59.105Z"
+      "checkedAt": "2026-12-22T09:03:23.795Z"
     },
     {
       "name": "homebridge-hyundai-ht",
@@ -7740,7 +7740,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 459,
-      "checkedAt": "2026-12-20T22:30:58.200Z"
+      "checkedAt": "2026-12-22T09:03:23.380Z"
     },
     {
       "name": "homebridge-meaco",
@@ -7820,7 +7820,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 447,
-      "checkedAt": "2026-12-20T22:30:58.454Z"
+      "checkedAt": "2026-12-22T09:03:23.455Z"
     },
     {
       "name": "homebridge-warmup4ie-v2",
@@ -7923,7 +7923,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 417,
-      "checkedAt": "2026-12-20T22:30:59.289Z"
+      "checkedAt": "2026-12-22T09:03:23.955Z"
     },
     {
       "name": "homebridge-eltako-minisafe2",
@@ -8045,7 +8045,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 400,
-      "checkedAt": "2026-12-20T18:32:46.855Z"
+      "checkedAt": "2026-12-22T09:03:25.813Z"
     },
     {
       "name": "homebridge-stagg-ekg-pro",
@@ -8145,7 +8145,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 386,
-      "checkedAt": "2026-12-20T18:32:46.375Z"
+      "checkedAt": "2026-12-22T09:03:25.173Z"
     },
     {
       "name": "homebridge-433-arduino",
@@ -8185,7 +8185,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 383,
-      "checkedAt": "2026-12-20T22:30:58.785Z"
+      "checkedAt": "2026-12-22T09:03:23.633Z"
     },
     {
       "name": "homebridge-porsche-taycan",
@@ -8265,7 +8265,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 374,
-      "checkedAt": "2026-12-20T18:32:46.469Z"
+      "checkedAt": "2026-12-22T09:03:25.307Z"
     },
     {
       "name": "homebridge-prayer-times",
@@ -8627,7 +8627,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 334,
-      "checkedAt": "2026-12-20T22:30:59.210Z"
+      "checkedAt": "2026-12-22T09:03:23.863Z"
     },
     {
       "name": "homebridge-kasa-hub",
@@ -8854,7 +8854,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 321,
-      "checkedAt": "2026-12-20T22:31:00.329Z"
+      "checkedAt": "2026-12-22T09:03:24.599Z"
     },
     {
       "name": "homebridge-videodoorbell",
@@ -9034,7 +9034,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 294,
-      "checkedAt": "2026-12-20T22:30:58.557Z"
+      "checkedAt": "2026-12-22T09:03:23.551Z"
     },
     {
       "name": "homebridge-homekit-control",
@@ -9114,7 +9114,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 293,
-      "checkedAt": "2026-12-20T22:30:58.962Z"
+      "checkedAt": "2026-12-22T09:03:23.715Z"
     },
     {
       "name": "homebridge-digitalstrom-plugin",
@@ -9134,7 +9134,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 293,
-      "checkedAt": "2026-12-20T22:31:00.197Z"
+      "checkedAt": "2026-12-22T09:03:24.567Z"
     },
     {
       "name": "homebridge-level-sense",
@@ -9195,7 +9195,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 290,
-      "checkedAt": "2026-12-20T22:30:58.921Z"
+      "checkedAt": "2026-12-22T09:03:23.707Z"
     },
     {
       "name": "homebridge-mihomegateway",
@@ -9255,7 +9255,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 286,
-      "checkedAt": "2026-12-20T22:30:57.926Z"
+      "checkedAt": "2026-12-22T09:03:23.211Z"
     },
     {
       "name": "homebridge-intratone",
@@ -9358,7 +9358,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 284,
-      "checkedAt": "2026-12-20T22:31:00.490Z"
+      "checkedAt": "2026-12-22T09:03:24.763Z"
     },
     {
       "name": "homebridge-ftp-motion",
@@ -9419,7 +9419,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 282,
-      "checkedAt": "2026-12-20T18:32:46.273Z"
+      "checkedAt": "2026-12-22T09:03:25.093Z"
     },
     {
       "name": "homebridge-away-mode",
@@ -9520,7 +9520,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 279,
-      "checkedAt": "2026-12-20T18:32:46.370Z"
+      "checkedAt": "2026-12-22T09:03:25.180Z"
     },
     {
       "name": "homebridge-http-garage-doors",
@@ -9720,7 +9720,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 269,
-      "checkedAt": "2026-12-20T22:30:59.359Z"
+      "checkedAt": "2026-12-22T09:03:23.967Z"
     },
     {
       "name": "homebridge-petkit-pet-feeder",
@@ -9900,7 +9900,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 263,
-      "checkedAt": "2026-12-20T18:32:46.516Z"
+      "checkedAt": "2026-12-22T09:03:25.383Z"
     },
     {
       "name": "homebridge-spotify-speaker",
@@ -9980,7 +9980,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 260,
-      "checkedAt": "2026-12-20T22:30:57.956Z"
+      "checkedAt": "2026-12-22T09:03:23.223Z"
     },
     {
       "name": "homebridge-rpi-rf-switch",
@@ -10000,7 +10000,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 260,
-      "checkedAt": "2026-12-20T18:32:46.490Z"
+      "checkedAt": "2026-12-22T09:03:25.350Z"
     },
     {
       "name": "@dppeak/homebridge-sleepiq",
@@ -10041,7 +10041,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 259,
-      "checkedAt": "2026-12-20T22:31:00.679Z"
+      "checkedAt": "2026-12-22T09:03:24.951Z"
     },
     {
       "name": "homebridge-kiwigrid",
@@ -10101,7 +10101,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 253,
-      "checkedAt": "2026-12-20T22:30:59.444Z"
+      "checkedAt": "2026-12-22T09:03:24.036Z"
     },
     {
       "name": "homebridge-cron-scheduler",
@@ -10121,7 +10121,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 251,
-      "checkedAt": "2026-12-20T22:30:59.324Z"
+      "checkedAt": "2026-12-22T09:03:23.955Z"
     },
     {
       "name": "homebridge-cgd-garage-door",
@@ -10142,7 +10142,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 249,
-      "checkedAt": "2026-12-20T22:30:58.989Z"
+      "checkedAt": "2026-12-22T09:03:23.635Z"
     },
     {
       "name": "homebridge-gpio-doorbell",
@@ -10264,7 +10264,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 245,
-      "checkedAt": "2026-12-20T22:30:58.435Z"
+      "checkedAt": "2026-12-22T09:03:23.458Z"
     },
     {
       "name": "homebridge-connectlife-aircon",
@@ -10284,7 +10284,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 245,
-      "checkedAt": "2026-12-20T22:30:59.176Z"
+      "checkedAt": "2026-12-22T09:03:23.882Z"
     },
     {
       "name": "homebridge-rointe-unofficial",
@@ -10304,7 +10304,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 245,
-      "checkedAt": "2026-12-20T18:32:46.448Z"
+      "checkedAt": "2026-12-22T09:03:25.310Z"
     },
     {
       "name": "homebridge-juicebox",
@@ -10384,7 +10384,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 240,
-      "checkedAt": "2026-12-20T18:32:46.310Z"
+      "checkedAt": "2026-12-22T09:03:25.135Z"
     },
     {
       "name": "homebridge-unifi-poe-control",
@@ -10445,7 +10445,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 236,
-      "checkedAt": "2026-12-20T22:30:58.532Z"
+      "checkedAt": "2026-12-22T09:03:23.493Z"
     },
     {
       "name": "homebridge-device-alive",
@@ -10465,7 +10465,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 236,
-      "checkedAt": "2026-12-20T22:31:00.131Z"
+      "checkedAt": "2026-12-22T09:03:24.497Z"
     },
     {
       "name": "homebridge-tadiran-ac",
@@ -10966,7 +10966,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 205,
-      "checkedAt": "2026-12-20T22:31:00.062Z"
+      "checkedAt": "2026-12-22T09:03:24.422Z"
     },
     {
       "name": "homebridge-hsd",
@@ -11047,7 +11047,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 202,
-      "checkedAt": "2026-12-20T22:31:00.868Z"
+      "checkedAt": "2026-12-22T09:03:25.068Z"
     },
     {
       "name": "homebridge-pico",
@@ -11268,7 +11268,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 196,
-      "checkedAt": "2026-12-20T18:32:46.572Z"
+      "checkedAt": "2026-12-22T09:03:25.436Z"
     },
     {
       "name": "homebridge-sense-energy-monitor",
@@ -11288,7 +11288,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 196,
-      "checkedAt": "2026-12-20T18:32:46.700Z"
+      "checkedAt": "2026-12-22T09:03:25.595Z"
     },
     {
       "name": "homebridge-swidget-fans",
@@ -11409,7 +11409,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 186,
-      "checkedAt": "2026-12-20T22:30:59.775Z"
+      "checkedAt": "2026-12-22T09:03:24.260Z"
     },
     {
       "name": "homebridge-esphome-haier-ac",
@@ -11469,7 +11469,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 185,
-      "checkedAt": "2026-12-20T22:30:57.714Z"
+      "checkedAt": "2026-12-22T09:03:23.067Z"
     },
     {
       "name": "homebridge-mi-hygrothermograph-hb2",
@@ -11552,7 +11552,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 183,
-      "checkedAt": "2026-12-20T22:30:59.805Z"
+      "checkedAt": "2026-12-22T09:03:24.266Z"
     },
     {
       "name": "homebridge-homiris",
@@ -11612,7 +11612,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 181,
-      "checkedAt": "2026-12-20T22:30:58.282Z"
+      "checkedAt": "2026-12-22T09:03:23.382Z"
     },
     {
       "name": "homebridge-read-your-meter-pro",
@@ -11634,7 +11634,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 181,
-      "checkedAt": "2026-12-20T18:32:46.307Z"
+      "checkedAt": "2026-12-22T09:03:25.120Z"
     },
     {
       "name": "homebridge-connectlife-ac",
@@ -11654,7 +11654,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 179,
-      "checkedAt": "2026-12-20T22:30:59.161Z"
+      "checkedAt": "2026-12-22T09:03:23.833Z"
     },
     {
       "name": "homebridge-3em-energy-meter",
@@ -11715,7 +11715,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 177,
-      "checkedAt": "2026-12-20T18:32:46.863Z"
+      "checkedAt": "2026-12-22T09:03:25.809Z"
     },
     {
       "name": "homebridge-tibber-price",
@@ -11816,7 +11816,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 172,
-      "checkedAt": "2026-12-20T22:30:59.919Z"
+      "checkedAt": "2026-12-22T09:03:24.362Z"
     },
     {
       "name": "homebridge-lighthouse",
@@ -12325,7 +12325,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 157,
-      "checkedAt": "2026-12-20T18:32:46.776Z"
+      "checkedAt": "2026-12-22T09:03:25.775Z"
     },
     {
       "name": "homebridge-scentair",
@@ -12345,7 +12345,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 154,
-      "checkedAt": "2026-12-20T18:32:46.609Z"
+      "checkedAt": "2026-12-22T09:03:25.492Z"
     },
     {
       "name": "@danielgindi/homebridge-bcp-charger",
@@ -12527,7 +12527,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 148,
-      "checkedAt": "2026-12-20T22:30:57.842Z"
+      "checkedAt": "2026-12-22T09:03:23.150Z"
     },
     {
       "name": "homebridge-iaqualink",
@@ -12587,7 +12587,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 146,
-      "checkedAt": "2026-12-20T22:31:00.429Z"
+      "checkedAt": "2026-12-22T09:03:24.705Z"
     },
     {
       "name": "homebridge-qbittorrent-plugin",
@@ -12648,7 +12648,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 145,
-      "checkedAt": "2026-12-20T18:32:46.748Z"
+      "checkedAt": "2026-12-22T09:03:25.650Z"
     },
     {
       "name": "homebridge-tesy-heater-mqtt",
@@ -12709,7 +12709,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 143,
-      "checkedAt": "2026-12-20T18:32:46.441Z"
+      "checkedAt": "2026-12-22T09:03:25.244Z"
     },
     {
       "name": "homebridge-gpio-rgb-ledstrip",
@@ -12789,7 +12789,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 142,
-      "checkedAt": "2026-12-20T18:32:46.505Z"
+      "checkedAt": "2026-12-22T09:03:25.348Z"
     },
     {
       "name": "homebridge-otodo-vav",
@@ -12869,7 +12869,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 136,
-      "checkedAt": "2026-12-20T22:31:00.721Z"
+      "checkedAt": "2026-12-22T09:03:24.946Z"
     },
     {
       "name": "homebridge-letpot",
@@ -13012,7 +13012,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 131,
-      "checkedAt": "2026-12-20T22:30:58.418Z"
+      "checkedAt": "2026-12-22T09:03:23.349Z"
     },
     {
       "name": "homebridge-powershades",
@@ -13132,7 +13132,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 128,
-      "checkedAt": "2026-12-20T18:32:46.543Z"
+      "checkedAt": "2026-12-22T09:03:25.412Z"
     },
     {
       "name": "homebridge-switchbot-sensor-ble",
@@ -13313,7 +13313,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 121,
-      "checkedAt": "2026-12-20T22:30:59.270Z"
+      "checkedAt": "2026-12-22T09:03:23.903Z"
     },
     {
       "name": "homebridge-omnik",
@@ -13780,7 +13780,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 108,
-      "checkedAt": "2026-12-20T18:32:46.654Z"
+      "checkedAt": "2026-12-22T09:03:25.555Z"
     },
     {
       "name": "homebridge-electrolux-live",
@@ -13902,7 +13902,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 102,
-      "checkedAt": "2026-12-20T22:31:00.724Z"
+      "checkedAt": "2026-12-22T09:03:24.926Z"
     },
     {
       "name": "homebridge-legrand-radiant",
@@ -13964,7 +13964,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 101,
-      "checkedAt": "2026-12-20T22:30:59.544Z"
+      "checkedAt": "2026-12-22T09:03:24.135Z"
     },
     {
       "name": "homebridge-deye",
@@ -13984,7 +13984,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 100,
-      "checkedAt": "2026-12-20T22:31:00.162Z"
+      "checkedAt": "2026-12-22T09:03:24.513Z"
     },
     {
       "name": "homebridge-eg4",
@@ -14004,7 +14004,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 97,
-      "checkedAt": "2026-12-20T22:31:00.855Z"
+      "checkedAt": "2026-12-22T09:03:25.019Z"
     },
     {
       "name": "homebridge-ssh-platform",
@@ -14106,7 +14106,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 90,
-      "checkedAt": "2026-12-20T22:30:57.819Z"
+      "checkedAt": "2026-12-22T09:03:23.146Z"
     },
     {
       "name": "homebridge-insnrg-pool",
@@ -14187,7 +14187,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 87,
-      "checkedAt": "2026-12-20T18:32:46.612Z"
+      "checkedAt": "2026-12-22T09:03:25.503Z"
     },
     {
       "name": "homebridge-openclaw",
@@ -14351,7 +14351,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 80,
-      "checkedAt": "2026-12-20T22:30:59.844Z"
+      "checkedAt": "2026-12-22T09:03:24.286Z"
     },
     {
       "name": "homebridge-sensorpush",
@@ -14371,7 +14371,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 79,
-      "checkedAt": "2026-12-20T18:32:46.753Z"
+      "checkedAt": "2026-12-22T09:03:25.656Z"
     },
     {
       "name": "homebridge-pico-w-bridge",
@@ -14493,7 +14493,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 70,
-      "checkedAt": "2026-12-20T22:30:59.384Z"
+      "checkedAt": "2026-12-22T09:03:23.983Z"
     },
     {
       "name": "homebridge-http-leak-sensor",
@@ -14653,7 +14653,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 53,
-      "checkedAt": "2026-12-20T18:32:46.363Z"
+      "checkedAt": "2026-12-22T09:03:25.197Z"
     },
     {
       "name": "homebridge-smartika",
@@ -14717,7 +14717,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 48,
-      "checkedAt": "2026-12-20T22:30:58.726Z"
+      "checkedAt": "2026-12-22T09:03:23.627Z"
     },
     {
       "name": "homebridge-bocco-notification",
@@ -14737,7 +14737,7 @@
       "unmaintained": false,
       "movedFrom": [],
       "downloads": 47,
-      "checkedAt": "2026-12-20T22:30:58.083Z"
+      "checkedAt": "2026-12-22T09:03:23.300Z"
     },
     {
       "name": "homebridge-atomberg-fan",
@@ -16025,5 +16025,5 @@
       "checkedAt": "2026-12-21T09:11:55.236Z"
     }
   ],
-  "libraryAt": "2026-12-22T01:32:29.733Z"
+  "libraryAt": "2026-12-22T09:03:28.199Z"
 }

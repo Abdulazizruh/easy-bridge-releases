@@ -8,15 +8,15 @@
 - النسخة: `1.5.5`
 - الدرجة: **من Easy Bridge · موثّقة في Easy Bridge**
 
-### معادلة الجودة: 66 / 100 (المحترفة من 75)
+### معادلة الجودة: 74 / 100 (المحترفة من 75)
 
 | المعيار | القيمة | النقاط |
 |---|---|---|
-| التنزيلات الشهرية | 8,794 | 24.3 / 25 |
+| التنزيلات الشهرية | 9,190 | 24.5 / 25 |
 | النجوم على GitHub | 2 | 1.5 / 15 |
 | التفرعات | 0 | 0 / 5 |
 | حداثة آخر إصدار | اليوم | 15 / 15 |
-| صحة البلاغات | 0% مغلقة (0/2) | 0 / 15 |
+| صحة البلاغات | 50% مغلقة (1/2) | 7.5 / 15 |
 | اختبارات وبناء آلي | اختبارات · بناء ناجح | 10 / 10 |
 | التحكم بكل الخصائص | مدعوم | 10 / 10 |
 | الوصفان والأيقونة | عربي · إنجليزي · أيقونة | 5 / 5 |
@@ -32,15 +32,15 @@
 - Version: `1.5.5`
 - Level: **By Easy Bridge · Verified in Easy Bridge**
 
-### Quality score: 66 / 100 (professional from 75)
+### Quality score: 74 / 100 (professional from 75)
 
 | Criterion | Value | Points |
 |---|---|---|
-| Monthly downloads | 8,794 | 24.3 / 25 |
+| Monthly downloads | 9,190 | 24.5 / 25 |
 | GitHub stars | 2 | 1.5 / 15 |
 | Forks | 0 | 0 / 5 |
 | Latest release | today | 15 / 15 |
-| Issue health | 0% closed (0/2) | 0 / 15 |
+| Issue health | 50% closed (1/2) | 7.5 / 15 |
 | Tests and automatic build | tests · build passing | 10 / 10 |
 | Full control (hostControl.js) | supported | 10 / 10 |
 | Descriptions and icon | Arabic · English · icon | 5 / 5 |

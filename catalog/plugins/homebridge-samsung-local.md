@@ -6,17 +6,17 @@
 ## العربية
 
 - النسخة: `2.0.31`
-- الدرجة: **من Easy Bridge · موثّقة في Easy Bridge**
+- الدرجة: **من Easy Bridge · ★ محترفة** · الأفضل في فئته: تلفزيونات · الأفضل في فئته: غسالات
 
-### معادلة الجودة: 71 / 100 (المحترفة من 75)
+### معادلة الجودة: 75 / 100 (المحترفة من 75)
 
 | المعيار | القيمة | النقاط |
 |---|---|---|
-| التنزيلات الشهرية | 39,519 | 25 / 25 |
-| النجوم على GitHub | 6 | 2.6 / 15 |
+| التنزيلات الشهرية | 35,041 | 25 / 25 |
+| النجوم على GitHub | 7 | 2.8 / 15 |
 | التفرعات | 0 | 0 / 5 |
 | حداثة آخر إصدار | اليوم | 15 / 15 |
-| صحة البلاغات | 20% مغلقة (2/10) | 3 / 15 |
+| صحة البلاغات | 50% مغلقة (5/10) | 7.5 / 15 |
 | اختبارات وبناء آلي | اختبارات · بناء ناجح | 10 / 10 |
 | التحكم بكل الخصائص | مدعوم | 10 / 10 |
 | الوصفان والأيقونة | عربي · إنجليزي · أيقونة | 5 / 5 |
@@ -30,17 +30,17 @@
 ## English
 
 - Version: `2.0.31`
-- Level: **By Easy Bridge · Verified in Easy Bridge**
+- Level: **By Easy Bridge · ★ Professional** · Best in its category: TVs · Best in its category: Washers
 
-### Quality score: 71 / 100 (professional from 75)
+### Quality score: 75 / 100 (professional from 75)
 
 | Criterion | Value | Points |
 |---|---|---|
-| Monthly downloads | 39,519 | 25 / 25 |
-| GitHub stars | 6 | 2.6 / 15 |
+| Monthly downloads | 35,041 | 25 / 25 |
+| GitHub stars | 7 | 2.8 / 15 |
 | Forks | 0 | 0 / 5 |
 | Latest release | today | 15 / 15 |
-| Issue health | 20% closed (2/10) | 3 / 15 |
+| Issue health | 50% closed (5/10) | 7.5 / 15 |
 | Tests and automatic build | tests · build passing | 10 / 10 |
 | Full control (hostControl.js) | supported | 10 / 10 |
 | Descriptions and icon | Arabic · English · icon | 5 / 5 |

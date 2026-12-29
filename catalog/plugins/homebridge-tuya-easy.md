@@ -5,14 +5,14 @@
 
 ## العربية
 
-- النسخة: `1.5.8`
+- النسخة: `1.5.12`
 - الدرجة: **من Easy Bridge · موثّقة في Easy Bridge**
 
 ### معادلة الجودة: 72 / 100 (المحترفة من 75)
 
 | المعيار | القيمة | النقاط |
 |---|---|---|
-| التنزيلات الشهرية | 9,893 | 24.9 / 25 |
+| التنزيلات الشهرية | 9,967 | 25 / 25 |
 | النجوم على GitHub | 3 | 1.8 / 15 |
 | التفرعات | 0 | 0 / 5 |
 | حداثة آخر إصدار | اليوم | 15 / 15 |
@@ -29,14 +29,14 @@
 
 ## English
 
-- Version: `1.5.8`
+- Version: `1.5.12`
 - Level: **By Easy Bridge · Verified in Easy Bridge**
 
 ### Quality score: 72 / 100 (professional from 75)
 
 | Criterion | Value | Points |
 |---|---|---|
-| Monthly downloads | 9,893 | 24.9 / 25 |
+| Monthly downloads | 9,967 | 25 / 25 |
 | GitHub stars | 3 | 1.8 / 15 |
 | Forks | 0 | 0 / 5 |
 | Latest release | today | 15 / 15 |

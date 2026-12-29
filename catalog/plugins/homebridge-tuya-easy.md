@@ -5,7 +5,7 @@
 
 ## العربية
 
-- النسخة: `1.5.12`
+- النسخة: `1.5.14`
 - الدرجة: **من Easy Bridge · موثّقة في Easy Bridge**
 
 ### معادلة الجودة: 72 / 100 (المحترفة من 75)
@@ -29,7 +29,7 @@
 
 ## English
 
-- Version: `1.5.12`
+- Version: `1.5.14`
 - Level: **By Easy Bridge · Verified in Easy Bridge**
 
 ### Quality score: 72 / 100 (professional from 75)

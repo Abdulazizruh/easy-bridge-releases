@@ -15,7 +15,7 @@
 | التنزيلات الشهرية | 13,893 | 25 / 25 |
 | النجوم على GitHub | 7 | 2.8 / 15 |
 | التفرعات | 0 | 0 / 5 |
-| حداثة آخر إصدار | قبل 7 أيام | 15 / 15 |
+| حداثة آخر إصدار | قبل 8 أيام | 15 / 15 |
 | صحة البلاغات | 64% مغلقة (7/11) | 9.5 / 15 |
 | اختبارات وبناء آلي | اختبارات · بناء ناجح | 10 / 10 |
 | التحكم بكل الخصائص | مدعوم | 10 / 10 |
@@ -39,7 +39,7 @@
 | Monthly downloads | 13,893 | 25 / 25 |
 | GitHub stars | 7 | 2.8 / 15 |
 | Forks | 0 | 0 / 5 |
-| Latest release | 7 days ago | 15 / 15 |
+| Latest release | 8 days ago | 15 / 15 |
 | Issue health | 64% closed (7/11) | 9.5 / 15 |
 | Tests and automatic build | tests · build passing | 10 / 10 |
 | Full control (hostControl.js) | supported | 10 / 10 |

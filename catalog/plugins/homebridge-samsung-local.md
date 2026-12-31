@@ -5,7 +5,7 @@
 
 ## العربية
 
-- النسخة: `2.0.33`
+- النسخة: `2.0.34`
 - الدرجة: **من Easy Bridge · ★ محترفة** · الأفضل في فئته: تلفزيونات · الأفضل في فئته: غسالات
 
 ### معادلة الجودة: 77 / 100 (المحترفة من 75)
@@ -29,7 +29,7 @@
 
 ## English
 
-- Version: `2.0.33`
+- Version: `2.0.34`
 - Level: **By Easy Bridge · ★ Professional** · Best in its category: TVs · Best in its category: Washers
 
 ### Quality score: 77 / 100 (professional from 75)

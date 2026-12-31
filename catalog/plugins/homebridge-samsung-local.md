@@ -5,14 +5,14 @@
 
 ## العربية
 
-- النسخة: `2.0.32`
+- النسخة: `2.0.33`
 - الدرجة: **من Easy Bridge · ★ محترفة** · الأفضل في فئته: تلفزيونات · الأفضل في فئته: غسالات
 
 ### معادلة الجودة: 77 / 100 (المحترفة من 75)
 
 | المعيار | القيمة | النقاط |
 |---|---|---|
-| التنزيلات الشهرية | 13,893 | 25 / 25 |
+| التنزيلات الشهرية | 12,609 | 25 / 25 |
 | النجوم على GitHub | 7 | 2.8 / 15 |
 | التفرعات | 0 | 0 / 5 |
 | حداثة آخر إصدار | اليوم | 15 / 15 |
@@ -29,14 +29,14 @@
 
 ## English
 
-- Version: `2.0.32`
+- Version: `2.0.33`
 - Level: **By Easy Bridge · ★ Professional** · Best in its category: TVs · Best in its category: Washers
 
 ### Quality score: 77 / 100 (professional from 75)
 
 | Criterion | Value | Points |
 |---|---|---|
-| Monthly downloads | 13,893 | 25 / 25 |
+| Monthly downloads | 12,609 | 25 / 25 |
 | GitHub stars | 7 | 2.8 / 15 |
 | Forks | 0 | 0 / 5 |
 | Latest release | today | 15 / 15 |

@@ -6,17 +6,17 @@
 ## العربية
 
 - النسخة: `1.5.14`
-- الدرجة: **من Easy Bridge · موثّقة في Easy Bridge**
+- الدرجة: **من Easy Bridge · ★ محترفة** · الأفضل في فئته: مقابس · الأفضل في فئته: مفاتيح · الأفضل في فئته: إضاءة
 
-### معادلة الجودة: 72 / 100 (المحترفة من 75)
+### معادلة الجودة: 77 / 100 (المحترفة من 75)
 
 | المعيار | القيمة | النقاط |
 |---|---|---|
-| التنزيلات الشهرية | 11,330 | 25 / 25 |
+| التنزيلات الشهرية | 11,421 | 25 / 25 |
 | النجوم على GitHub | 3 | 1.8 / 15 |
 | التفرعات | 0 | 0 / 5 |
 | حداثة آخر إصدار | قبل يوم | 15 / 15 |
-| صحة البلاغات | 33% مغلقة (1/3) | 5 / 15 |
+| صحة البلاغات | 67% مغلقة (2/3) | 10 / 15 |
 | اختبارات وبناء آلي | اختبارات · بناء ناجح | 10 / 10 |
 | التحكم بكل الخصائص | مدعوم | 10 / 10 |
 | الوصفان والأيقونة | عربي · إنجليزي · أيقونة | 5 / 5 |
@@ -30,17 +30,17 @@
 ## English
 
 - Version: `1.5.14`
-- Level: **By Easy Bridge · Verified in Easy Bridge**
+- Level: **By Easy Bridge · ★ Professional** · Best in its category: Plugs · Best in its category: Switches · Best in its category: Lights
 
-### Quality score: 72 / 100 (professional from 75)
+### Quality score: 77 / 100 (professional from 75)
 
 | Criterion | Value | Points |
 |---|---|---|
-| Monthly downloads | 11,330 | 25 / 25 |
+| Monthly downloads | 11,421 | 25 / 25 |
 | GitHub stars | 3 | 1.8 / 15 |
 | Forks | 0 | 0 / 5 |
 | Latest release | 1 day ago | 15 / 15 |
-| Issue health | 33% closed (1/3) | 5 / 15 |
+| Issue health | 67% closed (2/3) | 10 / 15 |
 | Tests and automatic build | tests · build passing | 10 / 10 |
 | Full control (hostControl.js) | supported | 10 / 10 |
 | Descriptions and icon | Arabic · English · icon | 5 / 5 |

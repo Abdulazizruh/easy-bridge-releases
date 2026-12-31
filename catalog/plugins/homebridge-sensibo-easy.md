@@ -8,12 +8,12 @@
 - النسخة: `1.3.2`
 - الدرجة: **من Easy Bridge · ★ محترفة** · الأفضل في فئته: مكيفات · الأفضل في فئته: منقيات هواء · الأفضل في فئته: جودة الهواء
 
-### معادلة الجودة: 80 / 100 (المحترفة من 75)
+### معادلة الجودة: 81 / 100 (المحترفة من 75)
 
 | المعيار | القيمة | النقاط |
 |---|---|---|
-| التنزيلات الشهرية | 11,406 | 25 / 25 |
-| النجوم على GitHub | 0 | 0 / 15 |
+| التنزيلات الشهرية | 11,626 | 25 / 25 |
+| النجوم على GitHub | 1 | 1.1 / 15 |
 | التفرعات | 0 | 0 / 5 |
 | حداثة آخر إصدار | اليوم | 15 / 15 |
 | صحة البلاغات | لم تُفتح بلاغات | 15 / 15 |
@@ -32,12 +32,12 @@
 - Version: `1.3.2`
 - Level: **By Easy Bridge · ★ Professional** · Best in its category: Air conditioners · Best in its category: Purifiers · Best in its category: Air quality
 
-### Quality score: 80 / 100 (professional from 75)
+### Quality score: 81 / 100 (professional from 75)
 
 | Criterion | Value | Points |
 |---|---|---|
-| Monthly downloads | 11,406 | 25 / 25 |
-| GitHub stars | 0 | 0 / 15 |
+| Monthly downloads | 11,626 | 25 / 25 |
+| GitHub stars | 1 | 1.1 / 15 |
 | Forks | 0 | 0 / 5 |
 | Latest release | today | 15 / 15 |
 | Issue health | no issues | 15 / 15 |

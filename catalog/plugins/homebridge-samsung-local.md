@@ -16,7 +16,7 @@
 | النجوم على GitHub | 7 | 2.8 / 15 |
 | التفرعات | 0 | 0 / 5 |
 | حداثة آخر إصدار | اليوم | 15 / 15 |
-| صحة البلاغات | 64% مغلقة (7/11) | 9.5 / 15 |
+| صحة البلاغات | 58% مغلقة (7/12) | 8.8 / 15 |
 | اختبارات وبناء آلي | اختبارات · بناء ناجح | 10 / 10 |
 | التحكم بكل الخصائص | مدعوم | 10 / 10 |
 | الوصفان والأيقونة | عربي · إنجليزي · أيقونة | 5 / 5 |
@@ -40,7 +40,7 @@
 | GitHub stars | 7 | 2.8 / 15 |
 | Forks | 0 | 0 / 5 |
 | Latest release | today | 15 / 15 |
-| Issue health | 64% closed (7/11) | 9.5 / 15 |
+| Issue health | 58% closed (7/12) | 8.8 / 15 |
 | Tests and automatic build | tests · build passing | 10 / 10 |
 | Full control (hostControl.js) | supported | 10 / 10 |
 | Descriptions and icon | Arabic · English · icon | 5 / 5 |

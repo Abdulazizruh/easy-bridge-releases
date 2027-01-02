@@ -8,11 +8,11 @@
 - النسخة: `1.5.14`
 - الدرجة: **من Easy Bridge · ★ محترفة** · الأفضل في فئته: مقابس · الأفضل في فئته: مفاتيح · الأفضل في فئته: إضاءة
 
-### معادلة الجودة: 77 / 100 (المحترفة من 75)
+### معادلة الجودة: 76 / 100 (المحترفة من 75)
 
 | المعيار | القيمة | النقاط |
 |---|---|---|
-| التنزيلات الشهرية | 10,027 | 25 / 25 |
+| التنزيلات الشهرية | 9,046 | 24.5 / 25 |
 | النجوم على GitHub | 3 | 1.8 / 15 |
 | التفرعات | 0 | 0 / 5 |
 | حداثة آخر إصدار | قبل 3 أيام | 15 / 15 |
@@ -32,11 +32,11 @@
 - Version: `1.5.14`
 - Level: **By Easy Bridge · ★ Professional** · Best in its category: Plugs · Best in its category: Switches · Best in its category: Lights
 
-### Quality score: 77 / 100 (professional from 75)
+### Quality score: 76 / 100 (professional from 75)
 
 | Criterion | Value | Points |
 |---|---|---|
-| Monthly downloads | 10,027 | 25 / 25 |
+| Monthly downloads | 9,046 | 24.5 / 25 |
 | GitHub stars | 3 | 1.8 / 15 |
 | Forks | 0 | 0 / 5 |
 | Latest release | 3 days ago | 15 / 15 |
